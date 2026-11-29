@@ -72,7 +72,7 @@ def load_latest(_token_present, sport, today):
             items = gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/market_flow/{day}")
         except Exception:  # noqa: BLE001
             continue
-        names = sorted(i["name"] for i in items if re.fullmatch(rf"{sport}_\d{{4}}\.json", i["name"]))
+        names = sorted(i["name"] for i in items if re.fullmatch(rf"{sport}_(\d{{4}}|latest)\.json", i["name"]))   # "latest" sorts last
         if names:
             best = f"{LOG_DIR}/market_flow/{day}/{names[-1]}"
             break

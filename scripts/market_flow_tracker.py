@@ -190,7 +190,7 @@ def newest_reports(days, root=ROOT):
     best = {}
     for day in days:
         for f in sorted(glob.glob(f"{root}/{REPORT_SUB}/{day}/*.json")):
-            m = re.fullmatch(r"([A-Z0-9]+)_(\d{4})\.json", os.path.basename(f))
+            m = re.fullmatch(r"([A-Z0-9]+)_(\d{4}|latest)\.json", os.path.basename(f))
             if m:
                 best[m.group(1)] = f           # later files (and later days) overwrite earlier ones
     out = {}
@@ -202,16 +202,20 @@ def newest_reports(days, root=ROOT):
     return out
 
 
-def main(root=ROOT, now=None, fetch=fetch_event):
-    """Record new playable sides from the newest reports, fill in missing ids, grade what is due, save. Returns the counts."""
+def track(reports, load, save, now=None, fetch=fetch_event, root=ROOT):
+    """
+    Record new playable sides from `reports` ({sport: report}), fill in missing ids, grade what is due, and save only the days that
+    changed. load(path) -> dict or None; save(path, data, message). Returns the counts.
+    """
     now = now or datetime.now(timezone.utc)
     et = now.astimezone(mf.EASTERN)
     today = et.strftime("%Y-%m-%d")
     days = [(et - timedelta(days=d)).strftime("%Y-%m-%d") for d in (3, 2, 1, 0)]
-    stored = {d: load_day(d, root) for d in days}
+    stored = {d: dict(load(f"{root}/{PLAYS_SUB}/{d}.json") or {}) for d in days}
+    before = {d: json.dumps(stored[d], sort_keys=True) for d in days}
     allp = {k: p for d in days for k, p in stored[d].items()}
     added = filled = 0
-    for rep in newest_reports(days, root).values():
+    for rep in reports.values():
         new, fill = new_plays(rep, allp)
         for k, p in fill.items():
             for d in days:
@@ -227,13 +231,30 @@ def main(root=ROOT, now=None, fetch=fetch_event):
     for d in days:
         graded += grade_all(stored[d], now, fetch)
     for d in days:
-        if stored[d]:
-            os.makedirs(f"{root}/{PLAYS_SUB}", exist_ok=True)
-            with open(f"{root}/{PLAYS_SUB}/{d}.json", "w") as f:
-                json.dump(stored[d], f)
-    print(f"playable sides: {added} new, {filled} ids filled in, {graded} graded; "
-          + json.dumps(summarize(allp)))
+        if stored[d] and json.dumps(stored[d], sort_keys=True) != before[d]:
+            save(f"{root}/{PLAYS_SUB}/{d}.json", stored[d], f"Market flow playable sides {d}")
+    print(f"playable sides: {added} new, {filled} ids filled in, {graded} graded; " + json.dumps(summarize(allp)))
     return {"added": added, "filled": filled, "graded": graded}
+
+
+def main(root=ROOT, now=None, fetch=fetch_event):
+    """track() on the newest saved reports in local files (the hand-run job). Returns the counts."""
+    now = now or datetime.now(timezone.utc)
+    et = now.astimezone(mf.EASTERN)
+    days = [(et - timedelta(days=d)).strftime("%Y-%m-%d") for d in (3, 2, 1, 0)]
+
+    def load(path):
+        if os.path.exists(path):
+            with open(path) as f:
+                return json.load(f)
+        return {}
+
+    def save(path, data, msg):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w") as f:
+            json.dump(data, f)
+
+    return track(newest_reports(days, root), load, save, now, fetch, root)
 
 
 if __name__ == "__main__":

@@ -386,7 +386,9 @@ def format_game(game, markets, sport=None):
 
 # ── Run ──────────────────────────────────────────────────────────────────────
 
-def run(sport="NFL"):
+def collect(sport="NFL"):
+    """Read one sport's games and trades from Polymarket: the report dict {captured_at, sport, games, meta}, or None when there are
+    no games with trades (off season) or the trades source is unusable. Prints the readable report as it goes. Saves nothing."""
     events = fetch_events(sport)
     game_events = [ev for ev in events if is_game_event(ev.get("title", ""), ev.get("slug", ""))]
     print(f"{sport}: {len(events)} Polymarket events, {len(game_events)} look like single games")
@@ -413,7 +415,7 @@ def run(sport="NFL"):
                 print(f"  trades API retired: {e}")
                 probe_v2(m["conditionId"])
                 print(f"{sport}: stopping, the trades data source has to be updated first")
-                return games
+                return None
             except Exception as e:  # noqa: BLE001
                 print(f"  {ev['title']} / {kind}: trades failed: {e}")
                 continue
@@ -434,16 +436,30 @@ def run(sport="NFL"):
             gs = game_start(ev)
             meta[ev["title"]] = {"start": gs.isoformat() if gs else None, "slug": ev.get("slug")}
             print("\n" + format_game(ev["title"], summaries, sport))
-    if not games:                                   # nothing to show (off season, tags empty): don't save an empty report
-        print("\nno games with trades, nothing saved")
-        return games
-    now = datetime.now(EASTERN)
-    folder = f"best_plays_log/market_flow/{now.strftime('%Y-%m-%d')}"
-    os.makedirs(folder, exist_ok=True)
-    with open(f"{folder}/{sport}_{now.strftime('%H%M')}.json", "w") as f:
-        json.dump({"captured_at": now.isoformat(), "sport": sport, "games": games, "meta": meta}, f)
-    print(f"\nsaved {len(games)} games")
-    return games
+    if not games:                                   # nothing to show (off season, tags empty)
+        print("\nno games with trades, nothing to save")
+        return None
+    return {"captured_at": datetime.now(EASTERN).isoformat(), "sport": sport, "games": games, "meta": meta}
+
+
+def report_path(day, sport, root="best_plays_log"):
+    """Where a sport's newest report of the day is saved. One file per sport per day, overwritten by each run
+    (its captured_at says when); the page and the tracker read the newest."""
+    return f"{root}/market_flow/{day}/{sport}_latest.json"
+
+
+def run(sport="NFL"):
+    """collect() and save the report to a local file (hand runs from the Actions tab). Returns the games ({} when none)."""
+    rep = collect(sport)
+    if not rep:
+        return {}
+    day = datetime.fromisoformat(rep["captured_at"]).astimezone(EASTERN).strftime("%Y-%m-%d")
+    path = report_path(day, sport)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(rep, f)
+    print(f"\nsaved {len(rep['games'])} games")
+    return rep["games"]
 
 
 def prune(keep_days=3, root="best_plays_log/market_flow"):
@@ -520,6 +536,54 @@ def run_all(sports=ALL_SPORTS):
     for sp in sports:
         print(summary_line(sp, out[sp]))
     return out
+
+
+def collect_all(sports=ALL_SPORTS):
+    """collect() for every sport; one sport failing does not stop the others. {sport: report} for the sports that have games."""
+    out = {}
+    for sp in sports:
+        print(f"\n{'=' * 20} {sp} {'=' * 20}")
+        try:
+            rep = collect(sp)
+        except Exception as e:  # noqa: BLE001
+            print(f"{sp} failed: {e}")
+            rep = None
+        if rep:
+            out[sp] = rep
+    print("\n" + "=" * 20 + " SUMMARY " + "=" * 20)
+    for sp in sports:
+        print(summary_line(sp, out.get(sp, {}).get("games") if out.get(sp) else {}))
+    return out
+
+
+SCHEDULE_GAP_MIN = 25           # run again only when the last run started at least this long ago
+QUIET_HOURS = (3, 8)            # no run from 3 AM up to 8 AM ET: no live markets, and no need for the commits
+LAST_RUN_PATH = "best_plays_log/market_flow_last_run.json"
+
+
+def run_scheduled(now_et, iso, load, save, track=None, gap=SCHEDULE_GAP_MIN):
+    """
+    The run the Best Plays Auto job makes on each wake-up (it wakes every 10 minutes, so this is about every 30). Skipped (None)
+    when the last run was under `gap` minutes ago or it is the quiet hours. Otherwise collects every sport, saves each report with
+    save(path, data, message), then calls track({sport: report}) (records and grades the playable sides) and stamps the run time.
+    Returns {sport: number of games}.
+    """
+    if QUIET_HOURS[0] <= now_et.hour < QUIET_HOURS[1]:
+        return None
+    last = (load(LAST_RUN_PATH) or {}).get("t")
+    try:
+        if last and (now_et - datetime.fromisoformat(last)).total_seconds() < gap * 60:
+            return None
+    except ValueError:
+        pass
+    reports = collect_all()
+    day = now_et.strftime("%Y-%m-%d")
+    for sp, rep in reports.items():
+        save(report_path(day, sp), rep, f"Market flow {sp} {day}: {len(rep['games'])} games")
+    if track:
+        track(reports)
+    save(LAST_RUN_PATH, {"t": iso}, "Market flow last run")
+    return {sp: len(rep["games"]) for sp, rep in reports.items()}
 
 
 if __name__ == "__main__":

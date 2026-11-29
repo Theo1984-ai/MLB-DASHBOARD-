@@ -9,7 +9,7 @@ import importlib.util
 import os
 import re
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,6 +26,8 @@ from scripts import goal_tracker as gtr  # noqa: E402
 from scripts import nhl_shooting as shoot  # noqa: E402
 from scripts import nba_box as nbabox  # noqa: E402
 from scripts import line_alert_results as lar  # noqa: E402
+from scripts import market_flow as mflow  # noqa: E402
+from scripts import market_flow_tracker as mtrack  # noqa: E402
 
 # Load github_storage straight from its file: importing the `data` package would pull in
 # pandas and the rest of the app, which the Actions runner doesn't install.
@@ -334,6 +336,16 @@ def main():
             print(f"CLV: {n_clv} closing lines")
         except Exception as e:  # noqa: BLE001
             errors.append(f"CLV: {e}")
+        try:
+            # Market Flow (Polymarket trades): about every 30 minutes, a report for each sport, then record the playable sides and
+            # grade the finished games. This job wakes reliably; the separate Market flow workflow's own timer did not.
+            res = mflow.run_scheduled(
+                now_et, iso, load, _save_json,
+                track=lambda reps: mtrack.track(reps, load, _save_json, now_et.astimezone(timezone.utc)))
+            if res is not None:
+                print(f"Market flow: {res}")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"market flow: {e}")
         try:
             n_ps = sum(psig.catch_up(d, _snapshot_names, load, _save_json)
                        for d in (date, (now_et - timedelta(days=1)).strftime("%Y-%m-%d")))
