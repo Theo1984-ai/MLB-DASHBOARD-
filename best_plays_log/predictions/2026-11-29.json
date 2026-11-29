@@ -4111,18 +4111,18 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-11-29T18:00:23.011886-05:00",
+      "t": "2026-11-29T18:30:21.580337-05:00",
       "winner": "Golden State Warriors",
-      "win_prob": 0.592,
-      "win_conf": "Medium",
-      "alert_pick": "Golden State Warriors",
+      "win_prob": 0.579,
+      "win_conf": "Low",
+      "alert_pick": null,
       "model_winner": "Golden State Warriors",
-      "alert_ou": null,
+      "alert_ou": "Over",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 106.5,
-      "pred_home": 109.7,
-      "pred_margin": 3.2,
+      "pred_away": 106.9,
+      "pred_home": 109.3,
+      "pred_margin": 2.4,
       "pred_total": 216.2,
       "pin_total": 216.5,
       "soft_total": null,
@@ -4133,35 +4133,24 @@
       "ou_conf": "Low",
       "ou_prob": 0.508,
       "pin_favorite": "Golden State Warriors",
-      "pin_win_prob": 0.597,
+      "pin_win_prob": 0.582,
       "market_win_prob_home": 0.578,
-      "adj_away": -0.15,
-      "adj_home": 0.11,
+      "adj_away": 0.0,
+      "adj_home": -0.04,
       "reasons": [
-        "Line alert (info only, not used for NBA picks yet): Golden State Warriors team total flagged Over and Los Angeles Clippers Under, which points to Golden State Warriors, the same as the model.",
-        "Pinnacle team totals imply Los Angeles Clippers 106.6, Golden State Warriors 109.5.",
-        "Los Angeles Clippers: 1 Over / 2 Under prop plays (-0.15 to its score).",
-        "Golden State Warriors: 4 Over / 2 Under prop plays (+0.11 to its score).",
+        "Line alert (info only, not used for NBA picks yet): both team totals flagged Over, but the model has Under.",
+        "Pinnacle team totals imply Los Angeles Clippers 106.8, Golden State Warriors 109.2.",
+        "Los Angeles Clippers: 2 Over / 1 Under prop plays (+0.00 to its score).",
+        "Golden State Warriors: 4 Over / 2 Under prop plays (-0.04 to its score).",
         "Pinnacle moneyline gives Golden State Warriors 58% to win.",
         "Spread: Golden State Warriors -3.0.",
         "Pinnacle's game total is 216.5 (49% Over after removing the vig).",
         "Props lean adds -0.04 to the total, so we expect 216.2.",
-        "Over/Under: Under 216.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Over/Under: Under 216.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-11-29T03:30:24.028664-05:00",
-        "winner": "Golden State Warriors",
-        "win_prob": 0.573,
-        "pred_away": 106.8,
-        "pred_home": 109.2,
-        "pred_total": 216.0,
-        "ou_pick": "Over",
-        "ou_ref": 216.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-11-29T04:00:28.236918-05:00",
         "winner": "Golden State Warriors",
@@ -4480,6 +4469,17 @@
         "ou_pick": "Under",
         "ou_ref": 216.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-11-29T18:30:21.580337-05:00",
+        "winner": "Golden State Warriors",
+        "win_prob": 0.579,
+        "pred_away": 106.9,
+        "pred_home": 109.3,
+        "pred_total": 216.2,
+        "ou_pick": "Under",
+        "ou_ref": 216.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4519,7 +4519,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-11-29T18:00:23.011886-05:00",
+      "t": "2026-11-29T18:30:21.580337-05:00",
       "winner": "Minnesota Timberwolves",
       "win_prob": 0.78,
       "win_conf": "High",
@@ -4559,19 +4559,8 @@
         "Over/Under: Over 220.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 36,
+    "n_updates": 37,
     "history": [
-      {
-        "t": "2026-11-29T03:00:25.178272-05:00",
-        "winner": "Minnesota Timberwolves",
-        "win_prob": 0.732,
-        "pred_away": 113.9,
-        "pred_home": 106.5,
-        "pred_total": 220.5,
-        "ou_pick": "Under",
-        "ou_ref": 220.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-11-29T03:30:24.028664-05:00",
         "winner": "Minnesota Timberwolves",
@@ -4882,6 +4871,17 @@
       },
       {
         "t": "2026-11-29T18:00:23.011886-05:00",
+        "winner": "Minnesota Timberwolves",
+        "win_prob": 0.78,
+        "pred_away": 115.5,
+        "pred_home": 105.4,
+        "pred_total": 220.9,
+        "ou_pick": "Over",
+        "ou_ref": 220.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-11-29T18:30:21.580337-05:00",
         "winner": "Minnesota Timberwolves",
         "win_prob": 0.78,
         "pred_away": 115.5,
@@ -16944,58 +16944,48 @@
       "adj_home": -0.12
     },
     "last": {
-      "t": "2026-11-29T18:00:23.011886-05:00",
+      "t": "2026-11-29T18:30:21.580337-05:00",
       "winner": "Cleveland Browns",
-      "win_prob": 0.699,
+      "win_prob": 0.682,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Cleveland Browns",
       "alert_ou": "Over",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 15.7,
-      "pred_home": 22.9,
-      "pred_margin": 7.1,
-      "pred_total": 38.6,
+      "pred_away": 16.3,
+      "pred_home": 22.1,
+      "pred_margin": 5.8,
+      "pred_total": 38.4,
       "pin_total": 37.5,
       "soft_total": null,
       "ou_ref": 37.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 1.1,
-      "ou_conf": "Medium",
-      "ou_prob": 0.532,
+      "ou_gap": 0.9,
+      "ou_conf": "Low",
+      "ou_prob": 0.527,
       "pin_favorite": "Cleveland Browns",
-      "pin_win_prob": 0.705,
-      "market_win_prob_home": 0.689,
-      "adj_away": 0.78,
-      "adj_home": 0.9,
+      "pin_win_prob": 0.706,
+      "market_win_prob_home": 0.691,
+      "adj_away": 1.56,
+      "adj_home": 0.31,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Over, the same as the model.",
-        "Pinnacle team totals imply Las Vegas Raiders 15.6, Cleveland Browns 22.6.",
-        "Las Vegas Raiders: 6 Over / 2 Under prop plays (+0.78 to its score).",
-        "Cleveland Browns: 8 Over / 3 Under prop plays (+0.90 to its score).",
+        "Pinnacle team totals imply Las Vegas Raiders 15.3, Cleveland Browns 22.4.",
+        "Las Vegas Raiders: 10 Over / 0 Under prop plays (+1.56 to its score).",
+        "Cleveland Browns: 7 Over / 5 Under prop plays (+0.31 to its score).",
+        "Las Vegas Raiders's expected score moved -0.8 since the day's first snapshot.",
         "Pinnacle moneyline gives Cleveland Browns 69% to win.",
         "Spread: Cleveland Browns -6.0.",
-        "Pinnacle's game total is 37.5 (48% Over after removing the vig).",
-        "Props lean adds +1.68 to the total, so we expect 38.6.",
-        "Over/Under: Over 37.5 (53% chance, Medium confidence).",
-        "Team-total value: Cleveland Browns OVER 21.5 @ FanDuel -115 (edge +2.1%)."
+        "Pinnacle's game total is 37.5 (47% Over after removing the vig).",
+        "Props lean adds +1.88 to the total, so we expect 38.4.",
+        "Over/Under: Over 37.5 (53% chance, Low confidence).",
+        "Team-total value: Cleveland Browns OVER 21.5 @ FanDuel -113 (edge +1.7%)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-11-29T03:30:24.028664-05:00",
-        "winner": "Cleveland Browns",
-        "win_prob": 0.675,
-        "pred_away": 17.1,
-        "pred_home": 22.9,
-        "pred_total": 40.0,
-        "ou_pick": "Over",
-        "ou_ref": 39.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-11-29T04:00:28.236918-05:00",
         "winner": "Cleveland Browns",
@@ -17314,6 +17304,17 @@
         "ou_pick": "Over",
         "ou_ref": 37.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-11-29T18:30:21.580337-05:00",
+        "winner": "Cleveland Browns",
+        "win_prob": 0.682,
+        "pred_away": 16.3,
+        "pred_home": 22.1,
+        "pred_total": 38.4,
+        "ou_pick": "Over",
+        "ou_ref": 37.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -21524,7 +21525,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-11-29T18:00:23.011886-05:00",
+      "t": "2026-11-29T18:30:21.580337-05:00",
       "winner": "Washington Huskies",
       "win_prob": 0.979,
       "win_conf": "High",
@@ -21560,7 +21561,7 @@
         "Over/Under: Over 143.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-11-29T09:30:20.642068-05:00",
@@ -21759,6 +21760,17 @@
         "ou_pick": "Over",
         "ou_ref": 143.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-11-29T18:30:21.580337-05:00",
+        "winner": "Washington Huskies",
+        "win_prob": 0.979,
+        "pred_away": 60.8,
+        "pred_home": 83.2,
+        "pred_total": 143.9,
+        "ou_pick": "Over",
+        "ou_ref": 143.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -21798,27 +21810,27 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-11-29T18:00:23.011886-05:00",
+      "t": "2026-11-29T18:30:21.580337-05:00",
       "winner": "Grand Canyon Antelopes",
       "win_prob": 0.998,
       "win_conf": "High",
       "alert_pick": "Grand Canyon Antelopes",
       "model_winner": "Grand Canyon Antelopes",
       "alert_ou": null,
-      "model_ou_pick": "Under",
+      "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 60.3,
-      "pred_home": 92.2,
-      "pred_margin": 31.9,
-      "pred_total": 152.4,
+      "pred_home": 92.5,
+      "pred_margin": 32.2,
+      "pred_total": 152.8,
       "pin_total": 152.5,
       "soft_total": null,
       "ou_ref": 152.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Under",
-      "ou_gap": 0.1,
+      "ou_pick": "Over",
+      "ou_gap": 0.3,
       "ou_conf": "Low",
-      "ou_prob": 0.502,
+      "ou_prob": 0.509,
       "pin_favorite": "Grand Canyon Antelopes",
       "pin_win_prob": 0.998,
       "market_win_prob_home": null,
@@ -21826,16 +21838,17 @@
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): Grand Canyon Antelopes team total flagged Over and Incarnate Word Cardinals Under, which points to Grand Canyon Antelopes, the same as the model.",
-        "Pinnacle team totals imply Incarnate Word Cardinals 59.9, Grand Canyon Antelopes 91.8.",
+        "Pinnacle team totals imply Incarnate Word Cardinals 60.0, Grand Canyon Antelopes 92.1.",
         "Spread: Grand Canyon Antelopes -30.5.",
         "Blowout risk: starters may sit, which hurts the Over.",
-        "Pinnacle's game total is 152.5 (50% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 152.4.",
-        "Over/Under: Under 152.5 (50% chance, Low confidence). Too close to the market line to call with confidence.",
-        "Team-total value: Incarnate Word Cardinals UNDER 61.5 @ FanDuel -120 (edge +1.9%)."
+        "Pinnacle's game total is 152.5 (51% Over after removing the vig).",
+        "Props lean adds +0.00 to the total, so we expect 152.8.",
+        "Over/Under: Over 152.5 (51% chance, Low confidence). Too close to the market line to call with confidence.",
+        "Team-total value: Incarnate Word Cardinals UNDER 61.5 @ FanDuel -120 (edge +1.6%).",
+        "Team-total value: Grand Canyon Antelopes OVER 90.5 @ BetRivers -122 (edge +1.4%)."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-11-29T09:30:20.642068-05:00",
@@ -22032,6 +22045,17 @@
         "pred_home": 92.2,
         "pred_total": 152.4,
         "ou_pick": "Under",
+        "ou_ref": 152.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-11-29T18:30:21.580337-05:00",
+        "winner": "Grand Canyon Antelopes",
+        "win_prob": 0.998,
+        "pred_away": 60.3,
+        "pred_home": 92.5,
+        "pred_total": 152.8,
+        "ou_pick": "Over",
         "ou_ref": 152.5,
         "ou_conf": "Low"
       }
