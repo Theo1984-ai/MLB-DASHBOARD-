@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
-  "snapshot_at": "2026-11-28T21:45:26.867103-05:00",
-  "n_picks": 24,
+  "snapshot_at": "2026-11-28T22:24:37.612523-05:00",
+  "n_picks": 25,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 24,
+    "n_total": 25,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -597,31 +597,31 @@
       "side": "Home",
       "point": 2.5,
       "best_book": "pinnacle",
-      "best_price": -329,
-      "true_prob_pct": 77.85,
-      "ev_per_100": 4.99,
+      "best_price": -325,
+      "true_prob_pct": 80.73,
+      "ev_per_100": 18.09,
       "n_books": 4,
       "all_prices": [
         [
           "pinnacle",
-          -329
+          -325
         ],
         [
           "draftkings",
-          -350
+          -400
         ],
         [
           "bovada",
-          -350
+          -450
         ],
         [
           "fanduel",
-          -380
+          -550
         ]
       ],
-      "n_appearances": 5,
+      "n_appearances": 6,
       "first_seen_at": "2026-11-28T17:18:10.031021-05:00",
-      "last_seen_at": "2026-11-28T21:45:26.867053-05:00",
+      "last_seen_at": "2026-11-28T22:24:37.612464-05:00",
       "scan_history": [
         {
           "t": "2026-11-28T17:18:10.031021-05:00",
@@ -652,6 +652,12 @@
           "tp": 77.85,
           "ev": 4.99,
           "price": -329
+        },
+        {
+          "t": "2026-11-28T22:24:37.612464-05:00",
+          "tp": 80.73,
+          "ev": 18.09,
+          "price": -325
         }
       ]
     },
@@ -1278,37 +1284,84 @@
       "side": "Under",
       "point": 7.5,
       "best_book": "pinnacle",
-      "best_price": -273,
-      "true_prob_pct": 75.14,
-      "ev_per_100": 7.26,
-      "n_books": 4,
+      "best_price": -274,
+      "true_prob_pct": 79.29,
+      "ev_per_100": 22.55,
+      "n_books": 3,
       "all_prices": [
         [
           "pinnacle",
-          -273
-        ],
-        [
-          "bovada",
-          -300
+          -274
         ],
         [
           "draftkings",
-          -310
+          -400
         ],
         [
           "fanduel",
-          -330
+          -550
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-11-28T21:45:26.867053-05:00",
-      "last_seen_at": "2026-11-28T21:45:26.867053-05:00",
+      "last_seen_at": "2026-11-28T22:24:37.612464-05:00",
       "scan_history": [
         {
           "t": "2026-11-28T21:45:26.867053-05:00",
           "tp": 75.14,
           "ev": 7.26,
           "price": -273
+        },
+        {
+          "t": "2026-11-28T22:24:37.612464-05:00",
+          "tp": 79.29,
+          "ev": 22.55,
+          "price": -274
+        }
+      ]
+    },
+    {
+      "event_id": "94344b740781b59e4e387c487269635a",
+      "game": "Oilers @ Kraken",
+      "away_team": "Edmonton Oilers",
+      "home_team": "Seattle Kraken",
+      "first_pitch": "2026-11-29T03:10:37Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Over 4.5",
+      "player": "Game Total",
+      "side": "Over",
+      "point": 4.5,
+      "best_book": "bovada",
+      "best_price": -250,
+      "true_prob_pct": 76.85,
+      "ev_per_100": 18.97,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "bovada",
+          -250
+        ],
+        [
+          "fanduel",
+          -370
+        ],
+        [
+          "draftkings",
+          -410
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-11-28T22:24:37.612464-05:00",
+      "last_seen_at": "2026-11-28T22:24:37.612464-05:00",
+      "scan_history": [
+        {
+          "t": "2026-11-28T22:24:37.612464-05:00",
+          "tp": 76.85,
+          "ev": 18.97,
+          "price": -250
         }
       ]
     }
