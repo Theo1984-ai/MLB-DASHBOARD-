@@ -20,7 +20,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-01T08:00:40.448350-05:00",
+      "t": "2026-12-01T08:30:26.377367-05:00",
       "line": 77.5,
       "price": 100,
       "book": "williamhill_us",
@@ -184,6 +184,15 @@
         "book_line": 77.5,
         "book_over": -120,
         "book_under": 100
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 76.5,
+        "pin_over": -120,
+        "pin_under": -104,
+        "book_line": 77.5,
+        "book_over": -120,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -228,16 +237,16 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-01T03:30:24.378771-05:00",
+      "t": "2026-12-01T08:30:26.377367-05:00",
       "line": 77.5,
       "price": -105,
       "book": "williamhill_us",
       "pin_line": 76.5,
-      "pin_over": -120,
-      "pin_under": -105,
-      "edge": 0.012,
-      "stale": 3,
-      "n_books": 3
+      "pin_over": -119,
+      "pin_under": -106,
+      "edge": 0.0141,
+      "stale": 4,
+      "n_books": 4
     },
     "checks": [
       {
@@ -392,6 +401,15 @@
         "book_line": 77.5,
         "book_over": -115,
         "book_under": -105
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 76.5,
+        "pin_over": -119,
+        "pin_under": -106,
+        "book_line": 77.5,
+        "book_over": -115,
+        "book_under": -105
       }
     ],
     "result": null,
@@ -474,6 +492,15 @@
         "book_line": 10.5,
         "book_over": -110,
         "book_under": -120
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 11.5,
+        "pin_over": 109,
+        "pin_under": -144,
+        "book_line": 10.5,
+        "book_over": -115,
+        "book_under": -115
       }
     ],
     "result": null,
@@ -518,7 +545,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-01T08:00:40.448350-05:00",
+      "t": "2026-12-01T08:30:26.377367-05:00",
       "line": 74.5,
       "price": -110,
       "book": "williamhill_us",
@@ -527,11 +554,20 @@
       "pin_under": -105,
       "edge": 0.0409,
       "stale": 3,
-      "n_books": 3
+      "n_books": 4
     },
     "checks": [
       {
         "t": "2026-12-01T08:00:40.448350-05:00",
+        "pin_line": 72.5,
+        "pin_over": -119,
+        "pin_under": -105,
+        "book_line": 74.5,
+        "book_over": -110,
+        "book_under": -110
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
         "pin_line": 72.5,
         "pin_over": -119,
         "pin_under": -105,
@@ -583,14 +619,14 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-01T08:00:40.448350-05:00",
+      "t": "2026-12-01T08:30:26.377367-05:00",
       "line": 74.5,
       "price": -120,
       "book": "fanduel",
       "pin_line": 72.5,
-      "pin_over": -117,
-      "pin_under": -107,
-      "edge": 0.0234,
+      "pin_over": -119,
+      "pin_under": -105,
+      "edge": 0.0193,
       "stale": 3,
       "n_books": 3
     },
@@ -600,6 +636,15 @@
         "pin_line": 72.5,
         "pin_over": -117,
         "pin_under": -107,
+        "book_line": 74.5,
+        "book_over": -104,
+        "book_under": -120
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 72.5,
+        "pin_over": -119,
+        "pin_under": -105,
         "book_line": 74.5,
         "book_over": -104,
         "book_under": -120
@@ -648,14 +693,14 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-01T08:00:40.448350-05:00",
+      "t": "2026-12-01T08:30:26.377367-05:00",
       "line": 75.5,
       "price": -104,
       "book": "fanduel",
       "pin_line": 74.5,
-      "pin_over": -122,
+      "pin_over": -121,
       "pin_under": -103,
-      "edge": 0.0101,
+      "edge": 0.0111,
       "stale": 3,
       "n_books": 3
     },
@@ -664,6 +709,15 @@
         "t": "2026-12-01T08:00:40.448350-05:00",
         "pin_line": 74.5,
         "pin_over": -122,
+        "pin_under": -103,
+        "book_line": 75.5,
+        "book_over": -118,
+        "book_under": -104
+      },
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 74.5,
+        "pin_over": -121,
         "pin_under": -103,
         "book_line": 75.5,
         "book_over": -118,
@@ -689,6 +743,197 @@
     "tier": "B",
     "tier_why": [
       "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-01|NCAAB|team total|Wake Forest Demon Deacons @ LSU Tigers|Wake Forest Demon Deacons|team total|OVER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "Wake Forest Demon Deacons @ LSU Tigers",
+    "who": "Wake Forest Demon Deacons",
+    "market": "team total",
+    "bet": "OVER",
+    "commence_time": "2026-12-02T02:00:00Z",
+    "first_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 70.5,
+      "price": 100,
+      "book": "williamhill_us",
+      "pin_line": 71.5,
+      "pin_over": -102,
+      "pin_under": -123,
+      "edge": 0.0178,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 70.5,
+      "price": 100,
+      "book": "williamhill_us",
+      "pin_line": 71.5,
+      "pin_over": -102,
+      "pin_under": -123,
+      "edge": 0.0178,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 71.5,
+        "pin_over": -102,
+        "pin_under": -123,
+        "book_line": 70.5,
+        "book_over": 100,
+        "book_under": -120
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Wake Forest Demon Deacons",
+      "opp": "LSU Tigers",
+      "scope": "team",
+      "shift": 0.0,
+      "tag": "neutral",
+      "win_prob": 0.179,
+      "fav": "LSU Tigers",
+      "fav_win_prob": 0.821,
+      "fav_spread": -10.5,
+      "blowout": false,
+      "total": 152.5,
+      "total_over": -115,
+      "total_under": -106
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-01|NBA|prop|Los Angeles Clippers @ Phoenix Suns|Miles Bridges|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Los Angeles Clippers @ Phoenix Suns",
+    "who": "Miles Bridges",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-02T02:10:00Z",
+    "first_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 14.5,
+      "price": -118,
+      "book": "draftkings",
+      "pin_line": 13.5,
+      "pin_over": -120,
+      "pin_under": -111,
+      "edge": 0.0177,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 14.5,
+      "price": -118,
+      "book": "draftkings",
+      "pin_line": 13.5,
+      "pin_over": -120,
+      "pin_under": -111,
+      "edge": 0.0177,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 13.5,
+        "pin_over": -120,
+        "pin_under": -111,
+        "book_line": 14.5,
+        "book_over": -108,
+        "book_under": -118
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Phoenix Suns",
+      "opp": "Los Angeles Clippers",
+      "scope": "team",
+      "shift": -0.06,
+      "tag": "neutral",
+      "win_prob": 0.688,
+      "fav": "Phoenix Suns",
+      "fav_win_prob": 0.688,
+      "fav_spread": -6.5,
+      "blowout": false,
+      "total": 222.5,
+      "total_over": -105,
+      "total_under": -107
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-01|NBA|prop|Memphis Grizzlies @ Philadelphia 76ers|Joel Embiid|assists|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Memphis Grizzlies @ Philadelphia 76ers",
+    "who": "Joel Embiid",
+    "market": "assists",
+    "bet": "OVER",
+    "commence_time": "2026-12-02T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 3.5,
+      "price": -136,
+      "book": "betrivers",
+      "pin_line": 4.5,
+      "pin_over": 134,
+      "pin_under": -180,
+      "edge": 0.0179,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-01T08:30:26.377367-05:00",
+      "line": 3.5,
+      "price": -136,
+      "book": "betrivers",
+      "pin_line": 4.5,
+      "pin_over": 134,
+      "pin_under": -180,
+      "edge": 0.0179,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-01T08:30:26.377367-05:00",
+        "pin_line": 4.5,
+        "pin_over": 134,
+        "pin_under": -180,
+        "book_line": 3.5,
+        "book_over": -136,
+        "book_under": 100
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Philadelphia 76ers",
+      "opp": "Memphis Grizzlies",
+      "scope": "team",
+      "shift": -0.52,
+      "tag": "conflicts",
+      "win_prob": 0.654,
+      "fav": "Philadelphia 76ers",
+      "fav_win_prob": 0.654,
+      "fav_spread": -5.0,
+      "blowout": false,
+      "total": 226.5,
+      "total_over": -108,
+      "total_under": -106
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
     ]
   }
 }
