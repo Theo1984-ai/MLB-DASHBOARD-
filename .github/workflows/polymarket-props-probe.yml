@@ -23,7 +23,7 @@ jobs:
           pip install tzdata
       - name: Probe
         env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
         run: python -m scripts.odds_probe
       - name: Commit + push
         run: |
