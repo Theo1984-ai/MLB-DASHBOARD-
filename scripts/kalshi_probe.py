@@ -41,3 +41,19 @@ for st in ("KXNBAGAME", "KXNFLGAME", "KXNHLGAME", "KXNCAAFGAME", "KXNCAAMBGAME")
             tr = get(f"/markets/trades?ticker={mk['ticker']}&limit=5")
             print("-- trades"); show(tr, 1200)
         break
+
+print("\n\n#### EVENT/MARKET FIELDS")
+for st in ("KXNBAGAME", "KXNHLGAME", "KXNFLGAME", "KXNCAAMBGAME"):
+    e = get(f"/events?series_ticker={st}&status=open&with_nested_markets=true&limit=2")
+    for ev in (e or {}).get("events") or []:
+        print(st, {k: v for k, v in ev.items() if k != "markets"})
+        mk = (ev.get("markets") or [{}])[0]
+        print("   market:", {k: mk.get(k) for k in ("ticker", "occurrence_datetime", "expected_expiration_time", "close_time", "open_time", "yes_sub_title", "no_sub_title", "status", "result", "volume_fp")})
+        break
+print("\n#### SETTLED SAMPLE")
+e = get("/events?series_ticker=KXNBAGAME&status=settled&with_nested_markets=true&limit=1")
+for ev in (e or {}).get("events") or []:
+    for m in ev.get("markets") or []:
+        print({k: m.get(k) for k in ("ticker", "status", "result", "yes_sub_title", "settlement_value_dollars", "expiration_value")})
+r = get("/markets/trades?ticker=KXNBAGAME-26DEC01INDCLE-IND&limit=1000")
+print("trades page size:", len((r or {}).get("trades") or []), "cursor:", bool((r or {}).get("cursor")))
