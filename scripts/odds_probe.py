@@ -12,7 +12,7 @@ tot = collections.Counter(); circa = collections.Counter(); pin = collections.Co
 sample = []
 for ev in events[:8]:
     try:
-        d = get(f"{B}/events/{ev['id']}/odds?apiKey=KEY&regions=us,us2,eu&markets={markets}&oddsFormat=american")
+        d = get(f"{B}/events/{ev['id']}/odds?apiKey=KEY&bookmakers=circasports,pinnacle&markets={markets}&oddsFormat=american")
     except Exception as e:  # noqa: BLE001
         print("ERR", ev.get("home_team"), str(e).replace(key, "***")); continue
     for b in d.get("bookmakers", []):
