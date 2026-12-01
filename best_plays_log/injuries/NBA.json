@@ -664,18 +664,25 @@
     ],
     "Portland Trail Blazers": [
       {
-        "name": "Damian Lillard",
-        "status": "Out",
-        "pos": "G",
-        "note": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-        "return": "2026-12-03"
-      },
-      {
         "name": "Chris Youngblood",
         "status": "Out",
         "pos": "G",
-        "note": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
+        "note": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
         "return": "2026-12-01"
+      },
+      {
+        "name": "Yang Hansen",
+        "status": "Out",
+        "pos": "C",
+        "note": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+        "return": "2026-12-03"
+      },
+      {
+        "name": "Damian Lillard",
+        "status": "Out",
+        "pos": "G",
+        "note": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
+        "return": "2026-12-03"
       },
       {
         "name": "Vit Krejci",
@@ -695,21 +702,14 @@
         "name": "Robert Williams III",
         "status": "Day-To-Day",
         "pos": "C",
-        "note": "Williams (illness) is out for Sunday's game against the Pelicans.",
-        "return": "2026-12-01"
-      },
-      {
-        "name": "Yang Hansen",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+        "note": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
         "return": "2026-12-01"
       },
       {
         "name": "Deni Avdija",
         "status": "Day-To-Day",
         "pos": "F",
-        "note": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
+        "note": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves.",
         "return": "2026-12-01"
       }
     ],
@@ -895,8 +895,23 @@
     {
       "id": "401910063",
       "start": "2026-12-01T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Oklahoma City Thunder": [
+          "Isaiah Hartenstein",
+          "Shai Gilgeous-Alexander",
+          "Micah Peavy",
+          "Ajay Mitchell",
+          "Bennett Stirtz"
+        ],
+        "Brooklyn Nets": [
+          "Julius Randle",
+          "Michael Porter Jr.",
+          "Danny Wolf",
+          "Day'Ron Sharpe",
+          "Mikel Brown Jr."
+        ]
+      },
       "probables": {},
       "home": "Brooklyn Nets",
       "away": "Oklahoma City Thunder"
@@ -904,8 +919,23 @@
     {
       "id": "401910064",
       "start": "2026-12-01T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Los Angeles Lakers": [
+          "Jake LaRavia",
+          "Walker Kessler",
+          "Matisse Thybulle",
+          "Luka Doncic",
+          "Austin Reaves"
+        ],
+        "Houston Rockets": [
+          "Kevin Durant",
+          "Jabari Smith Jr.",
+          "Alperen Sengun",
+          "Fred VanVleet",
+          "Amen Thompson"
+        ]
+      },
       "probables": {},
       "home": "Houston Rockets",
       "away": "Los Angeles Lakers"
@@ -939,5 +969,5 @@
     }
   ],
   "date": "2026-11-30",
-  "fetched": "2026-11-30T19:30:40.683537-05:00"
+  "fetched": "2026-11-30T20:00:38.858756-05:00"
 }
