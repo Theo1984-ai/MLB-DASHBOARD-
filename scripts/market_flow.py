@@ -353,7 +353,7 @@ def playable(markets):
             if (s["delta"] >= PLAY_MIN_DELTA and s["cash"] >= MIN_SIDE_CASH and s["orders"] >= MIN_SIDE_ORDERS
                     and (tw is None or tw < PLAY_MAX_WALLET) and not (s.get("odds") and s["odds"] < PLAY_WORST_ODDS)):
                 out.append({"kind": m["kind"], "side": s["name"], "odds": s.get("odds"), "delta": s["delta"], "cash": s["cash"],
-                            "orders": s["orders"], "avg": s["avg"], "top_wallet_pct": tw})
+                            "orders": s["orders"], "avg": s["avg"], "top_wallet_pct": tw, "ticker": s.get("ticker")})
     names = [p["side"] for p in out]
     for p in out:
         p["agree"] = names.count(p["side"]) > 1

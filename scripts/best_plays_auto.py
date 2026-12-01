@@ -28,6 +28,7 @@ from scripts import nba_box as nbabox  # noqa: E402
 from scripts import line_alert_results as lar  # noqa: E402
 from scripts import market_flow as mflow  # noqa: E402
 from scripts import market_flow_tracker as mtrack  # noqa: E402
+from scripts import kalshi_flow as kflow  # noqa: E402
 
 # Load github_storage straight from its file: importing the `data` package would pull in
 # pandas and the rest of the app, which the Actions runner doesn't install.
@@ -344,6 +345,11 @@ def main():
                 track=lambda reps: mtrack.track(reps, load, _save_json, now_et.astimezone(timezone.utc)))
             if res is not None:
                 print(f"Market flow: {res}")
+                # Kalshi too, in its own folders, right after each Polymarket run (same timing).
+                kres = kflow.run_after(
+                    now_et, load, _save_json,
+                    lambda reps, fetch, sub: mtrack.track(reps, load, _save_json, now_et.astimezone(timezone.utc), fetch=fetch, sub=sub))
+                print(f"Kalshi flow: {kres}")
         except Exception as e:  # noqa: BLE001
             errors.append(f"market flow: {e}")
         try:

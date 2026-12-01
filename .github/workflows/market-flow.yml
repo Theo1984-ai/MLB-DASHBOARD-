@@ -32,11 +32,18 @@ jobs:
         run: python -m scripts.market_flow "${{ github.event.inputs.sport || 'ALL' }}"
       - name: Track the playable sides (record new ones, grade finished games)
         run: python -m scripts.market_flow_tracker
+      - name: Kalshi flow (second source, kept in its own folders)
+        run: |
+          python -m scripts.kalshi_flow "${{ github.event.inputs.sport || 'ALL' }}"
+          python - <<'PY'
+          from scripts import market_flow_tracker as t, kalshi_flow as k
+          t.main(fetch=k.fetch_event, sub=k.PLAYS_SUB, report_sub=k.REPORT_SUB)
+          PY
       - name: Commit + push
         run: |
           git config user.name "Market Flow Bot"
           git config user.email "bot@noreply.github.com"
-          git add best_plays_log/market_flow/ best_plays_log/market_flow_plays/
+          git add best_plays_log/market_flow/ best_plays_log/market_flow_plays/ best_plays_log/kalshi_flow/ best_plays_log/kalshi_flow_plays/
           if git diff --staged --quiet; then
             echo "Nothing to save"
           else

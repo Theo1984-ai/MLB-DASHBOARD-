@@ -30,6 +30,7 @@ if ROOT not in sys.path:
 
 from scripts import market_flow as mf  # noqa: E402
 from scripts import market_flow_tracker as tk  # noqa: E402
+from scripts import kalshi_flow as kf  # noqa: E402
 
 EASTERN = ZoneInfo("America/New_York")
 OWNER, REPO = "Theo1984-ai", "MLB-DASHBOARD-"
@@ -61,20 +62,28 @@ if not GH_TOKEN:
     st.stop()
 
 
+SOURCE = st.radio("Source", ["Polymarket", "Kalshi"], horizontal=True, key="mf_source",
+                  help="Two prediction markets, tracked separately. Kalshi trades are anonymous, so it has no top-wallet check.")
+REPORT_DIR, PLAYS_DIR = ("market_flow", tk.PLAYS_SUB) if SOURCE == "Polymarket" else (kf.REPORT_SUB, kf.PLAYS_SUB)
+if SOURCE == "Kalshi":
+    st.caption("Kalshi (US-regulated exchange): game winners only, anonymous trades (no wallet check). Start time is estimated, so a "
+               "game may show as started a little early. Its own record starts fresh and is not mixed with Polymarket's.")
+
+
 @st.cache_data(ttl=120, show_spinner=False)
-def load_latest(_token_present, sport, today):
+def load_latest(_token_present, sport, today, report_dir="market_flow"):
     """(report dict or None, file path) for the newest saved Market Flow report of `sport` from the last two days."""
     from data import github_storage as gh
     best = None
     for back in (0, 1):
         day = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=back)).strftime("%Y-%m-%d")
         try:
-            items = gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/market_flow/{day}")
+            items = gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{report_dir}/{day}")
         except Exception:  # noqa: BLE001
             continue
         names = sorted(i["name"] for i in items if re.fullmatch(rf"{sport}_(\d{{4}}|latest)\.json", i["name"]))   # "latest" sorts last
         if names:
-            best = f"{LOG_DIR}/market_flow/{day}/{names[-1]}"
+            best = f"{LOG_DIR}/{report_dir}/{day}/{names[-1]}"
             break
     if not best:
         return None, None
@@ -82,17 +91,17 @@ def load_latest(_token_present, sport, today):
 
 
 @st.cache_data(ttl=300, show_spinner=False)
-def load_plays(_token_present, today):
+def load_plays(_token_present, today, plays_dir=tk.PLAYS_SUB):
     """{key: play} of every recorded playable side (best_plays_log/market_flow_plays/<date>.json, the last 30 days saved)."""
     from data import github_storage as gh
     out = {}
     try:
-        items = gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{tk.PLAYS_SUB}")
+        items = gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{plays_dir}")
     except Exception:  # noqa: BLE001
         return out
     for item in sorted(i["name"] for i in items if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", i["name"]))[-30:]:
         try:
-            day = gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{tk.PLAYS_SUB}/{item}") or {}
+            day = gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{plays_dir}/{item}") or {}
         except Exception:  # noqa: BLE001
             continue
         out.update(day)
@@ -182,7 +191,7 @@ today = now.strftime("%Y-%m-%d")
 reports = {}
 for sport, _ in SPORTS:
     try:
-        reports[sport] = load_latest(True, sport, today)[0]
+        reports[sport] = load_latest(True, sport, today, REPORT_DIR)[0]
     except Exception as e:  # noqa: BLE001
         reports[sport] = None
         st.warning(f"Couldn't load the {sport} report: {e}")
@@ -226,7 +235,7 @@ with tabs[0]:
 
 with tabs[-1]:
     try:
-        plays = load_plays(True, today)
+        plays = load_plays(True, today, PLAYS_DIR)
     except Exception as e:  # noqa: BLE001
         plays = {}
         st.warning(f"Couldn't load the recorded plays: {e}")
@@ -237,7 +246,7 @@ with tabs[-1]:
         s = tk.summarize(plays)
         firsts = sorted(p["first_seen"][:10] for p in plays.values() if p.get("first_seen"))
         st.caption(f"Every ✅ playable side, saved the first time it showed up (since {firsts[0] if firsts else '?'}), graded after "
-                   "the game from Polymarket's own result. Units are at Polymarket's odds when first seen (a stand-in for a "
+                   f"the game from {SOURCE}'s own result. Units are at {SOURCE}'s odds when first seen (a stand-in for a "
                    "sportsbook's price): a win pays the odds, a loss is -1, a push 0. Too few plays means nothing yet.")
         m1, m2, m3, m4 = st.columns(4)
         m1.metric("Record (graded)", f"{s['w']}-{s['l']}" + (f"-{s['push']}" if s["push"] else ""))
