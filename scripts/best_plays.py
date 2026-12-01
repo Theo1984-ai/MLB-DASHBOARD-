@@ -41,6 +41,9 @@ PROP_FOLLOWERS = [
     "draftkings", "fanduel", "williamhill_us", "fanatics",
     "betrivers", "betonlineag", "espnbet",
 ]
+# Books whose prop lines are SAVED in the snapshots for study but never used by the rules, rankings or alerts (those use PROP_FOLLOWERS).
+# Bovada: added 2026-12-01 to test whether counting it as a stale-line book would have helped.
+PROP_STORE_ONLY = ["bovada"]
 _TT_BOOKS_BIG = [
     "draftkings", "fanduel", "williamhill_us", "fanatics", "bovada",
     "betrivers", "betonlineag", "espnbet", "mybookieag", "pointsbetus",
@@ -274,7 +277,7 @@ def snapshot_sport(key, sport, now_et, workers=6):
     if not games:
         return None, quota
 
-    prop_tracked = {"pinnacle"} | set(PROP_FOLLOWERS)
+    prop_tracked = {"pinnacle"} | set(PROP_FOLLOWERS) | set(PROP_STORE_ONLY)
     tt_tracked = {"pinnacle"} | set(cfg["tt_books"])
     errors = []
 
@@ -337,7 +340,7 @@ def snapshot_upcoming_props(key, sport, now_et, days=6, workers=6):
             continue
         if 0 < (gd - now_et.date()).days <= days:
             games.append(ev)
-    tracked = {"pinnacle"} | set(PROP_FOLLOWERS)
+    tracked = {"pinnacle"} | set(PROP_FOLLOWERS) | set(PROP_STORE_ONLY)
     errors = []
 
     def one(ev):
