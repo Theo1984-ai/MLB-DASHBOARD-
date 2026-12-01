@@ -3,7 +3,7 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 2,
+  "n_snapshots": 3,
   "snapshots": [
     {
       "captured_at": "2026-11-30T18:54:24.251693-05:00",
@@ -297,6 +297,76 @@
               "home": {
                 "line": 3.5,
                 "over_price": -140,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Montr\u00e9al Canadiens @ Utah Mammoth",
+          "away_team": "Montr\u00e9al Canadiens",
+          "home_team": "Utah Mammoth",
+          "first_pitch": "2026-12-01T02:40:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -210,
+            "under_price": -144
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -182,
+            "under_price": -176
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -210,
+                "under_price": -144
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -182,
+                "under_price": -176
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-11-30T19:46:06.928222-05:00",
+      "n_games": 2,
+      "games": [
+        {
+          "game": "Chicago Blackhawks @ Winnipeg Jets",
+          "away_team": "Chicago Blackhawks",
+          "home_team": "Winnipeg Jets",
+          "first_pitch": "2026-12-01T00:50:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": 118,
+            "under_price": null
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -146,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": 118,
+                "under_price": null
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -146,
                 "under_price": null
               }
             }
