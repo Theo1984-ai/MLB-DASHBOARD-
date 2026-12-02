@@ -1,107 +1,144 @@
 {
-  "captured_at": "2026-12-01T00:01:23.818410-05:00",
+  "captured_at": "2026-12-01T20:16:13.617761-05:00",
   "sport": "NFL",
   "games": {
-    "Panthers vs. Buccaneers": [
+    "Chiefs vs. Rams": [
       {
         "kind": "Moneyline",
-        "question": "Panthers vs. Buccaneers",
-        "condition_id": "0xe5b053ad780524af3cb1789a70e5269db7cd9ecbe1f25b4d4f02bce3ed896bbc",
-        "volume": 1082560.9,
-        "trades": 2483,
+        "question": "Chiefs vs. Rams",
+        "condition_id": "0x6ab9743b318739e38ff6d702fcd661a95a234ba7faeacb2c690f1824d09a6b3e",
+        "volume": 9820.01,
+        "trades": 257,
         "sides": [
           {
-            "name": "Panthers",
-            "cash": 759218.5,
-            "orders": 1178,
-            "cash_pct": 70.1,
-            "orders_pct": 47.4,
-            "delta": 22.7,
-            "avg": 644.5,
-            "top_wallet_pct": 24,
-            "odds": null
+            "name": "Chiefs",
+            "cash": 6355.06,
+            "orders": 136,
+            "cash_pct": 64.7,
+            "orders_pct": 52.9,
+            "delta": 11.8,
+            "avg": 46.73,
+            "top_wallet_pct": 22,
+            "odds": -125
           },
           {
-            "name": "Buccaneers",
-            "cash": 323342.4,
-            "orders": 1305,
-            "cash_pct": 29.9,
-            "orders_pct": 52.6,
-            "delta": -22.7,
-            "avg": 247.77,
-            "top_wallet_pct": 15,
-            "odds": null
+            "name": "Rams",
+            "cash": 3464.95,
+            "orders": 121,
+            "cash_pct": 35.3,
+            "orders_pct": 47.1,
+            "delta": -11.8,
+            "avg": 28.64,
+            "top_wallet_pct": 49,
+            "odds": 125
           }
         ]
       },
       {
         "kind": "Spread",
-        "question": "Spread: Buccaneers (-3.5)",
-        "condition_id": "0x83facbba0b00b0b92f0c249ff3774a2a8d413b17769dd669feeb1fa83344d8a9",
-        "volume": 500334.83,
-        "trades": 1256,
+        "question": "2H Spread: Chiefs (-4.5)",
+        "condition_id": "0xc9755ff3100d240cf74ee28b13eb246795f84e1fb35f2554384175d6ca7ac2e1",
+        "volume": 5229.28,
+        "trades": 6,
         "sides": [
           {
-            "name": "Buccaneers",
-            "cash": 85269.37,
-            "orders": 649,
-            "cash_pct": 17.0,
-            "orders_pct": 51.7,
-            "delta": -34.6,
-            "avg": 131.39,
-            "top_wallet_pct": 41,
-            "odds": null
+            "name": "Chiefs",
+            "cash": 2614.64,
+            "orders": 3,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 871.55,
+            "top_wallet_pct": 48,
+            "odds": -100
           },
           {
-            "name": "Panthers",
-            "cash": 415065.46,
-            "orders": 607,
-            "cash_pct": 83.0,
-            "orders_pct": 48.3,
-            "delta": 34.6,
-            "avg": 683.8,
-            "top_wallet_pct": 63,
-            "odds": null
+            "name": "Rams",
+            "cash": 2614.64,
+            "orders": 3,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 871.55,
+            "top_wallet_pct": 48,
+            "odds": -100
           }
         ]
       },
       {
         "kind": "Total",
-        "question": "Panthers vs. Buccaneers: O/U 42.5",
-        "condition_id": "0xa5ac3849abd74e01d2afe1a357a4e193b1ca6b7b95437e07d8873dda120f862e",
-        "volume": 114419.5,
-        "trades": 312,
+        "question": "Chiefs vs. Rams: O/U 44.5",
+        "condition_id": "0x9271157e4e1a73f9c3c0dc092e7b139b64e2b646e95a7eb9d77c29af2f2955f5",
+        "volume": 13658.72,
+        "trades": 34,
         "sides": [
           {
             "name": "Over",
-            "cash": 61670.17,
-            "orders": 163,
-            "cash_pct": 53.9,
-            "orders_pct": 52.2,
-            "delta": 1.7,
-            "avg": 378.34,
-            "top_wallet_pct": 21,
-            "odds": null
+            "cash": 1629.35,
+            "orders": 10,
+            "cash_pct": 11.9,
+            "orders_pct": 29.4,
+            "delta": -17.5,
+            "avg": 162.93,
+            "top_wallet_pct": 97,
+            "odds": 135
           },
           {
             "name": "Under",
-            "cash": 52749.33,
-            "orders": 149,
-            "cash_pct": 46.1,
-            "orders_pct": 47.8,
-            "delta": -1.7,
-            "avg": 354.02,
-            "top_wallet_pct": 28,
-            "odds": null
+            "cash": 12029.37,
+            "orders": 24,
+            "cash_pct": 88.1,
+            "orders_pct": 70.6,
+            "delta": 17.5,
+            "avg": 501.22,
+            "top_wallet_pct": 41,
+            "odds": -135
+          }
+        ]
+      }
+    ],
+    "Chiefs vs. Rams - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Patrick Mahomes: Passing Touchdowns O/U 1.5",
+        "condition_id": "0xf8d31c62dfea4cef3068fe77f75a018f43934620a6fe904c29ad53b4d4429f96",
+        "volume": 102.84,
+        "trades": 5,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 102.84,
+            "orders": 5,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 20.57,
+            "top_wallet_pct": 100,
+            "odds": -100
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -100
           }
         ]
       }
     ]
   },
   "meta": {
-    "Panthers vs. Buccaneers": {
-      "start": "2026-12-01T01:15:00+00:00",
-      "slug": "nfl-car-tb-2026-12-01"
+    "Chiefs vs. Rams": {
+      "start": "2026-12-04T01:15:00+00:00",
+      "slug": "nfl-kc-la-2026-12-04"
+    },
+    "Chiefs vs. Rams - Player Props": {
+      "start": "2026-12-04T01:15:00+00:00",
+      "slug": "nfl-kc-la-2026-12-04-player-props"
     }
   }
 }
