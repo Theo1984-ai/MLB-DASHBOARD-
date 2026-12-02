@@ -20,7 +20,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-02T02:45:22.171856-05:00",
+      "t": "2026-12-02T03:15:22.903768-05:00",
       "line": 11.5,
       "price": -118,
       "book": "fanduel",
@@ -28,8 +28,8 @@
       "pin_over": -114,
       "pin_under": -114,
       "edge": 0.0374,
-      "stale": 3,
-      "n_books": 3
+      "stale": 5,
+      "n_books": 5
     },
     "checks": [
       {
@@ -52,6 +52,15 @@
       },
       {
         "t": "2026-12-02T02:45:22.171856-05:00",
+        "pin_line": 10.5,
+        "pin_over": -114,
+        "pin_under": -114,
+        "book_line": 11.5,
+        "book_over": -112,
+        "book_under": -118
+      },
+      {
+        "t": "2026-12-02T03:15:22.903768-05:00",
         "pin_line": 10.5,
         "pin_over": -114,
         "pin_under": -114,
@@ -131,6 +140,15 @@
         "book_line": 6.5,
         "book_over": 105,
         "book_under": -138
+      },
+      {
+        "t": "2026-12-02T03:15:22.903768-05:00",
+        "pin_line": 5.5,
+        "pin_over": -154,
+        "pin_under": 116,
+        "book_line": 6.5,
+        "book_over": 108,
+        "book_under": -142
       }
     ],
     "result": null,
@@ -153,5 +171,67 @@
     "tier_why": [
       "Pinnacle's price leans against this side"
     ]
+  },
+  "2026-12-02|NBA|prop|Brooklyn Nets @ Oklahoma City Thunder|Jared McCain|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Brooklyn Nets @ Oklahoma City Thunder",
+    "who": "Jared McCain",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-03T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-02T03:15:22.903768-05:00",
+      "line": 13.5,
+      "price": -107,
+      "book": "draftkings",
+      "pin_line": 14.5,
+      "pin_over": -106,
+      "pin_under": -125,
+      "edge": 0.0291,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-02T03:15:22.903768-05:00",
+      "line": 13.5,
+      "price": -107,
+      "book": "draftkings",
+      "pin_line": 14.5,
+      "pin_over": -106,
+      "pin_under": -125,
+      "edge": 0.0291,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-02T03:15:22.903768-05:00",
+        "pin_line": 14.5,
+        "pin_over": -106,
+        "pin_under": -125,
+        "book_line": 13.5,
+        "book_over": -107,
+        "book_under": -119
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Oklahoma City Thunder",
+      "opp": "Brooklyn Nets",
+      "scope": "team",
+      "shift": 0.1,
+      "tag": "neutral",
+      "win_prob": 0.827,
+      "fav": "Oklahoma City Thunder",
+      "fav_win_prob": 0.827,
+      "fav_spread": -11.5,
+      "blowout": true,
+      "total": 221.5,
+      "total_over": -109,
+      "total_under": -105
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
