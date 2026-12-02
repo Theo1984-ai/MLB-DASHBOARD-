@@ -184,18 +184,18 @@
     ],
     "Detroit Pistons": [
       {
+        "name": "Jalen Duren",
+        "status": "Out",
+        "pos": "C",
+        "note": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
+        "return": "2026-12-13"
+      },
+      {
         "name": "Cade Cunningham",
         "status": "Out",
         "pos": "G",
         "note": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
         "return": "2026-12-02"
-      },
-      {
-        "name": "Jalen Duren",
-        "status": "Out",
-        "pos": "C",
-        "note": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-        "return": "2026-12-05"
       },
       {
         "name": "Ebuka Okorie",
@@ -387,6 +387,13 @@
     ],
     "Milwaukee Bucks": [
       {
+        "name": "Kasparas Jakucionis",
+        "status": "Out",
+        "pos": "G",
+        "note": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
+        "return": "2026-12-06"
+      },
+      {
         "name": "Myles Turner",
         "status": "Out",
         "pos": "C",
@@ -503,15 +510,8 @@
         "name": "Jaylin Williams",
         "status": "Out",
         "pos": "F",
-        "note": "Williams (back) has been ruled out for Monday's game against the Nets.",
+        "note": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
         "return": "2026-12-09"
-      },
-      {
-        "name": "Nikola Topic",
-        "status": "Out",
-        "pos": "G",
-        "note": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
-        "return": "2026-12-13"
       },
       {
         "name": "Jalen Williams",
@@ -727,7 +727,7 @@
         "name": "Allen Graves",
         "status": "Day-To-Day",
         "pos": "F",
-        "note": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+        "note": "Graves (hip) is listed as probable for Tuesday's game against the Rockets.",
         "return": "2026-12-01"
       }
     ],
@@ -789,8 +789,23 @@
     {
       "id": "401910068",
       "start": "2026-12-02T00:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Indiana Pacers": [
+          "Pascal Siakam",
+          "Ivica Zubac",
+          "Andrew Nembhard",
+          "Aaron Nesmith",
+          "Tyrese Haliburton"
+        ],
+        "Cleveland Cavaliers": [
+          "Jarrett Allen",
+          "Donovan Mitchell",
+          "Sam Merrill",
+          "Peyton Watson",
+          "Jaylon Tyson"
+        ]
+      },
       "probables": {},
       "home": "Cleveland Cavaliers",
       "away": "Indiana Pacers"
@@ -798,8 +813,23 @@
     {
       "id": "401910069",
       "start": "2026-12-02T00:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Memphis Grizzlies": [
+          "Kris Murray",
+          "Cedric Coward",
+          "Jaylen Wells",
+          "Isaiah Stewart",
+          "Ty Jerome"
+        ],
+        "Philadelphia 76ers": [
+          "LeBron James",
+          "Dominick Barlow",
+          "Joel Embiid",
+          "Tyrese Maxey",
+          "VJ Edgecombe"
+        ]
+      },
       "probables": {},
       "home": "Philadelphia 76ers",
       "away": "Memphis Grizzlies"
@@ -860,5 +890,5 @@
     }
   ],
   "date": "2026-12-01",
-  "fetched": "2026-12-01T18:45:45.804368-05:00"
+  "fetched": "2026-12-01T19:15:40.819338-05:00"
 }
