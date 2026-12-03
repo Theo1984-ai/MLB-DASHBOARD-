@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T18:46:19.542733-05:00",
+  "captured_at": "2026-12-02T19:16:28.789395-05:00",
   "sport": "CFB",
   "games": {
     "Jacksonville State vs. Liberty": [
@@ -96,12 +96,111 @@
           }
         ]
       }
+    ],
+    "Louisiana Tech vs. Georgia Southern": [
+      {
+        "kind": "Moneyline",
+        "question": "Louisiana Tech vs. Georgia Southern",
+        "condition_id": "0x942445917bf7a1090eed85db1a748cd1468b9f0cc4b28bb2af3779059423e16a",
+        "volume": 489.77,
+        "trades": 21,
+        "sides": [
+          {
+            "name": "Louisiana Tech",
+            "cash": 214.56,
+            "orders": 9,
+            "cash_pct": 43.8,
+            "orders_pct": 42.9,
+            "delta": 1.0,
+            "avg": 23.84,
+            "top_wallet_pct": 83,
+            "odds": 141
+          },
+          {
+            "name": "Georgia Southern",
+            "cash": 275.21,
+            "orders": 12,
+            "cash_pct": 56.2,
+            "orders_pct": 57.1,
+            "delta": -1.0,
+            "avg": 22.93,
+            "top_wallet_pct": 42,
+            "odds": -141
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Georgia Southern (-1.5)",
+        "condition_id": "0x4677ea549456cb37165f7eaea049e1a475064fc0304d3fdc5fe8c4be2428c53c",
+        "volume": 3816.72,
+        "trades": 8,
+        "sides": [
+          {
+            "name": "Georgia Southern",
+            "cash": 3603.57,
+            "orders": 4,
+            "cash_pct": 94.4,
+            "orders_pct": 50.0,
+            "delta": 44.4,
+            "avg": 900.89,
+            "top_wallet_pct": 83,
+            "odds": -130
+          },
+          {
+            "name": "Louisiana Tech",
+            "cash": 213.15,
+            "orders": 4,
+            "cash_pct": 5.6,
+            "orders_pct": 50.0,
+            "delta": -44.4,
+            "avg": 53.29,
+            "top_wallet_pct": 98,
+            "odds": 130
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Louisiana Tech vs. Georgia Southern: O/U 53.5",
+        "condition_id": "0x30d56c9fb278f585359e4925e6782bbabff7870a844994d74ba85343a9e97474",
+        "volume": 339.62,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 113
+          },
+          {
+            "name": "Under",
+            "cash": 339.62,
+            "orders": 4,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 84.9,
+            "top_wallet_pct": 89,
+            "odds": -113
+          }
+        ]
+      }
     ]
   },
   "meta": {
     "Jacksonville State vs. Liberty": {
       "start": "2026-12-04T23:00:00+00:00",
       "slug": "cfb-jaxst-librty-2026-12-04"
+    },
+    "Louisiana Tech vs. Georgia Southern": {
+      "start": "2026-12-05T00:00:00+00:00",
+      "slug": "cfb-loutch-gas-2026-12-04"
     }
   }
 }
