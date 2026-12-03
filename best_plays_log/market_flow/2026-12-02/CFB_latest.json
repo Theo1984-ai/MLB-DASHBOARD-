@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T19:46:57.797623-05:00",
+  "captured_at": "2026-12-02T20:16:34.833654-05:00",
   "sport": "CFB",
   "games": {
     "Jacksonville State vs. Liberty": [
@@ -191,6 +191,165 @@
           }
         ]
       }
+    ],
+    "San Diego State vs. Boise State": [
+      {
+        "kind": "Moneyline",
+        "question": "San Diego State vs. Boise State",
+        "condition_id": "0x6e61579855e255afaf493b950580d59adc192913a8a5dd577968b83216fe080b",
+        "volume": 1682.28,
+        "trades": 29,
+        "sides": [
+          {
+            "name": "San Diego State",
+            "cash": 66.15,
+            "orders": 8,
+            "cash_pct": 3.9,
+            "orders_pct": 27.6,
+            "delta": -23.7,
+            "avg": 8.27,
+            "top_wallet_pct": 69,
+            "odds": 669
+          },
+          {
+            "name": "Boise State",
+            "cash": 1616.13,
+            "orders": 21,
+            "cash_pct": 96.1,
+            "orders_pct": 72.4,
+            "delta": 23.7,
+            "avg": 76.96,
+            "top_wallet_pct": 91,
+            "odds": -669
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Boise State (-17.5)",
+        "condition_id": "0xb8554d8e7dc4dddbedbca96c9fecbf6affc48fa656d5462de214fb3c673791a7",
+        "volume": 177.31,
+        "trades": 5,
+        "sides": [
+          {
+            "name": "Boise State",
+            "cash": 125.26,
+            "orders": 3,
+            "cash_pct": 70.6,
+            "orders_pct": 60.0,
+            "delta": 10.6,
+            "avg": 41.75,
+            "top_wallet_pct": 75,
+            "odds": 102
+          },
+          {
+            "name": "San Diego State",
+            "cash": 52.05,
+            "orders": 2,
+            "cash_pct": 29.4,
+            "orders_pct": 40.0,
+            "delta": -10.6,
+            "avg": 26.02,
+            "top_wallet_pct": 100,
+            "odds": -102
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "San Diego State vs. Boise State: O/U 57.5",
+        "condition_id": "0xb33e79ca3b82a47bb8ed45906bd904b66cca0a4bffb2bffe66ab9a78c8e00846",
+        "volume": 1997.11,
+        "trades": 17,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 656.35,
+            "orders": 9,
+            "cash_pct": 32.9,
+            "orders_pct": 52.9,
+            "delta": -20.1,
+            "avg": 72.93,
+            "top_wallet_pct": 88,
+            "odds": -102
+          },
+          {
+            "name": "Under",
+            "cash": 1340.76,
+            "orders": 8,
+            "cash_pct": 67.1,
+            "orders_pct": 47.1,
+            "delta": 20.1,
+            "avg": 167.6,
+            "top_wallet_pct": 87,
+            "odds": 102
+          }
+        ]
+      }
+    ],
+    "Texas Tech vs. Utah": [
+      {
+        "kind": "Moneyline",
+        "question": "Texas Tech vs. Utah",
+        "condition_id": "0x2375119fb994685c52db8574c2a3fc2031132260016183812335f3b44e57ff32",
+        "volume": 3885.0,
+        "trades": 61,
+        "sides": [
+          {
+            "name": "Texas Tech",
+            "cash": 1005.04,
+            "orders": 24,
+            "cash_pct": 25.9,
+            "orders_pct": 39.3,
+            "delta": -13.5,
+            "avg": 41.88,
+            "top_wallet_pct": 78,
+            "odds": 130
+          },
+          {
+            "name": "Utah",
+            "cash": 2879.96,
+            "orders": 37,
+            "cash_pct": 74.1,
+            "orders_pct": 60.7,
+            "delta": 13.5,
+            "avg": 77.84,
+            "top_wallet_pct": 78,
+            "odds": -130
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Utah (-2.5)",
+        "condition_id": "0x9ab96e8e3372c4a0686126561a4636b4230e7c8930b18b9b0d748cd9e22cc02d",
+        "volume": 317.06,
+        "trades": 3,
+        "sides": [
+          {
+            "name": "Utah",
+            "cash": 317.06,
+            "orders": 3,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 105.69,
+            "top_wallet_pct": 37,
+            "odds": -106
+          },
+          {
+            "name": "Texas Tech",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 106
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -201,6 +360,14 @@
     "Louisiana Tech vs. Georgia Southern": {
       "start": "2026-12-05T00:00:00+00:00",
       "slug": "cfb-loutch-gas-2026-12-04"
+    },
+    "San Diego State vs. Boise State": {
+      "start": "2026-12-05T01:00:00+00:00",
+      "slug": "cfb-sdst-boise-2026-12-04"
+    },
+    "Texas Tech vs. Utah": {
+      "start": "2026-12-05T01:00:00+00:00",
+      "slug": "cfb-txtech-utah-2026-12-04"
     }
   }
 }
