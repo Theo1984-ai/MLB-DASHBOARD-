@@ -2661,6 +2661,15 @@
         "book_line": 76.5,
         "book_over": -116,
         "book_under": -108
+      },
+      {
+        "t": "2026-12-02T21:15:21.660999-05:00",
+        "pin_line": 76.5,
+        "pin_over": -110,
+        "pin_under": -114,
+        "book_line": 76.5,
+        "book_over": -116,
+        "book_under": -108
       }
     ],
     "result": null,
@@ -4888,6 +4897,15 @@
         "book_line": 87.5,
         "book_over": -108,
         "book_under": -116
+      },
+      {
+        "t": "2026-12-02T21:15:21.660999-05:00",
+        "pin_line": 86.5,
+        "pin_over": -111,
+        "pin_under": -113,
+        "book_line": 87.5,
+        "book_over": -108,
+        "book_under": -116
       }
     ],
     "result": null,
@@ -6333,6 +6351,15 @@
         "book_line": 110.5,
         "book_over": -114,
         "book_under": -106
+      },
+      {
+        "t": "2026-12-02T21:15:21.660999-05:00",
+        "pin_line": 110.5,
+        "pin_over": -117,
+        "pin_under": 101,
+        "book_line": 110.5,
+        "book_over": -118,
+        "book_under": -104
       }
     ],
     "result": null,
@@ -7633,6 +7660,15 @@
         "book_line": 86.5,
         "book_over": -120,
         "book_under": -104
+      },
+      {
+        "t": "2026-12-02T21:15:21.660999-05:00",
+        "pin_line": 86.5,
+        "pin_over": -125,
+        "pin_under": -101,
+        "book_line": 87.5,
+        "book_over": -118,
+        "book_under": -106
       }
     ],
     "result": null,
@@ -12389,6 +12425,71 @@
     "tier_why": [
       "every book is off Pinnacle",
       "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-02|NBA|team total|Minnesota Timberwolves @ Los Angeles Clippers|Los Angeles Clippers|team total|UNDER": {
+    "sport": "NBA",
+    "kind": "team total",
+    "game": "Minnesota Timberwolves @ Los Angeles Clippers",
+    "who": "Los Angeles Clippers",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-03T03:40:00Z",
+    "first_seen": {
+      "t": "2026-12-02T21:15:21.660999-05:00",
+      "line": 108.5,
+      "price": -118,
+      "book": "fanduel",
+      "pin_line": 105.5,
+      "pin_over": -121,
+      "pin_under": 104,
+      "edge": 0.0347,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-02T21:15:21.660999-05:00",
+      "line": 108.5,
+      "price": -118,
+      "book": "fanduel",
+      "pin_line": 105.5,
+      "pin_over": -121,
+      "pin_under": 104,
+      "edge": 0.0347,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-02T21:15:21.660999-05:00",
+        "pin_line": 105.5,
+        "pin_over": -121,
+        "pin_under": 104,
+        "book_line": 108.5,
+        "book_over": -104,
+        "book_under": -118
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Los Angeles Clippers",
+      "opp": "Minnesota Timberwolves",
+      "scope": "team",
+      "shift": null,
+      "tag": "n/a",
+      "win_prob": 0.403,
+      "fav": "Minnesota Timberwolves",
+      "fav_win_prob": 0.597,
+      "fav_spread": -4.0,
+      "blowout": false,
+      "total": 218.0,
+      "total_over": -116,
+      "total_under": 101
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle"
     ]
   }
 }
