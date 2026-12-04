@@ -20,14 +20,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-04T08:15:23.078800-05:00",
+      "t": "2026-12-04T08:45:24.100253-05:00",
       "line": 7.5,
       "price": 102,
       "book": "fanduel",
       "pin_line": 6.5,
-      "pin_over": -132,
-      "pin_under": 100,
-      "edge": 0.0732,
+      "pin_over": -174,
+      "pin_under": 130,
+      "edge": 0.0114,
       "stale": 5,
       "n_books": 5
     },
@@ -181,6 +181,15 @@
         "pin_line": 6.5,
         "pin_over": -132,
         "pin_under": 100,
+        "book_line": 7.5,
+        "book_over": -136,
+        "book_under": 102
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 6.5,
+        "pin_over": -174,
+        "pin_under": 130,
         "book_line": 7.5,
         "book_over": -136,
         "book_under": 102
@@ -386,6 +395,15 @@
       },
       {
         "t": "2026-12-04T08:15:23.078800-05:00",
+        "pin_line": 33.5,
+        "pin_over": 108,
+        "pin_under": -127,
+        "book_line": 31.5,
+        "book_over": -102,
+        "book_under": -125
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
         "pin_line": 33.5,
         "pin_over": 108,
         "pin_under": -127,
@@ -601,6 +619,15 @@
         "book_line": 6.5,
         "book_over": 108,
         "book_under": -143
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 5.5,
+        "pin_over": -159,
+        "pin_under": 119,
+        "book_line": 6.5,
+        "book_over": 108,
+        "book_under": -143
       }
     ],
     "result": null,
@@ -782,6 +809,15 @@
         "book_line": 5.5,
         "book_over": 100,
         "book_under": -136
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 4.5,
+        "pin_over": -151,
+        "pin_under": 113,
+        "book_line": 5.5,
+        "book_over": 100,
+        "book_under": -136
       }
     ],
     "result": null,
@@ -945,6 +981,15 @@
         "book_line": 10.5,
         "book_over": -127,
         "book_under": -101
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 10.5,
+        "pin_over": -120,
+        "pin_under": -110,
+        "book_line": 10.5,
+        "book_over": -127,
+        "book_under": -101
       }
     ],
     "result": null,
@@ -1007,6 +1052,15 @@
         "book_line": 69.5,
         "book_over": -120,
         "book_under": -104
+      },
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 68.5,
+        "pin_over": -119,
+        "pin_under": -105,
+        "book_line": 69.5,
+        "book_over": -108,
+        "book_under": -116
       }
     ],
     "result": null,
@@ -1029,5 +1083,67 @@
     "tier_why": [
       "every book is off Pinnacle"
     ]
+  },
+  "2026-12-04|NCAAB|team total|Merrimack Warriors @ Siena Saints|Siena Saints|team total|UNDER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "Merrimack Warriors @ Siena Saints",
+    "who": "Siena Saints",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-05T00:00:00Z",
+    "first_seen": {
+      "t": "2026-12-04T08:45:24.100253-05:00",
+      "line": 77.5,
+      "price": -104,
+      "book": "fanduel",
+      "pin_line": 76.5,
+      "pin_over": -121,
+      "pin_under": -103,
+      "edge": 0.0111,
+      "stale": 3,
+      "n_books": 4
+    },
+    "last_seen": {
+      "t": "2026-12-04T08:45:24.100253-05:00",
+      "line": 77.5,
+      "price": -104,
+      "book": "fanduel",
+      "pin_line": 76.5,
+      "pin_over": -121,
+      "pin_under": -103,
+      "edge": 0.0111,
+      "stale": 3,
+      "n_books": 4
+    },
+    "checks": [
+      {
+        "t": "2026-12-04T08:45:24.100253-05:00",
+        "pin_line": 76.5,
+        "pin_over": -121,
+        "pin_under": -103,
+        "book_line": 77.5,
+        "book_over": -120,
+        "book_under": -104
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Siena Saints",
+      "opp": "Merrimack Warriors",
+      "scope": "team",
+      "shift": 0.03,
+      "tag": "neutral",
+      "win_prob": 0.642,
+      "fav": "Siena Saints",
+      "fav_win_prob": 0.642,
+      "fav_spread": -4.5,
+      "blowout": false,
+      "total": 150.5,
+      "total_over": -108,
+      "total_under": -113
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
