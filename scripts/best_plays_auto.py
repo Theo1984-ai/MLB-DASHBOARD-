@@ -123,21 +123,6 @@ def minutes_since_last_run(now_et):
         return None
 
 
-def send_alerts(plays, log, date, now_et, iso, inj=None):
-    """Telegram the best new plays once (needs the two secrets; the Automation page can switch it off)."""
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not (token and chat):
-        return
-    if load("automation_config.json").get("jobs", {}).get("telegram_alerts") is False:
-        print("Telegram alerts are switched off on the Automation page.")
-        return
-    picks = alerts.pick_alerts(plays, log, date, now_et, inj=inj)
-    if picks and alerts.send_telegram(token, chat, alerts.format_alert(picks, inj)):
-        for pid, _ in picks:
-            log[pid]["alerted"] = iso
-        print(f"Telegram: sent {len(picks)} alert(s)")
-
-
 def refresh_injuries(date, errors):
     """Fetch ESPN injuries and lineups for every sport and save them (only when changed).
     Returns {sport: {"teams": ...}} for the alerts; a sport that fails keeps its last saved copy."""
@@ -312,7 +297,6 @@ def main():
         log = load(f"{LOG_DIR}/picks/{date}.json")
         new = bp.update_log(log, plays, iso, date)
         checked = sum(bp.add_checks(log, r["props_snap"], r["tt_snap"], iso) for r in snaps.values())
-        send_alerts(plays, log, date, now_et, iso, inj)
         gh.save_json(TOKEN, OWNER, REPO, f"{LOG_DIR}/picks/{date}.json", log,
                      commit_msg=f"Best plays log {date}: {new} new picks, {checked} checks")
         try:
