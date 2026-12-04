@@ -8,6 +8,10 @@ Telegram alerts for the plays the First Seen record shows have done best:
                                                       every other threes Over is still sent, in its own section
                                                       (all threes Overs: 69%, +6%; the non-core ones are 63%, -3%)
 
+  NCAAB team total, OVER (Top Plays rule)             a BetRivers line 3-4 points below Pinnacle's, priced -160 to -199, Over side only:
+                                                      96-40 (71%, +9% ROI) in the back-test; the Unders of that rule lost, so they are not sent.
+                                                      Read from the NCAAB line alerts, sent in its own message.
+
 Each half hour, after the First Seen log is updated, every matching play whose game has not started is sent once. Core plays
 (and NHL shots) come first under a star heading, then the other NBA threes Overs under their own heading. NBA threes also
 show the player's last 5 games (threes made and attempted, from the saved box scores). It uses the same secrets
@@ -26,6 +30,7 @@ from scripts import top_plays as tp
 from scripts.best_plays_alerts import APP_URL, EASTERN, send_telegram
 
 SENT_SUB = "filter_alerts"
+NCAAB_ALERT_SUB = "line_alert_results/NCAAB"
 # (sport, market, side, minimum books stale at the first sighting or the latest check)
 RULES = (
     ("NHL", "shots_on_goal", "OVER", 2),
@@ -171,6 +176,49 @@ def format_alert(picks, inj=None):
     return "\n".join(lines)
 
 
+def team_key(rec):
+    return f"team|{rec['game']}|{rec['who']}|{rec['commence_time'][:10]}"
+
+
+def pick_ncaab(alerts, sent, now_et, cfg=CFG):
+    """
+    New NCAAB team-total Overs that pass the Top Plays rule: [(pick id, play)], soonest game first. `alerts` is {pick id: line alert
+    record} (best_plays_log/line_alert_results/NCAAB). One alert per team and game (a re-alert at a moved line is skipped).
+    """
+    if now_et.hour >= cfg["quiet_start"] or now_et.hour < cfg["quiet_end"]:
+        return []
+    out, teams = [], set()
+    for pid, raw in sorted(alerts.items(), key=lambda kv: (kv[1]["commence_time"], kv[1]["first_seen"]["t"])):
+        if pid in sent or (raw.get("result") or {}).get("outcome"):
+            continue
+        rec = tp.alert_to_rec(raw)
+        if rec["bet"] != "OVER" or not tp.alert_matches(rec):
+            continue
+        tkey = team_key(rec)
+        if tkey in sent or tkey in teams:
+            continue
+        tip = _parse(rec["commence_time"])
+        if tip - now_et < timedelta(minutes=cfg["min_minutes_to_start"]):
+            continue
+        if now_et - _parse(rec["first_seen"]["t"]) > timedelta(hours=cfg["max_age_hours"]):
+            continue
+        teams.add(tkey)
+        f = rec["first_seen"]
+        out.append((pid, {**rec, "line": f["line"], "price": f["price"], "book": f["book"], "pin_line": f["pin_line"], "gap": f["gap"]}))
+    return out
+
+
+def format_ncaab(picks):
+    lines = ["🏀 College basketball team-total Over (Top Plays rule: line 3-4 below Pinnacle, -160 to -199, BetRivers). "
+             "Back-test 96-40, +9% ROI, small sample: keep stakes small."]
+    for _, p in picks:
+        start = _parse(p["commence_time"]).astimezone(EASTERN).strftime("%I:%M %p").lstrip("0")
+        lines.append(f"\n🏀 {p['who']}: team total OVER {p['line']} @ {bp.BOOK_DISPLAY.get(p['book'], p['book'])} {p['price']:+d}\n"
+                     f"Pinnacle {p['pin_line']:g} (gap {p['gap']:g}) · {p['game']} · {start} ET")
+    lines.append(f"\nCheck the price first, the line can move. {APP_URL}")
+    return "\n".join(lines)
+
+
 def run(date, now_et, iso, load, save, inj=None, log_dir="best_plays_log", urlopen=None, list_names=None):
     """
     Send the new matching plays of today's and tomorrow's First Seen logs. Returns the number sent.
@@ -207,7 +255,11 @@ def run(date, now_et, iso, load, save, inj=None, log_dir="best_plays_log", urlop
     trips = []
     for d, log in ({date: live} if live is not None else logs).items():     # ... and falls back to the First Seen log
         trips += pick_triples(log, sent | {k for k, _ in trips}, now_et, d, inj)
-    if not picks and not trips:
+    alerts = {}                                     # NCAAB team-total line alerts (yesterday, today, tomorrow)
+    for d in ((now_et - timedelta(days=1)).strftime("%Y-%m-%d"), date, (now_et + timedelta(days=1)).strftime("%Y-%m-%d")):
+        alerts.update(load(f"{log_dir}/{NCAAB_ALERT_SUB}/{d}.json") or {})
+    ncaab = pick_ncaab(alerts, sent, now_et)
+    if not picks and not trips and not ncaab:
         return 0
     kw = {"urlopen": urlopen} if urlopen else {}
     n, step = 0, CFG["plays_per_message"]
@@ -224,6 +276,14 @@ def run(date, now_et, iso, load, save, inj=None, log_dir="best_plays_log", urlop
             break
         for key, _ in chunk:
             today_sent[key] = iso
+        n += len(chunk)
+    for i in range(0, len(ncaab), CFG["plays_per_message"]):                    # NCAAB team-total Overs: their own message(s)
+        chunk = ncaab[i:i + CFG["plays_per_message"]]
+        if not send_telegram(token, chat, format_ncaab(chunk), **kw):
+            break
+        for pid, p in chunk:
+            today_sent[pid] = iso
+            today_sent[team_key(p)] = iso
         n += len(chunk)
     if n:
         save(path, today_sent, f"Telegram filter alerts {date}: {n} sent")
