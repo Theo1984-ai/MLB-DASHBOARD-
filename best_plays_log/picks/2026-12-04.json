@@ -20,14 +20,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-04T01:15:21.366393-05:00",
+      "t": "2026-12-04T01:45:22.264487-05:00",
       "line": 7.5,
-      "price": 102,
-      "book": "fanduel",
+      "price": 100,
+      "book": "betonlineag",
       "pin_line": 6.5,
       "pin_over": -142,
       "pin_under": 107,
-      "edge": 0.0571,
+      "edge": 0.0521,
       "stale": 5,
       "n_books": 5
     },
@@ -58,6 +58,15 @@
         "book_line": 7.5,
         "book_over": -136,
         "book_under": 102
+      },
+      {
+        "t": "2026-12-04T01:45:22.264487-05:00",
+        "pin_line": 6.5,
+        "pin_over": -142,
+        "pin_under": 107,
+        "book_line": 7.5,
+        "book_over": -132,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -102,7 +111,7 @@
       "n_books": 4
     },
     "last_seen": {
-      "t": "2026-12-04T01:15:21.366393-05:00",
+      "t": "2026-12-04T01:45:22.264487-05:00",
       "line": 31.5,
       "price": -104,
       "book": "fanduel",
@@ -134,6 +143,15 @@
       },
       {
         "t": "2026-12-04T01:15:21.366393-05:00",
+        "pin_line": 33.5,
+        "pin_over": 107,
+        "pin_under": -125,
+        "book_line": 31.5,
+        "book_over": -104,
+        "book_under": -122
+      },
+      {
+        "t": "2026-12-04T01:45:22.264487-05:00",
         "pin_line": 33.5,
         "pin_over": 107,
         "pin_under": -125,
@@ -223,6 +241,15 @@
         "book_line": 6.5,
         "book_over": 104,
         "book_under": -137
+      },
+      {
+        "t": "2026-12-04T01:45:22.264487-05:00",
+        "pin_line": 5.5,
+        "pin_over": -159,
+        "pin_under": 119,
+        "book_line": 6.5,
+        "book_over": 104,
+        "book_under": -137
       }
     ],
     "result": null,
@@ -239,6 +266,70 @@
       "blowout": false,
       "total": 222.5,
       "total_over": -112,
+      "total_under": 100
+    },
+    "tier": "B",
+    "tier_why": [
+      "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-04|NBA|prop|San Antonio Spurs @ Dallas Mavericks|Dylan Harper|rebounds|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "San Antonio Spurs @ Dallas Mavericks",
+    "who": "Dylan Harper",
+    "market": "rebounds",
+    "bet": "UNDER",
+    "commence_time": "2026-12-05T02:40:00Z",
+    "first_seen": {
+      "t": "2026-12-04T01:45:22.264487-05:00",
+      "line": 5.5,
+      "price": -136,
+      "book": "betrivers",
+      "pin_line": 4.5,
+      "pin_over": -158,
+      "pin_under": 118,
+      "edge": 0.0274,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-04T01:45:22.264487-05:00",
+      "line": 5.5,
+      "price": -136,
+      "book": "betrivers",
+      "pin_line": 4.5,
+      "pin_over": -158,
+      "pin_under": 118,
+      "edge": 0.0274,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-04T01:45:22.264487-05:00",
+        "pin_line": 4.5,
+        "pin_over": -158,
+        "pin_under": 118,
+        "book_line": 5.5,
+        "book_over": 100,
+        "book_under": -136
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "San Antonio Spurs",
+      "opp": "Dallas Mavericks",
+      "scope": "team",
+      "shift": 0.13,
+      "tag": "n/a",
+      "win_prob": 0.737,
+      "fav": "San Antonio Spurs",
+      "fav_win_prob": 0.737,
+      "fav_spread": -8.5,
+      "blowout": false,
+      "total": 222.5,
+      "total_over": -114,
       "total_under": 100
     },
     "tier": "B",
