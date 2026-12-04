@@ -20,7 +20,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-04T02:15:19.521528-05:00",
+      "t": "2026-12-04T02:45:24.213248-05:00",
       "line": 7.5,
       "price": 102,
       "book": "fanduel",
@@ -70,6 +70,15 @@
       },
       {
         "t": "2026-12-04T02:15:19.521528-05:00",
+        "pin_line": 6.5,
+        "pin_over": -142,
+        "pin_under": 107,
+        "book_line": 7.5,
+        "book_over": -136,
+        "book_under": 102
+      },
+      {
+        "t": "2026-12-04T02:45:24.213248-05:00",
         "pin_line": 6.5,
         "pin_over": -142,
         "pin_under": 107,
@@ -170,6 +179,15 @@
       },
       {
         "t": "2026-12-04T02:15:19.521528-05:00",
+        "pin_line": 33.5,
+        "pin_over": 107,
+        "pin_under": -125,
+        "book_line": 31.5,
+        "book_over": -104,
+        "book_under": -122
+      },
+      {
+        "t": "2026-12-04T02:45:24.213248-05:00",
         "pin_line": 33.5,
         "pin_over": 107,
         "pin_under": -125,
@@ -277,6 +295,15 @@
         "book_line": 6.5,
         "book_over": 104,
         "book_under": -137
+      },
+      {
+        "t": "2026-12-04T02:45:24.213248-05:00",
+        "pin_line": 5.5,
+        "pin_over": -159,
+        "pin_under": 119,
+        "book_line": 6.5,
+        "book_over": 108,
+        "book_under": -143
       }
     ],
     "result": null,
@@ -321,14 +348,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-04T02:15:19.521528-05:00",
+      "t": "2026-12-04T02:45:24.213248-05:00",
       "line": 5.5,
       "price": -136,
       "book": "betrivers",
       "pin_line": 4.5,
-      "pin_over": -158,
-      "pin_under": 118,
-      "edge": 0.0274,
+      "pin_over": -151,
+      "pin_under": 113,
+      "edge": 0.0375,
       "stale": 4,
       "n_books": 5
     },
@@ -347,6 +374,15 @@
         "pin_line": 4.5,
         "pin_over": -158,
         "pin_under": 118,
+        "book_line": 5.5,
+        "book_over": 100,
+        "book_under": -136
+      },
+      {
+        "t": "2026-12-04T02:45:24.213248-05:00",
+        "pin_line": 4.5,
+        "pin_over": -151,
+        "pin_under": 113,
         "book_line": 5.5,
         "book_over": 100,
         "book_under": -136
@@ -372,5 +408,67 @@
     "tier_why": [
       "Pinnacle's price leans against this side"
     ]
+  },
+  "2026-12-04|NBA|prop|San Antonio Spurs @ Dallas Mavericks|Devin Vassell|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "San Antonio Spurs @ Dallas Mavericks",
+    "who": "Devin Vassell",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-05T02:40:00Z",
+    "first_seen": {
+      "t": "2026-12-04T02:45:24.213248-05:00",
+      "line": 11.5,
+      "price": -119,
+      "book": "draftkings",
+      "pin_line": 10.5,
+      "pin_over": -120,
+      "pin_under": -110,
+      "edge": 0.0254,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-04T02:45:24.213248-05:00",
+      "line": 11.5,
+      "price": -119,
+      "book": "draftkings",
+      "pin_line": 10.5,
+      "pin_over": -120,
+      "pin_under": -110,
+      "edge": 0.0254,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-04T02:45:24.213248-05:00",
+        "pin_line": 10.5,
+        "pin_over": -120,
+        "pin_under": -110,
+        "book_line": 11.5,
+        "book_over": -107,
+        "book_under": -119
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "San Antonio Spurs",
+      "opp": "Dallas Mavericks",
+      "scope": "team",
+      "shift": 1.0,
+      "tag": "conflicts",
+      "win_prob": 0.74,
+      "fav": "San Antonio Spurs",
+      "fav_win_prob": 0.74,
+      "fav_spread": -8.5,
+      "blowout": false,
+      "total": 225.0,
+      "total_over": -107,
+      "total_under": -107
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
