@@ -3,7 +3,7 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 2,
+  "n_snapshots": 3,
   "snapshots": [
     {
       "captured_at": "2026-12-04T14:34:34.619134-05:00",
@@ -265,6 +265,140 @@
               "home": {
                 "line": 3.5,
                 "over_price": -144,
+                "under_price": -215
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-12-04T15:10:19.007029-05:00",
+      "n_games": 4,
+      "games": [
+        {
+          "game": "San Jose Sharks @ New York Islanders",
+          "away_team": "San Jose Sharks",
+          "home_team": "New York Islanders",
+          "first_pitch": "2026-12-05T00:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -160,
+            "under_price": -200
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -118,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -160,
+                "under_price": -200
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -118,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Chicago Blackhawks @ St Louis Blues",
+          "away_team": "Chicago Blackhawks",
+          "home_team": "St Louis Blues",
+          "first_pitch": "2026-12-05T01:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": 112,
+            "under_price": null
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -142,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": 112,
+                "under_price": null
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -142,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Buffalo Sabres @ Vancouver Canucks",
+          "away_team": "Buffalo Sabres",
+          "home_team": "Vancouver Canucks",
+          "first_pitch": "2026-12-05T02:10:00Z",
+          "away": {
+            "line": 3.5,
+            "over_price": -128,
+            "under_price": null
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -148,
+            "under_price": -215
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 3.5,
+                "over_price": -128,
+                "under_price": null
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -148,
+                "under_price": -215
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Seattle Kraken @ Anaheim Ducks",
+          "away_team": "Seattle Kraken",
+          "home_team": "Anaheim Ducks",
+          "first_pitch": "2026-12-05T03:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -140,
+            "under_price": null
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -140,
+            "under_price": -215
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -140,
+                "under_price": null
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -140,
                 "under_price": -215
               }
             }
