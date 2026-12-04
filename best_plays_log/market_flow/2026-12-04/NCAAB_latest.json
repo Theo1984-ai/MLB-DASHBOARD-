@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-04T02:47:01.700528-05:00",
+  "captured_at": "2026-12-04T08:16:39.353364-05:00",
   "sport": "NCAAB",
   "games": {
     "Jarvis Christian Bulldogs vs. Prairie View A&M Panthers": [
@@ -7,35 +7,66 @@
         "kind": "Moneyline",
         "question": "Jarvis Christian Bulldogs vs. Prairie View A&M Panthers",
         "condition_id": "0x7cd693cb816d5e622e9c2072d0630096a3b04da4bfd50b8ca0d1d953322e1da1",
-        "volume": 9.69,
-        "trades": 1,
+        "volume": 22.47,
+        "trades": 3,
         "sides": [
           {
             "name": "Jarvis Christian Bulldogs",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
-            "odds": 142
+            "cash": 2.91,
+            "orders": 1,
+            "cash_pct": 13.0,
+            "orders_pct": 33.3,
+            "delta": -20.4,
+            "avg": 2.91,
+            "top_wallet_pct": 100,
+            "odds": 6352
           },
           {
             "name": "Prairie View A&M Panthers",
-            "cash": 9.69,
-            "orders": 1,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 9.69,
-            "top_wallet_pct": 100,
-            "odds": -142
+            "cash": 19.56,
+            "orders": 2,
+            "cash_pct": 87.0,
+            "orders_pct": 66.7,
+            "delta": 20.4,
+            "avg": 9.78,
+            "top_wallet_pct": 50,
+            "odds": -6352
           }
         ]
       }
     ],
     "Brown Bears vs. Bryant Bulldogs": [
+      {
+        "kind": "Moneyline",
+        "question": "Brown Bears vs. Bryant Bulldogs",
+        "condition_id": "0x420e1ad89a9deb8bfe64c49b5f7608d4ff95c68be40badd1df132a13ed03f54e",
+        "volume": 348.5,
+        "trades": 7,
+        "sides": [
+          {
+            "name": "Brown Bears",
+            "cash": 345.5,
+            "orders": 6,
+            "cash_pct": 99.1,
+            "orders_pct": 85.7,
+            "delta": 13.4,
+            "avg": 57.58,
+            "top_wallet_pct": 100,
+            "odds": 127
+          },
+          {
+            "name": "Bryant Bulldogs",
+            "cash": 3.0,
+            "orders": 1,
+            "cash_pct": 0.9,
+            "orders_pct": 14.3,
+            "delta": -13.4,
+            "avg": 3.0,
+            "top_wallet_pct": 100,
+            "odds": -127
+          }
+        ]
+      },
       {
         "kind": "Total",
         "question": "Brown Bears vs. Bryant Bulldogs: O/U 141.5",
@@ -52,7 +83,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 147
+            "odds": 156
           },
           {
             "name": "Under",
@@ -63,7 +94,7 @@
             "delta": 0.0,
             "avg": 3.2,
             "top_wallet_pct": 100,
-            "odds": -147
+            "odds": -156
           }
         ]
       }
@@ -99,6 +130,68 @@
             "odds": -239
           }
         ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Tennessee State Tigers (-19.5)",
+        "condition_id": "0x559f22d8eb0128e7d333e66d7282512c3415aeffe3951b33f8543631f3310a51",
+        "volume": 4.2,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Tennessee State Tigers",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 488
+          },
+          {
+            "name": "Grambling State Tigers",
+            "cash": 4.2,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 4.2,
+            "top_wallet_pct": 100,
+            "odds": -488
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Grambling State Tigers vs. Tennessee State Tigers: O/U 152.5",
+        "condition_id": "0x769f00d03984c8c5cc5604ed5293ac466401e912f422ff7e8919abb4ee52e566",
+        "volume": 2.25,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -127
+          },
+          {
+            "name": "Under",
+            "cash": 2.25,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.25,
+            "top_wallet_pct": 100,
+            "odds": 127
+          }
+        ]
       }
     ],
     "Columbia Lions vs. New Haven Chargers": [
@@ -106,30 +199,61 @@
         "kind": "Moneyline",
         "question": "Columbia Lions vs. New Haven Chargers",
         "condition_id": "0x90559637c25e75884f273d1ea551ffec52462b8cd1357731752e9f13702c79e1",
-        "volume": 84.3,
-        "trades": 4,
+        "volume": 88.22,
+        "trades": 5,
         "sides": [
           {
             "name": "Columbia Lions",
-            "cash": 79.51,
-            "orders": 3,
-            "cash_pct": 94.3,
-            "orders_pct": 75.0,
-            "delta": 19.3,
-            "avg": 26.5,
-            "top_wallet_pct": 62,
-            "odds": -344
+            "cash": 83.43,
+            "orders": 4,
+            "cash_pct": 94.6,
+            "orders_pct": 80.0,
+            "delta": 14.6,
+            "avg": 20.86,
+            "top_wallet_pct": 59,
+            "odds": -400
           },
           {
             "name": "New Haven Chargers",
             "cash": 4.79,
             "orders": 1,
-            "cash_pct": 5.7,
-            "orders_pct": 25.0,
-            "delta": -19.3,
+            "cash_pct": 5.4,
+            "orders_pct": 20.0,
+            "delta": -14.6,
             "avg": 4.79,
             "top_wallet_pct": 100,
-            "odds": 344
+            "odds": 400
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Columbia Lions (-10.5)",
+        "condition_id": "0x1bd2722e4b3fe0c80ca1fdc2ff846f18aa9bc78c91c1027000f1183c971ebadb",
+        "volume": 100.0,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Columbia Lions",
+            "cash": 100.0,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 100.0,
+            "top_wallet_pct": 100,
+            "odds": 133
+          },
+          {
+            "name": "New Haven Chargers",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -133
           }
         ]
       },
@@ -149,7 +273,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 208
+            "odds": 545
           },
           {
             "name": "Under",
@@ -160,7 +284,7 @@
             "delta": 0.0,
             "avg": 19.77,
             "top_wallet_pct": 100,
-            "odds": -208
+            "odds": -545
           }
         ]
       }
@@ -182,7 +306,7 @@
             "delta": 0.0,
             "avg": 17.07,
             "top_wallet_pct": 97,
-            "odds": 127
+            "odds": 130
           },
           {
             "name": "Niagara Purple Eagles",
@@ -193,7 +317,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -127
+            "odds": -130
           }
         ]
       },
@@ -213,7 +337,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 203
+            "odds": 251
           },
           {
             "name": "Mount St. Mary's Mountaineers",
@@ -224,7 +348,7 @@
             "delta": 0.0,
             "avg": 33.48,
             "top_wallet_pct": 71,
-            "odds": -203
+            "odds": -251
           }
         ]
       },
@@ -244,7 +368,7 @@
             "delta": 0.0,
             "avg": 52.02,
             "top_wallet_pct": 100,
-            "odds": -400
+            "odds": -317
           },
           {
             "name": "Under",
@@ -255,7 +379,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 400
+            "odds": 317
           }
         ]
       }
@@ -265,30 +389,30 @@
         "kind": "Moneyline",
         "question": "Illinois Fighting Illini vs. Connecticut Huskies",
         "condition_id": "0x941cdff824bfcb49d9aa22bd451a88412ffc2bbd877b04eaf77d4c951da4a3d2",
-        "volume": 655.13,
-        "trades": 13,
+        "volume": 676.53,
+        "trades": 15,
         "sides": [
           {
             "name": "Illinois Fighting Illini",
-            "cash": 11.53,
-            "orders": 4,
-            "cash_pct": 1.8,
-            "orders_pct": 30.8,
-            "delta": -29.0,
-            "avg": 2.88,
-            "top_wallet_pct": 43,
-            "odds": -208
+            "cash": 32.93,
+            "orders": 6,
+            "cash_pct": 4.9,
+            "orders_pct": 40.0,
+            "delta": -35.1,
+            "avg": 5.49,
+            "top_wallet_pct": 61,
+            "odds": -199
           },
           {
             "name": "Connecticut Huskies",
             "cash": 643.6,
             "orders": 9,
-            "cash_pct": 98.2,
-            "orders_pct": 69.2,
-            "delta": 29.0,
+            "cash_pct": 95.1,
+            "orders_pct": 60.0,
+            "delta": 35.1,
             "avg": 71.51,
             "top_wallet_pct": 65,
-            "odds": 208
+            "odds": 199
           }
         ]
       },
@@ -296,30 +420,30 @@
         "kind": "Spread",
         "question": "Spread: Illinois Fighting Illini (-5.5)",
         "condition_id": "0xd031fb86b2b8778671723b23b79e1ebf310c88cb9db731c9160b65cc985f40fb",
-        "volume": 9681.98,
-        "trades": 132,
+        "volume": 11725.04,
+        "trades": 170,
         "sides": [
           {
             "name": "Illinois Fighting Illini",
-            "cash": 128.6,
-            "orders": 46,
+            "cash": 149.83,
+            "orders": 52,
             "cash_pct": 1.3,
-            "orders_pct": 34.8,
-            "delta": -33.5,
-            "avg": 2.8,
-            "top_wallet_pct": 36,
-            "odds": 111
+            "orders_pct": 30.6,
+            "delta": -29.3,
+            "avg": 2.88,
+            "top_wallet_pct": 30,
+            "odds": 106
           },
           {
             "name": "Connecticut Huskies",
-            "cash": 9553.38,
-            "orders": 86,
+            "cash": 11575.21,
+            "orders": 118,
             "cash_pct": 98.7,
-            "orders_pct": 65.2,
-            "delta": 33.5,
-            "avg": 111.09,
+            "orders_pct": 69.4,
+            "delta": 29.3,
+            "avg": 98.09,
             "top_wallet_pct": 100,
-            "odds": -111
+            "odds": -106
           }
         ]
       },
@@ -327,30 +451,30 @@
         "kind": "Total",
         "question": "Illinois Fighting Illini vs. Connecticut Huskies: O/U 162.5",
         "condition_id": "0xc9217cce60a246d783f2fc6e63735a32c4be193bb0687babd8b4a3113d33e91f",
-        "volume": 779.37,
-        "trades": 16,
+        "volume": 792.35,
+        "trades": 18,
         "sides": [
           {
             "name": "Over",
-            "cash": 775.0,
-            "orders": 12,
-            "cash_pct": 99.4,
-            "orders_pct": 75.0,
-            "delta": 24.4,
-            "avg": 64.58,
+            "cash": 776.5,
+            "orders": 13,
+            "cash_pct": 98.0,
+            "orders_pct": 72.2,
+            "delta": 25.8,
+            "avg": 59.73,
             "top_wallet_pct": 100,
-            "odds": 102
+            "odds": -102
           },
           {
             "name": "Under",
-            "cash": 4.37,
-            "orders": 4,
-            "cash_pct": 0.6,
-            "orders_pct": 25.0,
-            "delta": -24.4,
-            "avg": 1.09,
-            "top_wallet_pct": 54,
-            "odds": -102
+            "cash": 15.85,
+            "orders": 5,
+            "cash_pct": 2.0,
+            "orders_pct": 27.8,
+            "delta": -25.8,
+            "avg": 3.17,
+            "top_wallet_pct": 72,
+            "odds": 102
           }
         ]
       }
@@ -360,28 +484,28 @@
         "kind": "Moneyline",
         "question": "Kansas State Wildcats vs. Seton Hall Pirates",
         "condition_id": "0x1ca307e3874990a3eeaddead9dd73f7f3d5f4769499b57f9ad6cd1b9f77cfc7f",
-        "volume": 1435.0,
-        "trades": 42,
+        "volume": 1446.81,
+        "trades": 45,
         "sides": [
           {
             "name": "Kansas State Wildcats",
-            "cash": 286.71,
-            "orders": 11,
-            "cash_pct": 20.0,
-            "orders_pct": 26.2,
-            "delta": -6.2,
-            "avg": 26.06,
-            "top_wallet_pct": 86,
+            "cash": 291.02,
+            "orders": 12,
+            "cash_pct": 20.1,
+            "orders_pct": 26.7,
+            "delta": -6.6,
+            "avg": 24.25,
+            "top_wallet_pct": 85,
             "odds": 344
           },
           {
             "name": "Seton Hall Pirates",
-            "cash": 1148.29,
-            "orders": 31,
-            "cash_pct": 80.0,
-            "orders_pct": 73.8,
-            "delta": 6.2,
-            "avg": 37.04,
+            "cash": 1155.79,
+            "orders": 33,
+            "cash_pct": 79.9,
+            "orders_pct": 73.3,
+            "delta": 6.6,
+            "avg": 35.02,
             "top_wallet_pct": 29,
             "odds": -344
           }
@@ -391,30 +515,30 @@
         "kind": "Spread",
         "question": "Spread: Seton Hall Pirates (-8.5)",
         "condition_id": "0xec00dffb2b0b91d5ead4b418e6147ee5df6da0ff7be7a7fbac6b356b5a48ae99",
-        "volume": 167.2,
-        "trades": 5,
+        "volume": 239.07,
+        "trades": 10,
         "sides": [
           {
             "name": "Seton Hall Pirates",
-            "cash": 1.27,
-            "orders": 1,
-            "cash_pct": 0.8,
-            "orders_pct": 20.0,
-            "delta": -19.2,
-            "avg": 1.27,
-            "top_wallet_pct": 100,
-            "odds": -106
+            "cash": 6.39,
+            "orders": 3,
+            "cash_pct": 2.7,
+            "orders_pct": 30.0,
+            "delta": -27.3,
+            "avg": 2.13,
+            "top_wallet_pct": 49,
+            "odds": 111
           },
           {
             "name": "Kansas State Wildcats",
-            "cash": 165.93,
-            "orders": 4,
-            "cash_pct": 99.2,
-            "orders_pct": 80.0,
-            "delta": 19.2,
-            "avg": 41.48,
-            "top_wallet_pct": 85,
-            "odds": 106
+            "cash": 232.68,
+            "orders": 7,
+            "cash_pct": 97.3,
+            "orders_pct": 70.0,
+            "delta": 27.3,
+            "avg": 33.24,
+            "top_wallet_pct": 60,
+            "odds": -111
           }
         ]
       },
@@ -434,7 +558,7 @@
             "delta": 11.3,
             "avg": 7.43,
             "top_wallet_pct": 54,
-            "odds": -1438
+            "odds": -426
           },
           {
             "name": "Under",
@@ -445,7 +569,7 @@
             "delta": -11.3,
             "avg": 0.63,
             "top_wallet_pct": 100,
-            "odds": 1438
+            "odds": 426
           }
         ]
       }
@@ -467,7 +591,7 @@
             "delta": -41.3,
             "avg": 3.47,
             "top_wallet_pct": 61,
-            "odds": 7900
+            "odds": 11665
           },
           {
             "name": "Duke Blue Devils",
@@ -478,7 +602,38 @@
             "delta": 41.3,
             "avg": 107.73,
             "top_wallet_pct": 38,
-            "odds": -7900
+            "odds": -11665
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Duke Blue Devils (-32.5)",
+        "condition_id": "0xee22d80c63c2cc6955498fb3656748e0d88af9233889d413bab1d76dd0ddcd75",
+        "volume": 2.5,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Duke Blue Devils",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 102
+          },
+          {
+            "name": "Harvard Crimson",
+            "cash": 2.5,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.5,
+            "top_wallet_pct": 100,
+            "odds": -102
           }
         ]
       },
@@ -519,30 +674,61 @@
         "kind": "Moneyline",
         "question": "Lafayette Leopards vs. Fairleigh Dickinson Knights",
         "condition_id": "0x24279bcadb852f19b08e7b4ab4c7ff05fae9ae8edeac1e6032f945027f76406f",
-        "volume": 15.98,
-        "trades": 2,
+        "volume": 37.55,
+        "trades": 3,
         "sides": [
           {
             "name": "Lafayette Leopards",
             "cash": 14.96,
             "orders": 1,
-            "cash_pct": 93.6,
-            "orders_pct": 50.0,
-            "delta": 43.6,
+            "cash_pct": 39.8,
+            "orders_pct": 33.3,
+            "delta": 6.5,
             "avg": 14.96,
             "top_wallet_pct": 100,
-            "odds": -102
+            "odds": -100
           },
           {
             "name": "Fairleigh Dickinson Knights",
-            "cash": 1.02,
+            "cash": 22.59,
+            "orders": 2,
+            "cash_pct": 60.2,
+            "orders_pct": 66.7,
+            "delta": -6.5,
+            "avg": 11.29,
+            "top_wallet_pct": 95,
+            "odds": -100
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Lafayette Leopards (-1.5)",
+        "condition_id": "0x5869e6e7f5b77017ff65f2c378138b56dd5b8ec4c3592298e287680740b8f343",
+        "volume": 2.8,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Lafayette Leopards",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 113
+          },
+          {
+            "name": "Fairleigh Dickinson Knights",
+            "cash": 2.8,
             "orders": 1,
-            "cash_pct": 6.4,
-            "orders_pct": 50.0,
-            "delta": -43.6,
-            "avg": 1.02,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 2.8,
             "top_wallet_pct": 100,
-            "odds": 102
+            "odds": -113
           }
         ]
       }
@@ -552,30 +738,30 @@
         "kind": "Moneyline",
         "question": "Wagner Seahawks vs. High Point Panthers",
         "condition_id": "0xbc64a4214dbbb67c9518be86441f1d010a443a69c9a202a4d139e3b15e5179bf",
-        "volume": 1722.32,
-        "trades": 11,
+        "volume": 1723.37,
+        "trades": 12,
         "sides": [
           {
             "name": "Wagner Seahawks",
-            "cash": 3.2,
-            "orders": 1,
+            "cash": 4.25,
+            "orders": 2,
             "cash_pct": 0.2,
-            "orders_pct": 9.1,
-            "delta": -8.9,
-            "avg": 3.2,
-            "top_wallet_pct": 100,
-            "odds": 7592
+            "orders_pct": 16.7,
+            "delta": -16.4,
+            "avg": 2.13,
+            "top_wallet_pct": 75,
+            "odds": 5782
           },
           {
             "name": "High Point Panthers",
             "cash": 1719.12,
             "orders": 10,
             "cash_pct": 99.8,
-            "orders_pct": 90.9,
-            "delta": 8.9,
+            "orders_pct": 83.3,
+            "delta": 16.4,
             "avg": 171.91,
             "top_wallet_pct": 38,
-            "odds": -7592
+            "odds": -5782
           }
         ]
       }
@@ -585,30 +771,30 @@
         "kind": "Moneyline",
         "question": "Rider Broncs vs. Canisius Golden Griffins",
         "condition_id": "0xb82cea3012ee5967b7a6f689c4e1893206ed8f7e60d2d28aa8bcd3cb28b553ee",
-        "volume": 411.2,
-        "trades": 6,
+        "volume": 416.4,
+        "trades": 8,
         "sides": [
           {
             "name": "Rider Broncs",
             "cash": 407.73,
             "orders": 4,
-            "cash_pct": 99.2,
-            "orders_pct": 66.7,
-            "delta": 32.5,
+            "cash_pct": 97.9,
+            "orders_pct": 50.0,
+            "delta": 47.9,
             "avg": 101.93,
             "top_wallet_pct": 61,
-            "odds": 141
+            "odds": 147
           },
           {
             "name": "Canisius Golden Griffins",
-            "cash": 3.47,
-            "orders": 2,
-            "cash_pct": 0.8,
-            "orders_pct": 33.3,
-            "delta": -32.5,
-            "avg": 1.74,
-            "top_wallet_pct": 56,
-            "odds": -141
+            "cash": 8.67,
+            "orders": 4,
+            "cash_pct": 2.1,
+            "orders_pct": 50.0,
+            "delta": -47.9,
+            "avg": 2.17,
+            "top_wallet_pct": 46,
+            "odds": -147
           }
         ]
       },
@@ -647,27 +833,27 @@
         "kind": "Total",
         "question": "Rider Broncs vs. Canisius Golden Griffins: O/U 140.5",
         "condition_id": "0x0b64defaace9c5dfdac4ba0dea4c31512d4cea64fc6e0f7a47e96a8fb65fb80f",
-        "volume": 74.43,
-        "trades": 13,
+        "volume": 89.04,
+        "trades": 14,
         "sides": [
           {
             "name": "Over",
-            "cash": 28.14,
-            "orders": 4,
-            "cash_pct": 37.8,
-            "orders_pct": 30.8,
-            "delta": 7.0,
-            "avg": 7.03,
-            "top_wallet_pct": 40,
+            "cash": 42.75,
+            "orders": 5,
+            "cash_pct": 48.0,
+            "orders_pct": 35.7,
+            "delta": 12.3,
+            "avg": 8.55,
+            "top_wallet_pct": 34,
             "odds": 102
           },
           {
             "name": "Under",
             "cash": 46.29,
             "orders": 9,
-            "cash_pct": 62.2,
-            "orders_pct": 69.2,
-            "delta": -7.0,
+            "cash_pct": 52.0,
+            "orders_pct": 64.3,
+            "delta": -12.3,
             "avg": 5.14,
             "top_wallet_pct": 19,
             "odds": -102
@@ -680,29 +866,29 @@
         "kind": "Moneyline",
         "question": "Quinnipiac Bobcats vs. Iona Gaels",
         "condition_id": "0x283eb06141e798892738af53b99911b04c245d6eb150e4bab11e6d23f6dab33e",
-        "volume": 54.36,
-        "trades": 2,
+        "volume": 60.94,
+        "trades": 6,
         "sides": [
           {
             "name": "Quinnipiac Bobcats",
-            "cash": 40.56,
-            "orders": 1,
-            "cash_pct": 74.6,
-            "orders_pct": 50.0,
-            "delta": 24.6,
-            "avg": 40.56,
-            "top_wallet_pct": 100,
+            "cash": 41.9,
+            "orders": 2,
+            "cash_pct": 68.8,
+            "orders_pct": 33.3,
+            "delta": 35.4,
+            "avg": 20.95,
+            "top_wallet_pct": 97,
             "odds": 153
           },
           {
             "name": "Iona Gaels",
-            "cash": 13.8,
-            "orders": 1,
-            "cash_pct": 25.4,
-            "orders_pct": 50.0,
-            "delta": -24.6,
-            "avg": 13.8,
-            "top_wallet_pct": 100,
+            "cash": 19.04,
+            "orders": 4,
+            "cash_pct": 31.2,
+            "orders_pct": 66.7,
+            "delta": -35.4,
+            "avg": 4.76,
+            "top_wallet_pct": 72,
             "odds": -153
           }
         ]
@@ -723,7 +909,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 506
+            "odds": 614
           },
           {
             "name": "Quinnipiac Bobcats",
@@ -734,7 +920,7 @@
             "delta": 0.0,
             "avg": 21.99,
             "top_wallet_pct": 71,
-            "odds": -506
+            "odds": -614
           }
         ]
       },
@@ -754,7 +940,7 @@
             "delta": 0.0,
             "avg": 52.02,
             "top_wallet_pct": 100,
-            "odds": -317
+            "odds": -335
           },
           {
             "name": "Under",
@@ -765,7 +951,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 317
+            "odds": 335
           }
         ]
       }
@@ -806,19 +992,19 @@
         "kind": "Spread",
         "question": "Spread: Siena Saints (-4.5)",
         "condition_id": "0x9ce1f0a5ad5f15b57e9bd62c69b446680113d1cb938dbbf91b6bc9ee33577577",
-        "volume": 49.83,
-        "trades": 4,
+        "volume": 149.83,
+        "trades": 5,
         "sides": [
           {
             "name": "Siena Saints",
-            "cash": 49.83,
-            "orders": 4,
+            "cash": 149.83,
+            "orders": 5,
             "cash_pct": 100.0,
             "orders_pct": 100.0,
             "delta": 0.0,
-            "avg": 12.46,
-            "top_wallet_pct": 41,
-            "odds": -102
+            "avg": 29.97,
+            "top_wallet_pct": 67,
+            "odds": -106
           },
           {
             "name": "Merrimack College Warriors",
@@ -829,7 +1015,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 102
+            "odds": 106
           }
         ]
       },
@@ -849,7 +1035,7 @@
             "delta": -38.0,
             "avg": 2.02,
             "top_wallet_pct": 61,
-            "odds": -111
+            "odds": -113
           },
           {
             "name": "Under",
@@ -860,7 +1046,7 @@
             "delta": 38.0,
             "avg": 64.62,
             "top_wallet_pct": 98,
-            "odds": 111
+            "odds": 113
           }
         ]
       }
@@ -870,30 +1056,30 @@
         "kind": "Moneyline",
         "question": "Sacred Heart Pioneers vs. Marist Red Foxes",
         "condition_id": "0xea87c12e96fb2d1b669e2c0d7717a4c025efe34d8c45bb4c2e27ec4848ed783b",
-        "volume": 62.96,
-        "trades": 7,
+        "volume": 64.16,
+        "trades": 8,
         "sides": [
           {
             "name": "Sacred Heart Pioneers",
             "cash": 62.96,
             "orders": 7,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
+            "cash_pct": 98.1,
+            "orders_pct": 87.5,
+            "delta": 10.6,
             "avg": 8.99,
             "top_wallet_pct": 52,
-            "odds": 153
+            "odds": 147
           },
           {
             "name": "Marist Red Foxes",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
-            "odds": -153
+            "cash": 1.2,
+            "orders": 1,
+            "cash_pct": 1.9,
+            "orders_pct": 12.5,
+            "delta": -10.6,
+            "avg": 1.2,
+            "top_wallet_pct": 100,
+            "odds": -147
           }
         ]
       },
@@ -913,7 +1099,7 @@
             "delta": -24.6,
             "avg": 7.89,
             "top_wallet_pct": 94,
-            "odds": 102
+            "odds": 106
           },
           {
             "name": "Sacred Heart Pioneers",
@@ -924,7 +1110,7 @@
             "delta": 24.6,
             "avg": 50.34,
             "top_wallet_pct": 58,
-            "odds": -102
+            "odds": -106
           }
         ]
       },
@@ -965,29 +1151,29 @@
         "kind": "Moneyline",
         "question": "Manhattan Jaspers vs. Fairfield Stags",
         "condition_id": "0xfa8777b6346625fd9bc8093642447492b6d550106f6c7cef478cb678ba0936b0",
-        "volume": 89.87,
-        "trades": 7,
+        "volume": 94.87,
+        "trades": 8,
         "sides": [
           {
             "name": "Manhattan Jaspers",
             "cash": 26.36,
             "orders": 4,
-            "cash_pct": 29.3,
-            "orders_pct": 57.1,
-            "delta": -27.8,
+            "cash_pct": 27.8,
+            "orders_pct": 50.0,
+            "delta": -22.2,
             "avg": 6.59,
             "top_wallet_pct": 70,
             "odds": 326
           },
           {
             "name": "Fairfield Stags",
-            "cash": 63.51,
-            "orders": 3,
-            "cash_pct": 70.7,
-            "orders_pct": 42.9,
-            "delta": 27.8,
-            "avg": 21.17,
-            "top_wallet_pct": 90,
+            "cash": 68.51,
+            "orders": 4,
+            "cash_pct": 72.2,
+            "orders_pct": 50.0,
+            "delta": 22.2,
+            "avg": 17.13,
+            "top_wallet_pct": 83,
             "odds": -326
           }
         ]
@@ -1008,7 +1194,7 @@
             "delta": -22.7,
             "avg": 7.02,
             "top_wallet_pct": 100,
-            "odds": 506
+            "odds": 471
           },
           {
             "name": "Fairfield Stags",
@@ -1019,7 +1205,7 @@
             "delta": 22.7,
             "avg": 22.32,
             "top_wallet_pct": 74,
-            "odds": -506
+            "odds": -471
           }
         ]
       },
@@ -1039,7 +1225,7 @@
             "delta": 0.0,
             "avg": 12.9,
             "top_wallet_pct": 94,
-            "odds": -953
+            "odds": -413
           },
           {
             "name": "Under",
@@ -1050,7 +1236,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 953
+            "odds": 413
           }
         ]
       }
@@ -1060,61 +1246,61 @@
         "kind": "Moneyline",
         "question": "Sam Houston Bearkats vs. Rice Owls",
         "condition_id": "0xbdbbae552d55330385c63e295ceb1f33646e0489ebc93c2f02c64db139cac06a",
-        "volume": 290.1,
-        "trades": 14,
+        "volume": 1303.35,
+        "trades": 22,
         "sides": [
           {
             "name": "Sam Houston Bearkats",
-            "cash": 49.62,
-            "orders": 2,
-            "cash_pct": 17.1,
-            "orders_pct": 14.3,
-            "delta": 2.8,
-            "avg": 24.81,
-            "top_wallet_pct": 100,
-            "odds": -111
+            "cash": 62.36,
+            "orders": 5,
+            "cash_pct": 4.8,
+            "orders_pct": 22.7,
+            "delta": -17.9,
+            "avg": 12.47,
+            "top_wallet_pct": 80,
+            "odds": -106
           },
           {
             "name": "Rice Owls",
-            "cash": 240.48,
-            "orders": 12,
-            "cash_pct": 82.9,
-            "orders_pct": 85.7,
-            "delta": -2.8,
-            "avg": 20.04,
-            "top_wallet_pct": 37,
-            "odds": 111
+            "cash": 1240.99,
+            "orders": 17,
+            "cash_pct": 95.2,
+            "orders_pct": 77.3,
+            "delta": 17.9,
+            "avg": 73.0,
+            "top_wallet_pct": 81,
+            "odds": 106
           }
         ]
       },
       {
         "kind": "Spread",
-        "question": "Spread: Rice Owls (-2.5)",
-        "condition_id": "0x76dbba0bd6875786df7969ff197f4f3d1e00719c6c724701c71b5dc11c45e1ae",
-        "volume": 28.65,
-        "trades": 6,
+        "question": "Spread: Sam Houston Bearkats (-1.5)",
+        "condition_id": "0x05b53b86e0d5b30faa1e81052f38d7dc57de09af234b8b5d72c632c1f65edf6c",
+        "volume": 129.68,
+        "trades": 4,
         "sides": [
           {
-            "name": "Rice Owls",
-            "cash": 28.65,
-            "orders": 6,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 4.77,
-            "top_wallet_pct": 97,
-            "odds": 153
+            "name": "Sam Houston Bearkats",
+            "cash": 2.55,
+            "orders": 1,
+            "cash_pct": 2.0,
+            "orders_pct": 25.0,
+            "delta": -23.0,
+            "avg": 2.55,
+            "top_wallet_pct": 100,
+            "odds": 108
           },
           {
-            "name": "Sam Houston Bearkats",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
-            "odds": -153
+            "name": "Rice Owls",
+            "cash": 127.13,
+            "orders": 3,
+            "cash_pct": 98.0,
+            "orders_pct": 75.0,
+            "delta": 23.0,
+            "avg": 42.38,
+            "top_wallet_pct": 79,
+            "odds": -108
           }
         ]
       },
@@ -1134,7 +1320,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -111
+            "odds": -108
           },
           {
             "name": "Under",
@@ -1145,7 +1331,7 @@
             "delta": -0.0,
             "avg": 8.09,
             "top_wallet_pct": 47,
-            "odds": 111
+            "odds": 108
           }
         ]
       }
@@ -1155,30 +1341,30 @@
         "kind": "Moneyline",
         "question": "Bradley Braves vs. North Texas Mean Green",
         "condition_id": "0x82a29ec4c2e2d662c90457befa9ee038722f5b15577751bbf1ce9113c5ba96b4",
-        "volume": 367.97,
-        "trades": 23,
+        "volume": 381.62,
+        "trades": 24,
         "sides": [
           {
             "name": "Bradley Braves",
             "cash": 296.41,
             "orders": 16,
-            "cash_pct": 80.6,
-            "orders_pct": 69.6,
+            "cash_pct": 77.7,
+            "orders_pct": 66.7,
             "delta": 11.0,
             "avg": 18.53,
             "top_wallet_pct": 85,
-            "odds": 388
+            "odds": 365
           },
           {
             "name": "North Texas Mean Green",
-            "cash": 71.56,
-            "orders": 7,
-            "cash_pct": 19.4,
-            "orders_pct": 30.4,
+            "cash": 85.21,
+            "orders": 8,
+            "cash_pct": 22.3,
+            "orders_pct": 33.3,
             "delta": -11.0,
-            "avg": 10.22,
-            "top_wallet_pct": 54,
-            "odds": -388
+            "avg": 10.65,
+            "top_wallet_pct": 61,
+            "odds": -365
           }
         ]
       },
@@ -1198,7 +1384,7 @@
             "delta": 41.3,
             "avg": 43.63,
             "top_wallet_pct": 94,
-            "odds": 111
+            "odds": 125
           },
           {
             "name": "Bradley Braves",
@@ -1209,7 +1395,7 @@
             "delta": -41.3,
             "avg": 7.39,
             "top_wallet_pct": 48,
-            "odds": -111
+            "odds": -125
           }
         ]
       },
@@ -1229,7 +1415,7 @@
             "delta": 0.0,
             "avg": 8.83,
             "top_wallet_pct": 80,
-            "odds": -135
+            "odds": -138
           },
           {
             "name": "Under",
@@ -1240,7 +1426,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 135
+            "odds": 138
           }
         ]
       }
@@ -1262,7 +1448,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 127
+            "odds": 141
           },
           {
             "name": "Northern Iowa Panthers",
@@ -1273,7 +1459,7 @@
             "delta": 0.0,
             "avg": 26.5,
             "top_wallet_pct": 100,
-            "odds": -127
+            "odds": -141
           }
         ]
       }
@@ -1295,7 +1481,7 @@
             "delta": 0.0,
             "avg": 3.5,
             "top_wallet_pct": 100,
-            "odds": -245
+            "odds": -264
           },
           {
             "name": "Florida A&M Rattlers",
@@ -1306,7 +1492,38 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 245
+            "odds": 264
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Norfolk State Spartans vs. Florida A&M Rattlers: O/U 137.5",
+        "condition_id": "0xbb5422144dc17476adc3b276d5bc39e2a39d22105c06c63da4ac7b31d0d4a6ac",
+        "volume": 181.61,
+        "trades": 5,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 179.01,
+            "orders": 4,
+            "cash_pct": 98.6,
+            "orders_pct": 80.0,
+            "delta": 18.6,
+            "avg": 44.75,
+            "top_wallet_pct": 43,
+            "odds": 111
+          },
+          {
+            "name": "Under",
+            "cash": 2.6,
+            "orders": 1,
+            "cash_pct": 1.4,
+            "orders_pct": 20.0,
+            "delta": -18.6,
+            "avg": 2.6,
+            "top_wallet_pct": 100,
+            "odds": -111
           }
         ]
       }
@@ -1316,29 +1533,29 @@
         "kind": "Moneyline",
         "question": "Hawaii Rainbow Warriors vs. Loyola Marymount Lions",
         "condition_id": "0x80433dcef48b7459bd9d34ea7b32bba95250f322d3a7e8c94f954d152accd90d",
-        "volume": 41.09,
-        "trades": 3,
+        "volume": 44.03,
+        "trades": 4,
         "sides": [
           {
             "name": "Hawaii Rainbow Warriors",
             "cash": 41.09,
             "orders": 3,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
+            "cash_pct": 93.3,
+            "orders_pct": 75.0,
+            "delta": 18.3,
             "avg": 13.7,
             "top_wallet_pct": 80,
             "odds": 153
           },
           {
             "name": "Loyola Marymount Lions",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
+            "cash": 2.94,
+            "orders": 1,
+            "cash_pct": 6.7,
+            "orders_pct": 25.0,
+            "delta": -18.3,
+            "avg": 2.94,
+            "top_wallet_pct": 100,
             "odds": -153
           }
         ]
@@ -1347,30 +1564,30 @@
         "kind": "Spread",
         "question": "Spread: Loyola Marymount Lions (-5.5)",
         "condition_id": "0x8d0eadfcf134e915b58ff6da29090c49803363a48194886029f67a5d317c7ad7",
-        "volume": 51.72,
-        "trades": 8,
+        "volume": 53.87,
+        "trades": 9,
         "sides": [
           {
             "name": "Loyola Marymount Lions",
-            "cash": 45.63,
-            "orders": 7,
-            "cash_pct": 88.2,
-            "orders_pct": 87.5,
-            "delta": 0.7,
-            "avg": 6.52,
-            "top_wallet_pct": 29,
-            "odds": 135
+            "cash": 47.78,
+            "orders": 8,
+            "cash_pct": 88.7,
+            "orders_pct": 88.9,
+            "delta": -0.2,
+            "avg": 5.97,
+            "top_wallet_pct": 28,
+            "odds": 141
           },
           {
             "name": "Hawaii Rainbow Warriors",
             "cash": 6.09,
             "orders": 1,
-            "cash_pct": 11.8,
-            "orders_pct": 12.5,
-            "delta": -0.7,
+            "cash_pct": 11.3,
+            "orders_pct": 11.1,
+            "delta": 0.2,
             "avg": 6.09,
             "top_wallet_pct": 100,
-            "odds": -135
+            "odds": -141
           }
         ]
       },
@@ -1390,7 +1607,7 @@
             "delta": 3.7,
             "avg": 8.5,
             "top_wallet_pct": 95,
-            "odds": -120
+            "odds": -122
           },
           {
             "name": "Under",
@@ -1401,7 +1618,7 @@
             "delta": -3.7,
             "avg": 7.34,
             "top_wallet_pct": 40,
-            "odds": 120
+            "odds": 122
           }
         ]
       }
@@ -1411,30 +1628,30 @@
         "kind": "Moneyline",
         "question": "Michigan Wolverines vs. Louisville Cardinals",
         "condition_id": "0xf5e7b371e71f62641c81ce995538f9e3dbbcc0b64a49f69697b543726381da5a",
-        "volume": 4.94,
-        "trades": 1,
+        "volume": 248.79,
+        "trades": 4,
         "sides": [
           {
             "name": "Michigan Wolverines",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
-            "odds": 194
+            "cash": 3.25,
+            "orders": 1,
+            "cash_pct": 1.3,
+            "orders_pct": 25.0,
+            "delta": -23.7,
+            "avg": 3.25,
+            "top_wallet_pct": 100,
+            "odds": 186
           },
           {
             "name": "Louisville Cardinals",
-            "cash": 4.94,
-            "orders": 1,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 4.94,
-            "top_wallet_pct": 100,
-            "odds": -194
+            "cash": 245.54,
+            "orders": 3,
+            "cash_pct": 98.7,
+            "orders_pct": 75.0,
+            "delta": 23.7,
+            "avg": 81.85,
+            "top_wallet_pct": 97,
+            "odds": -186
           }
         ]
       }
@@ -1444,30 +1661,30 @@
         "kind": "Moneyline",
         "question": "Arizona Wildcats vs. St. John's Red Storm",
         "condition_id": "0x834e4c8bb465b1b20ff57bef370e209927e6865c6603fb63725180a4c0f8cee4",
-        "volume": 461.28,
-        "trades": 6,
+        "volume": 812.82,
+        "trades": 8,
         "sides": [
           {
             "name": "Arizona Wildcats",
             "cash": 14.0,
             "orders": 2,
-            "cash_pct": 3.0,
-            "orders_pct": 33.3,
-            "delta": -30.3,
+            "cash_pct": 1.7,
+            "orders_pct": 25.0,
+            "delta": -23.3,
             "avg": 7.0,
             "top_wallet_pct": 64,
-            "odds": 153
+            "odds": 160
           },
           {
             "name": "St. John's Red Storm",
-            "cash": 447.28,
-            "orders": 4,
-            "cash_pct": 97.0,
-            "orders_pct": 66.7,
-            "delta": 30.3,
-            "avg": 111.82,
+            "cash": 798.82,
+            "orders": 6,
+            "cash_pct": 98.3,
+            "orders_pct": 75.0,
+            "delta": 23.3,
+            "avg": 133.14,
             "top_wallet_pct": 99,
-            "odds": -153
+            "odds": -160
           }
         ]
       },
@@ -1475,8 +1692,8 @@
         "kind": "Spread",
         "question": "Spread: St. John's Red Storm (-3.5)",
         "condition_id": "0x07fdd9fd71afbad017634bbc3319a28a46544322dfb25bb1f8027585862ed92b",
-        "volume": 51.49,
-        "trades": 4,
+        "volume": 66.49,
+        "trades": 5,
         "sides": [
           {
             "name": "St. John's Red Storm",
@@ -1491,13 +1708,13 @@
           },
           {
             "name": "Arizona Wildcats",
-            "cash": 51.49,
-            "orders": 4,
+            "cash": 66.49,
+            "orders": 5,
             "cash_pct": 100.0,
             "orders_pct": 100.0,
             "delta": 0.0,
-            "avg": 12.87,
-            "top_wallet_pct": 39,
+            "avg": 13.3,
+            "top_wallet_pct": 30,
             "odds": 125
           }
         ]
@@ -1541,30 +1758,30 @@
         "kind": "Moneyline",
         "question": "Providence Friars vs. Rhode Island Rams",
         "condition_id": "0x013a003b0cf1fe2e23b532b99d7be565a32ead55590b0dccecd450aa49ea721b",
-        "volume": 541.03,
-        "trades": 6,
+        "volume": 542.93,
+        "trades": 7,
         "sides": [
           {
             "name": "Providence Friars",
             "cash": 462.97,
             "orders": 1,
-            "cash_pct": 85.6,
-            "orders_pct": 16.7,
-            "delta": 68.9,
+            "cash_pct": 85.3,
+            "orders_pct": 14.3,
+            "delta": 71.0,
             "avg": 462.97,
             "top_wallet_pct": 100,
-            "odds": -199
+            "odds": -190
           },
           {
             "name": "Rhode Island Rams",
-            "cash": 78.06,
-            "orders": 5,
-            "cash_pct": 14.4,
-            "orders_pct": 83.3,
-            "delta": -68.9,
-            "avg": 15.61,
-            "top_wallet_pct": 61,
-            "odds": 199
+            "cash": 79.96,
+            "orders": 6,
+            "cash_pct": 14.7,
+            "orders_pct": 85.7,
+            "delta": -71.0,
+            "avg": 13.33,
+            "top_wallet_pct": 60,
+            "odds": 190
           }
         ]
       }
