@@ -1,226 +1,36 @@
 {
-  "captured_at": "2026-12-05T15:47:51.889769-05:00",
+  "captured_at": "2026-12-05T16:17:08.676039-05:00",
   "sport": "CFB",
   "games": {
-    "Wake Forest vs. Miami (FL)": [
-      {
-        "kind": "Moneyline",
-        "question": "Wake Forest vs. Miami (FL)",
-        "condition_id": "0x2082a0e48c2028cf29b51e24e427b178780fe82b71cbacbdbd893ec93b6a60f0",
-        "volume": 607243.74,
-        "trades": 1597,
-        "sides": [
-          {
-            "name": "Wake Forest",
-            "cash": 276716.65,
-            "orders": 684,
-            "cash_pct": 45.6,
-            "orders_pct": 42.8,
-            "delta": 2.7,
-            "avg": 404.56,
-            "top_wallet_pct": 17,
-            "odds": null
-          },
-          {
-            "name": "Miami (FL)",
-            "cash": 330527.09,
-            "orders": 913,
-            "cash_pct": 54.4,
-            "orders_pct": 57.2,
-            "delta": -2.7,
-            "avg": 362.02,
-            "top_wallet_pct": 19,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Miami (FL) (-3.5)",
-        "condition_id": "0x6d0a62da7b5e667f365efb387696da5dbc5b8393884808dc76fd74b7228e39d8",
-        "volume": 65096.37,
-        "trades": 257,
-        "sides": [
-          {
-            "name": "Miami (FL)",
-            "cash": 41405.85,
-            "orders": 123,
-            "cash_pct": 63.6,
-            "orders_pct": 47.9,
-            "delta": 15.7,
-            "avg": 336.63,
-            "top_wallet_pct": 88,
-            "odds": null
-          },
-          {
-            "name": "Wake Forest",
-            "cash": 23690.52,
-            "orders": 134,
-            "cash_pct": 36.4,
-            "orders_pct": 52.1,
-            "delta": -15.7,
-            "avg": 176.79,
-            "top_wallet_pct": 25,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Wake Forest vs. Miami (FL): O/U 57.5",
-        "condition_id": "0x30b940d18f37dee223608da2def47210f9b699212b4c5547fdf62453e998e2cd",
-        "volume": 52689.43,
-        "trades": 226,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 35883.68,
-            "orders": 140,
-            "cash_pct": 68.1,
-            "orders_pct": 61.9,
-            "delta": 6.2,
-            "avg": 256.31,
-            "top_wallet_pct": 33,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 16805.75,
-            "orders": 86,
-            "cash_pct": 31.9,
-            "orders_pct": 38.1,
-            "delta": -6.2,
-            "avg": 195.42,
-            "top_wallet_pct": 30,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Toledo vs. Buffalo": [
-      {
-        "kind": "Moneyline",
-        "question": "Toledo vs. Buffalo",
-        "condition_id": "0x3beb23fb53e9fae026cceacd898ffd8fcfce45de0dfddc97abb442ef60b48048",
-        "volume": 137233.53,
-        "trades": 536,
-        "sides": [
-          {
-            "name": "Toledo",
-            "cash": 90401.72,
-            "orders": 286,
-            "cash_pct": 65.9,
-            "orders_pct": 53.4,
-            "delta": 12.5,
-            "avg": 316.09,
-            "top_wallet_pct": 41,
-            "odds": -19900
-          },
-          {
-            "name": "Buffalo",
-            "cash": 46831.81,
-            "orders": 250,
-            "cash_pct": 34.1,
-            "orders_pct": 46.6,
-            "delta": -12.5,
-            "avg": 187.33,
-            "top_wallet_pct": 26,
-            "odds": 19900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Toledo (-7.5)",
-        "condition_id": "0xc2f9910761a2a0ed16d85f5ce19c5a285df34882b021cd53772fc54a775d2a86",
-        "volume": 84939.77,
-        "trades": 1314,
-        "sides": [
-          {
-            "name": "Toledo",
-            "cash": 78617.26,
-            "orders": 1202,
-            "cash_pct": 92.6,
-            "orders_pct": 91.5,
-            "delta": 1.1,
-            "avg": 65.41,
-            "top_wallet_pct": 62,
-            "odds": 8596
-          },
-          {
-            "name": "Buffalo",
-            "cash": 6322.51,
-            "orders": 112,
-            "cash_pct": 7.4,
-            "orders_pct": 8.5,
-            "delta": -1.1,
-            "avg": 56.45,
-            "top_wallet_pct": 45,
-            "odds": -8596
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Toledo vs. Buffalo: O/U 49.5",
-        "condition_id": "0x577ae80190a45963073131f8397661c2e41ba03157e1e9d8fd961188b503e4c6",
-        "volume": 7156.77,
-        "trades": 43,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 4255.82,
-            "orders": 31,
-            "cash_pct": 59.5,
-            "orders_pct": 72.1,
-            "delta": -12.6,
-            "avg": 137.28,
-            "top_wallet_pct": 77,
-            "odds": 33233
-          },
-          {
-            "name": "Under",
-            "cash": 2900.95,
-            "orders": 12,
-            "cash_pct": 40.5,
-            "orders_pct": 27.9,
-            "delta": 12.6,
-            "avg": 241.75,
-            "top_wallet_pct": 92,
-            "odds": -33233
-          }
-        ]
-      }
-    ],
     "Alabama A&M vs. Prairie View A&M": [
       {
         "kind": "Moneyline",
         "question": "Alabama A&M vs. Prairie View A&M",
         "condition_id": "0x53b44fd498b2fc4f07b1b3f11bece2c56942d99b8f95631ec9c5288c59162c9d",
-        "volume": 35499.57,
-        "trades": 114,
+        "volume": 36853.14,
+        "trades": 144,
         "sides": [
           {
             "name": "Alabama A&M",
-            "cash": 2152.27,
-            "orders": 63,
-            "cash_pct": 6.1,
-            "orders_pct": 55.3,
-            "delta": -49.2,
-            "avg": 34.16,
-            "top_wallet_pct": 31,
-            "odds": -182
+            "cash": 2432.27,
+            "orders": 71,
+            "cash_pct": 6.6,
+            "orders_pct": 49.3,
+            "delta": -42.7,
+            "avg": 34.26,
+            "top_wallet_pct": 27,
+            "odds": -199
           },
           {
             "name": "Prairie View A&M",
-            "cash": 33347.3,
-            "orders": 51,
-            "cash_pct": 93.9,
-            "orders_pct": 44.7,
-            "delta": 49.2,
-            "avg": 653.87,
-            "top_wallet_pct": 93,
-            "odds": 182
+            "cash": 34420.87,
+            "orders": 73,
+            "cash_pct": 93.4,
+            "orders_pct": 50.7,
+            "delta": 42.7,
+            "avg": 471.52,
+            "top_wallet_pct": 91,
+            "odds": 199
           }
         ]
       }
@@ -263,30 +73,30 @@
         "kind": "Moneyline",
         "question": "Austin Peay vs. Lamar",
         "condition_id": "0xded1bc9ed8fc2abd46abff399112b308404897c9049c21a8c30658ead3ca0ca3",
-        "volume": 5200.43,
-        "trades": 23,
+        "volume": 9688.68,
+        "trades": 42,
         "sides": [
           {
             "name": "Austin Peay",
-            "cash": 4436.9,
-            "orders": 15,
-            "cash_pct": 85.3,
-            "orders_pct": 65.2,
-            "delta": 20.1,
-            "avg": 295.79,
-            "top_wallet_pct": 93,
-            "odds": -233
+            "cash": 5990.16,
+            "orders": 24,
+            "cash_pct": 61.8,
+            "orders_pct": 57.1,
+            "delta": 4.7,
+            "avg": 249.59,
+            "top_wallet_pct": 73,
+            "odds": -208
           },
           {
             "name": "Lamar",
-            "cash": 763.53,
-            "orders": 8,
-            "cash_pct": 14.7,
-            "orders_pct": 34.8,
-            "delta": -20.1,
-            "avg": 95.44,
-            "top_wallet_pct": 43,
-            "odds": 233
+            "cash": 3698.52,
+            "orders": 18,
+            "cash_pct": 38.2,
+            "orders_pct": 42.9,
+            "delta": -4.7,
+            "avg": 205.47,
+            "top_wallet_pct": 73,
+            "odds": 208
           }
         ]
       }
@@ -296,30 +106,30 @@
         "kind": "Moneyline",
         "question": "Harvard vs. Montana State",
         "condition_id": "0xcb4d4c16a0ac19295b6a73523940c860537a6f1459246323bd294db8ec9fef94",
-        "volume": 8319.4,
-        "trades": 59,
+        "volume": 8600.59,
+        "trades": 73,
         "sides": [
           {
             "name": "Harvard",
-            "cash": 262.31,
-            "orders": 24,
-            "cash_pct": 3.2,
-            "orders_pct": 40.7,
-            "delta": -37.5,
-            "avg": 10.93,
-            "top_wallet_pct": 77,
-            "odds": 1718
+            "cash": 332.02,
+            "orders": 37,
+            "cash_pct": 3.9,
+            "orders_pct": 50.7,
+            "delta": -46.8,
+            "avg": 8.97,
+            "top_wallet_pct": 61,
+            "odds": 1438
           },
           {
             "name": "Montana State",
-            "cash": 8057.09,
-            "orders": 35,
-            "cash_pct": 96.8,
-            "orders_pct": 59.3,
-            "delta": 37.5,
-            "avg": 230.2,
-            "top_wallet_pct": 32,
-            "odds": -1718
+            "cash": 8268.57,
+            "orders": 36,
+            "cash_pct": 96.1,
+            "orders_pct": 49.3,
+            "delta": 46.8,
+            "avg": 229.68,
+            "top_wallet_pct": 31,
+            "odds": -1438
           }
         ]
       }
@@ -329,61 +139,61 @@
         "kind": "Moneyline",
         "question": "Texas vs. Georgia",
         "condition_id": "0x625c06f2d0a30a5c77d57dd665184121577f4b21c0db543dce64599cca8afb24",
-        "volume": 82569.35,
-        "trades": 738,
+        "volume": 231010.87,
+        "trades": 857,
         "sides": [
           {
             "name": "Texas",
-            "cash": 61582.88,
-            "orders": 473,
-            "cash_pct": 74.6,
-            "orders_pct": 64.1,
-            "delta": 10.5,
-            "avg": 130.2,
-            "top_wallet_pct": 66,
-            "odds": 277
+            "cash": 187619.69,
+            "orders": 530,
+            "cash_pct": 81.2,
+            "orders_pct": 61.8,
+            "delta": 19.4,
+            "avg": 354.0,
+            "top_wallet_pct": 63,
+            "odds": 264
           },
           {
             "name": "Georgia",
-            "cash": 20986.47,
-            "orders": 265,
-            "cash_pct": 25.4,
-            "orders_pct": 35.9,
-            "delta": -10.5,
-            "avg": 79.19,
-            "top_wallet_pct": 49,
-            "odds": -277
+            "cash": 43391.18,
+            "orders": 327,
+            "cash_pct": 18.8,
+            "orders_pct": 38.2,
+            "delta": -19.4,
+            "avg": 132.69,
+            "top_wallet_pct": 24,
+            "odds": -264
           }
         ]
       },
       {
         "kind": "Spread",
-        "question": "Spread: Georgia (-8.5)",
-        "condition_id": "0x65222750778245812b547a04369f22f6f6e9deb5b852e154cbcb134e6d95cb7b",
-        "volume": 54475.74,
-        "trades": 579,
+        "question": "Spread: Georgia (-7.5)",
+        "condition_id": "0x0f2b5ae1ccff916e389c9a9cc658cdeba4742e0a3bf28722e584c350716e6ab4",
+        "volume": 223250.69,
+        "trades": 255,
         "sides": [
           {
             "name": "Georgia",
-            "cash": 42961.83,
-            "orders": 513,
-            "cash_pct": 78.9,
-            "orders_pct": 88.6,
-            "delta": -9.7,
-            "avg": 83.75,
-            "top_wallet_pct": 94,
-            "odds": 111
+            "cash": 38628.17,
+            "orders": 90,
+            "cash_pct": 17.3,
+            "orders_pct": 35.3,
+            "delta": -18.0,
+            "avg": 429.2,
+            "top_wallet_pct": 59,
+            "odds": -100
           },
           {
             "name": "Texas",
-            "cash": 11513.91,
-            "orders": 66,
-            "cash_pct": 21.1,
-            "orders_pct": 11.4,
-            "delta": 9.7,
-            "avg": 174.45,
-            "top_wallet_pct": 30,
-            "odds": -111
+            "cash": 184622.52,
+            "orders": 165,
+            "cash_pct": 82.7,
+            "orders_pct": 64.7,
+            "delta": 18.0,
+            "avg": 1118.92,
+            "top_wallet_pct": 66,
+            "odds": -100
           }
         ]
       },
@@ -391,28 +201,28 @@
         "kind": "Total",
         "question": "Texas vs. Georgia: O/U 43.5",
         "condition_id": "0xd6ad21339fbaecd2aa5b5f7a4e1f900427ff779746c37861960a59f22c30dff4",
-        "volume": 92436.2,
-        "trades": 242,
+        "volume": 105373.97,
+        "trades": 337,
         "sides": [
           {
             "name": "Over",
-            "cash": 11092.56,
-            "orders": 112,
-            "cash_pct": 12.0,
-            "orders_pct": 46.3,
-            "delta": -34.3,
-            "avg": 99.04,
-            "top_wallet_pct": 52,
+            "cash": 12202.94,
+            "orders": 136,
+            "cash_pct": 11.6,
+            "orders_pct": 40.4,
+            "delta": -28.8,
+            "avg": 89.73,
+            "top_wallet_pct": 53,
             "odds": -106
           },
           {
             "name": "Under",
-            "cash": 81343.64,
-            "orders": 130,
-            "cash_pct": 88.0,
-            "orders_pct": 53.7,
-            "delta": 34.3,
-            "avg": 625.72,
+            "cash": 93171.03,
+            "orders": 201,
+            "cash_pct": 88.4,
+            "orders_pct": 59.6,
+            "delta": 28.8,
+            "avg": 463.54,
             "top_wallet_pct": 94,
             "odds": 106
           }
@@ -424,27 +234,27 @@
         "kind": "Moneyline",
         "question": "Montana vs. Tarleton State",
         "condition_id": "0xa45b071c224ccea022676ae51fe192de7578ffc4e752833ee3503cd752162c6f",
-        "volume": 132.38,
-        "trades": 8,
+        "volume": 224.85,
+        "trades": 9,
         "sides": [
           {
             "name": "Montana",
-            "cash": 108.67,
-            "orders": 5,
-            "cash_pct": 82.1,
-            "orders_pct": 62.5,
-            "delta": 19.6,
-            "avg": 21.73,
-            "top_wallet_pct": 88,
+            "cash": 201.14,
+            "orders": 6,
+            "cash_pct": 89.5,
+            "orders_pct": 66.7,
+            "delta": 22.8,
+            "avg": 33.52,
+            "top_wallet_pct": 48,
             "odds": 208
           },
           {
             "name": "Tarleton State",
             "cash": 23.71,
             "orders": 3,
-            "cash_pct": 17.9,
-            "orders_pct": 37.5,
-            "delta": -19.6,
+            "cash_pct": 10.5,
+            "orders_pct": 33.3,
+            "delta": -22.8,
             "avg": 7.9,
             "top_wallet_pct": 96,
             "odds": -208
@@ -519,27 +329,27 @@
         "kind": "Total",
         "question": "North Texas vs. UTSA: O/U 57.5",
         "condition_id": "0x656366152319ead47032b10713b0023c73c4ff6630ac1d01a3b252b46389a511",
-        "volume": 586.48,
-        "trades": 18,
+        "volume": 854.27,
+        "trades": 24,
         "sides": [
           {
             "name": "Over",
-            "cash": 575.9,
-            "orders": 15,
-            "cash_pct": 98.2,
-            "orders_pct": 83.3,
-            "delta": 14.9,
-            "avg": 38.39,
-            "top_wallet_pct": 55,
+            "cash": 843.69,
+            "orders": 21,
+            "cash_pct": 98.8,
+            "orders_pct": 87.5,
+            "delta": 11.3,
+            "avg": 40.18,
+            "top_wallet_pct": 44,
             "odds": -102
           },
           {
             "name": "Under",
             "cash": 10.58,
             "orders": 3,
-            "cash_pct": 1.8,
-            "orders_pct": 16.7,
-            "delta": -14.9,
+            "cash_pct": 1.2,
+            "orders_pct": 12.5,
+            "delta": -11.3,
             "avg": 3.53,
             "top_wallet_pct": 68,
             "odds": 102
@@ -552,28 +362,28 @@
         "kind": "Moneyline",
         "question": "Indiana vs. UCLA",
         "condition_id": "0x94c6c0a5067ec353e99460917ed62060ee4d06cc9549fd5e56ebf6a6e6dcbc68",
-        "volume": 225247.11,
-        "trades": 176,
+        "volume": 225295.93,
+        "trades": 180,
         "sides": [
           {
             "name": "Indiana",
-            "cash": 195420.51,
-            "orders": 94,
+            "cash": 195449.33,
+            "orders": 97,
             "cash_pct": 86.8,
-            "orders_pct": 53.4,
-            "delta": 33.3,
-            "avg": 2078.94,
+            "orders_pct": 53.9,
+            "delta": 32.9,
+            "avg": 2014.94,
             "top_wallet_pct": 76,
             "odds": -590
           },
           {
             "name": "UCLA",
-            "cash": 29826.6,
-            "orders": 82,
+            "cash": 29846.6,
+            "orders": 83,
             "cash_pct": 13.2,
-            "orders_pct": 46.6,
-            "delta": -33.3,
-            "avg": 363.74,
+            "orders_pct": 46.1,
+            "delta": -32.9,
+            "avg": 359.6,
             "top_wallet_pct": 45,
             "odds": 590
           }
@@ -583,28 +393,28 @@
         "kind": "Spread",
         "question": "Spread: Indiana (-14.5)",
         "condition_id": "0x60521276c8d222a3609cf3587c94988484dd11478cead8a37c1e7371828dfb7d",
-        "volume": 69447.5,
-        "trades": 331,
+        "volume": 69464.81,
+        "trades": 332,
         "sides": [
           {
             "name": "Indiana",
             "cash": 55119.6,
             "orders": 110,
-            "cash_pct": 79.4,
-            "orders_pct": 33.2,
-            "delta": 46.1,
+            "cash_pct": 79.3,
+            "orders_pct": 33.1,
+            "delta": 46.2,
             "avg": 501.09,
             "top_wallet_pct": 69,
             "odds": 111
           },
           {
             "name": "UCLA",
-            "cash": 14327.9,
-            "orders": 221,
-            "cash_pct": 20.6,
-            "orders_pct": 66.8,
-            "delta": -46.1,
-            "avg": 64.83,
+            "cash": 14345.21,
+            "orders": 222,
+            "cash_pct": 20.7,
+            "orders_pct": 66.9,
+            "delta": -46.2,
+            "avg": 64.62,
             "top_wallet_pct": 55,
             "odds": -111
           }
@@ -614,29 +424,29 @@
         "kind": "Total",
         "question": "Indiana vs. UCLA: O/U 39.5",
         "condition_id": "0x73c4734f04124ed91b3005978708a0e779c208e615f300cfdeefc137e5b63c71",
-        "volume": 82980.16,
-        "trades": 162,
+        "volume": 84112.67,
+        "trades": 186,
         "sides": [
           {
             "name": "Over",
-            "cash": 35822.89,
-            "orders": 40,
-            "cash_pct": 43.2,
-            "orders_pct": 24.7,
-            "delta": 18.5,
-            "avg": 895.57,
+            "cash": 35860.52,
+            "orders": 41,
+            "cash_pct": 42.6,
+            "orders_pct": 22.0,
+            "delta": 20.6,
+            "avg": 874.65,
             "top_wallet_pct": 89,
             "odds": -111
           },
           {
             "name": "Under",
-            "cash": 47157.27,
-            "orders": 122,
-            "cash_pct": 56.8,
-            "orders_pct": 75.3,
-            "delta": -18.5,
-            "avg": 386.53,
-            "top_wallet_pct": 53,
+            "cash": 48252.15,
+            "orders": 145,
+            "cash_pct": 57.4,
+            "orders_pct": 78.0,
+            "delta": -20.6,
+            "avg": 332.77,
+            "top_wallet_pct": 51,
             "odds": 111
           }
         ]
@@ -677,14 +487,6 @@
     ]
   },
   "meta": {
-    "Wake Forest vs. Miami (FL)": {
-      "start": "2026-12-05T17:00:00+00:00",
-      "slug": "cfb-wake-mia-2026-12-05"
-    },
-    "Toledo vs. Buffalo": {
-      "start": "2026-12-05T17:00:00+00:00",
-      "slug": "cfb-toledo-buf-2026-12-05"
-    },
     "Alabama A&M vs. Prairie View A&M": {
       "start": "2026-12-05T19:00:00+00:00",
       "slug": "cfb-alaam-pvam-2026-12-05"
