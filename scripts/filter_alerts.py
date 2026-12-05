@@ -8,8 +8,8 @@ Telegram alerts for the plays the First Seen record shows have done best:
                                                       every other threes Over is still sent, in its own section
                                                       (all threes Overs: 69%, +6%; the non-core ones are 63%, -3%)
 
-  NCAAB team total, OVER (Top Plays rule)             a BetRivers line 3-4 points below Pinnacle's, priced -160 to -199, Over side only:
-                                                      96-40 (71%, +9% ROI) in the back-test; the Unders of that rule lost, so they are not sent.
+  NCAAB team total, OVER (Top Plays rule)             a BetRivers line 3-4 points below Pinnacle's, priced -160 to -250, Over side only:
+                                                      164-68 (71%, +8% ROI) in the back-test; the Unders of that rule lost, so they are not sent.
                                                       Read from the NCAAB line alerts, sent in its own message.
 
 Each half hour, after the First Seen log is updated, every matching play whose game has not started is sent once. Core plays
@@ -209,8 +209,8 @@ def pick_ncaab(alerts, sent, now_et, cfg=CFG):
 
 
 def format_ncaab(picks):
-    lines = ["🏀 College basketball team-total Over (Top Plays rule: line 3-4 below Pinnacle, -160 to -199, BetRivers). "
-             "Back-test 96-40, +9% ROI, small sample: keep stakes small."]
+    lines = ["🏀 College basketball team-total Over (Top Plays rule: line 3-4 below Pinnacle, -160 to -250, BetRivers). "
+             "Back-test 164-68, +8% ROI, small sample: keep stakes small."]
     for _, p in picks:
         start = _parse(p["commence_time"]).astimezone(EASTERN).strftime("%I:%M %p").lstrip("0")
         lines.append(f"\n🏀 {p['who']}: team total OVER {p['line']} @ {bp.BOOK_DISPLAY.get(p['book'], p['book'])} {p['price']:+d}\n"

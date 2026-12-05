@@ -9,7 +9,7 @@ Rules for the Top Plays page: the First Seen plays whose record has been best so
   RULE_NBA_ALL every NBA threes Over (181 plays, 69%, +6% ROI), still shown, with the core ones starred
   RULE_TRIPLE  WATCH LIST, not an edge: an NBA player with an Over line split on points, assists AND rebounds in the same game
                (46 graded player-days: the three Overs hit 53% of the time, -10% ROI, all three the same night 13%)
-  RULE_NCAAB   NCAAB team total line alert with a 3 or 4 point gap to Pinnacle, at -160 to -199, on BetRivers
+  RULE_NCAAB   NCAAB team total line alert with a 3 or 4 point gap to Pinnacle, at -160 to -199 (Overs: -160 to -250), on BetRivers
                (about 67-73% vs 65% break-even, +3% to +9% ROI so far; thin, and heavy juice eats most of it)
 
 A play's books stale = the most soft books that were off Pinnacle at its first sighting or its latest check.
@@ -32,7 +32,8 @@ NBA_CORE_LINE = 1.5
 NBA_CORE_MAX_STALE = 2
 
 NCAAB_GAP = (3, 5)                 # gap to Pinnacle of 3 or 4 points (5+ had only 8 plays, and lost)
-NCAAB_PRICE = (-199, -160)         # -160 to -199; -200 or worse was 65% vs 68% break-even
+NCAAB_PRICE = (-199, -160)         # Unders: -160 to -199; -200 or worse was 65% vs 68% break-even
+NCAAB_OVER_PRICE = (-250, -160)    # Overs: -160 to -250 (widened 2026-12-05: the -200 to -250 Overs went 68-24, +10%, 74% vs 67% needed)
 NCAAB_BOOKS = ("betrivers",)       # 295 of the 298 gap 3+ plays were BetRivers
 
 STALE_MIN = 3
@@ -68,7 +69,8 @@ def alert_matches(rec):
     """Does a line alert record (alert_to_rec shape) pass the NCAAB team-total rule?"""
     f = rec["first_seen"]
     return (rec["sport"] == "NCAAB" and f["pin_line"] is not None and NCAAB_GAP[0] <= f["gap"] < NCAAB_GAP[1]
-            and NCAAB_PRICE[0] <= f["price"] <= NCAAB_PRICE[1] and f["book"] in NCAAB_BOOKS)
+            and (NCAAB_OVER_PRICE if rec["bet"] == "OVER" else NCAAB_PRICE)[0] <= f["price"]
+            <= (NCAAB_OVER_PRICE if rec["bet"] == "OVER" else NCAAB_PRICE)[1] and f["book"] in NCAAB_BOOKS)
 
 
 def nba_core(rec):

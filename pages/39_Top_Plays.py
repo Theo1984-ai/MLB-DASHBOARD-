@@ -4,7 +4,7 @@
   1. Any play with 3+ books stale (pick the markets for each sport and the side; default NFL receiving yards Over)
   2. NHL shots on goal Over with 2+ books stale
   3. NBA threes Over: the core filter (line 1.5, 1-2 books stale) starred, and every other threes Over listed too
-  4. NCAAB team totals (from the line alert) with a 3 or 4 point gap to Pinnacle, at -160 to -199, on BetRivers
+  4. NCAAB team totals (from the line alert) with a 3 or 4 point gap to Pinnacle, at -160 to -199 (Overs: -160 to -250), on BetRivers
   5. NBA triple Over watch: a player with an Over split on points, assists AND rebounds right now, read from the newest NBA
      Player Props snapshot (watch list, no proven edge; graded history and started games come from the First Seen log)
 
@@ -53,7 +53,7 @@ st.title("⭐ Top Plays")
 st.caption("The plays with the best record so far, with a tab for each sport: 3+ books stale (you choose the markets "
            "for each sport and the side), NHL shots on goal Over with 2+ books stale, NBA threes Over (the core filter "
            "is line 1.5 with 1-2 books stale; the other threes are listed too), and NCAAB team "
-           "totals with a 3 or 4 point gap to Pinnacle at -160 to -199 on BetRivers (from the line alert). \"Books stale\" = soft books whose "
+           "totals with a 3 or 4 point gap to Pinnacle at -160 to -199 (Overs -160 to -250) on BetRivers (from the line alert). \"Books stale\" = soft books whose "
            "line is off Pinnacle's. These rules were picked after seeing the results, so keep stakes small. "
            "Times are Eastern.")
 
