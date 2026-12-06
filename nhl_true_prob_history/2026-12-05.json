@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "snapshot_at": "2026-12-05T17:52:55.537598-05:00",
-  "n_picks": 7,
+  "snapshot_at": "2026-12-05T20:24:41.906934-05:00",
+  "n_picks": 11,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 7,
+    "n_total": 11,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -256,23 +256,23 @@
       "player": "Dallas Stars",
       "side": "Away",
       "point": null,
-      "best_book": "draftkings",
-      "best_price": -360,
-      "true_prob_pct": 79.26,
-      "ev_per_100": 4.61,
+      "best_book": "pinnacle",
+      "best_price": -370,
+      "true_prob_pct": 79.58,
+      "ev_per_100": 4.03,
       "n_books": 5,
       "all_prices": [
         [
-          "draftkings",
-          -360
-        ],
-        [
           "pinnacle",
-          -369
+          -370
         ],
         [
           "fanduel",
           -385
+        ],
+        [
+          "draftkings",
+          -395
         ],
         [
           "betrivers",
@@ -283,9 +283,9 @@
           -400
         ]
       ],
-      "n_appearances": 2,
+      "n_appearances": 3,
       "first_seen_at": "2026-12-05T17:32:20.410646-05:00",
-      "last_seen_at": "2026-12-05T17:52:55.537541-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
       "scan_history": [
         {
           "t": "2026-12-05T17:32:20.410646-05:00",
@@ -298,6 +298,12 @@
           "tp": 79.26,
           "ev": 4.61,
           "price": -360
+        },
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 79.58,
+          "ev": 4.03,
+          "price": -370
         }
       ]
     },
@@ -371,14 +377,14 @@
       "side": "Under",
       "point": 7.5,
       "best_book": "pinnacle",
-      "best_price": -285,
-      "true_prob_pct": 75.42,
-      "ev_per_100": 5.37,
+      "best_price": -290,
+      "true_prob_pct": 75.51,
+      "ev_per_100": 4.47,
       "n_books": 4,
       "all_prices": [
         [
           "pinnacle",
-          -285
+          -290
         ],
         [
           "draftkings",
@@ -393,9 +399,9 @@
           -325
         ]
       ],
-      "n_appearances": 2,
+      "n_appearances": 3,
       "first_seen_at": "2026-12-05T17:32:20.410646-05:00",
-      "last_seen_at": "2026-12-05T17:52:55.537541-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
       "scan_history": [
         {
           "t": "2026-12-05T17:32:20.410646-05:00",
@@ -408,6 +414,196 @@
           "tp": 75.42,
           "ev": 5.37,
           "price": -285
+        },
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 75.51,
+          "ev": 4.47,
+          "price": -290
+        }
+      ]
+    },
+    {
+      "event_id": "255113db19ec8c1f5e1c45d16b7e2469",
+      "game": "Predators @ Blues",
+      "away_team": "Nashville Predators",
+      "home_team": "St Louis Blues",
+      "first_pitch": "2026-12-06T22:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "St Louis Blues +1.5",
+      "player": "St Louis Blues",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -385,
+      "true_prob_pct": 80.78,
+      "ev_per_100": 6.77,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -385
+        ],
+        [
+          "pinnacle",
+          -421
+        ],
+        [
+          "bovada",
+          -460
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 80.78,
+          "ev": 6.77,
+          "price": -385
+        }
+      ]
+    },
+    {
+      "event_id": "cf6055f70698c0f9d6223f6a4dc1302e",
+      "game": "Sabres @ Kraken",
+      "away_team": "Buffalo Sabres",
+      "home_team": "Seattle Kraken",
+      "first_pitch": "2026-12-07T01:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Buffalo Sabres +1.5",
+      "player": "Buffalo Sabres",
+      "side": "Away",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -360,
+      "true_prob_pct": 79.53,
+      "ev_per_100": 5.82,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -360
+        ],
+        [
+          "pinnacle",
+          -389
+        ],
+        [
+          "bovada",
+          -420
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 79.53,
+          "ev": 5.82,
+          "price": -360
+        }
+      ]
+    },
+    {
+      "event_id": "b844ec87c470bca9d95415c4a378cde7",
+      "game": "Sharks @ Penguins",
+      "away_team": "San Jose Sharks",
+      "home_team": "Pittsburgh Penguins",
+      "first_pitch": "2026-12-06T20:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Pittsburgh Penguins +1.5",
+      "player": "Pittsburgh Penguins",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -335,
+      "true_prob_pct": 78.13,
+      "ev_per_100": 4.87,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -335
+        ],
+        [
+          "pinnacle",
+          -359
+        ],
+        [
+          "bovada",
+          -380
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 78.13,
+          "ev": 4.87,
+          "price": -335
+        }
+      ]
+    },
+    {
+      "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
+      "game": "Flyers @ Wild",
+      "away_team": "Philadelphia Flyers",
+      "home_team": "Minnesota Wild",
+      "first_pitch": "2026-12-06T01:08:51Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Philadelphia Flyers +2.5",
+      "player": "Philadelphia Flyers",
+      "side": "Away",
+      "point": 2.5,
+      "best_book": "pinnacle",
+      "best_price": -271,
+      "true_prob_pct": 75.41,
+      "ev_per_100": 8.78,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -271
+        ],
+        [
+          "draftkings",
+          -290
+        ],
+        [
+          "bovada",
+          -325
+        ],
+        [
+          "fanduel",
+          -350
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "last_seen_at": "2026-12-05T20:24:41.906889-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-05T20:24:41.906889-05:00",
+          "tp": 75.41,
+          "ev": 8.78,
+          "price": -271
         }
       ]
     }
