@@ -4073,7 +4073,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "Los Angeles Kings",
       "win_prob": 0.505,
       "win_conf": "Low",
@@ -4108,19 +4108,8 @@
         "Over/Under: Under 6.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "Los Angeles Kings",
-        "win_prob": 0.513,
-        "pred_away": 3.2,
-        "pred_home": 3.3,
-        "pred_total": 6.6,
-        "ou_pick": "Under",
-        "ou_ref": 6.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "Los Angeles Kings",
@@ -4431,6 +4420,17 @@
       },
       {
         "t": "2026-12-05T20:15:23.375906-05:00",
+        "winner": "Los Angeles Kings",
+        "win_prob": 0.505,
+        "pred_away": 3.3,
+        "pred_home": 3.3,
+        "pred_total": 6.6,
+        "ou_pick": "Under",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
         "winner": "Los Angeles Kings",
         "win_prob": 0.505,
         "pred_away": 3.3,
@@ -4886,7 +4886,7 @@
       "adj_home": -0.12
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "Portland Trail Blazers",
       "win_prob": 0.624,
       "win_conf": "Medium",
@@ -4926,19 +4926,8 @@
         "Over/Under: Under 223.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "Portland Trail Blazers",
-        "win_prob": 0.612,
-        "pred_away": 110.4,
-        "pred_home": 113.8,
-        "pred_total": 224.2,
-        "ou_pick": "Over",
-        "ou_ref": 224.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "Portland Trail Blazers",
@@ -5249,6 +5238,17 @@
       },
       {
         "t": "2026-12-05T20:15:23.375906-05:00",
+        "winner": "Portland Trail Blazers",
+        "win_prob": 0.624,
+        "pred_away": 109.1,
+        "pred_home": 113.5,
+        "pred_total": 222.6,
+        "ou_pick": "Under",
+        "ou_ref": 223.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
         "winner": "Portland Trail Blazers",
         "win_prob": 0.624,
         "pred_away": 109.1,
@@ -33099,60 +33099,48 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "UC Riverside Highlanders",
-      "win_prob": 0.734,
+      "win_prob": 0.747,
       "win_conf": "High",
-      "alert_pick": "Cal Baptist Lancers",
+      "alert_pick": null,
       "model_winner": "UC Riverside Highlanders",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 67.5,
-      "pred_home": 74.4,
-      "pred_margin": 6.9,
-      "pred_total": 141.9,
-      "pin_total": 142.5,
+      "pred_away": 66.2,
+      "pred_home": 73.9,
+      "pred_margin": 7.8,
+      "pred_total": 140.1,
+      "pin_total": 140.5,
       "soft_total": null,
-      "ou_ref": 142.5,
+      "ou_ref": 140.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.6,
+      "ou_gap": 0.4,
       "ou_conf": "Low",
-      "ou_prob": 0.516,
+      "ou_prob": 0.511,
       "pin_favorite": "UC Riverside Highlanders",
-      "pin_win_prob": 0.743,
+      "pin_win_prob": 0.756,
       "market_win_prob_home": 0.735,
-      "adj_away": 0.06,
-      "adj_home": -0.25,
+      "adj_away": -0.19,
+      "adj_home": -0.06,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): Cal Baptist Lancers team total flagged Over and UC Riverside Highlanders Under, which points to Cal Baptist Lancers, but the model has UC Riverside Highlanders.",
-        "Pinnacle team totals imply Cal Baptist Lancers 67.1, UC Riverside Highlanders 74.3.",
-        "Cal Baptist Lancers: 1 Over / 0 Under prop plays (+0.06 to its score).",
-        "UC Riverside Highlanders: 0 Over / 1 Under prop plays (-0.25 to its score).",
-        "Cal Baptist Lancers's expected score moved -1.2 since the day's first snapshot.",
-        "UC Riverside Highlanders's expected score moved -0.8 since the day's first snapshot.",
+        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
+        "Pinnacle team totals imply Cal Baptist Lancers 65.9, UC Riverside Highlanders 73.5.",
+        "Cal Baptist Lancers: 0 Over / 1 Under prop plays (-0.19 to its score).",
+        "UC Riverside Highlanders: 0 Over / 1 Under prop plays (-0.06 to its score).",
+        "Cal Baptist Lancers's expected score moved -2.5 since the day's first snapshot.",
+        "UC Riverside Highlanders's expected score moved -1.6 since the day's first snapshot.",
         "Pinnacle moneyline gives UC Riverside Highlanders 74% to win.",
         "Spread: UC Riverside Highlanders -7.5.",
-        "Pinnacle's game total is 142.5 (49% Over after removing the vig).",
-        "Props lean adds -0.19 to the total, so we expect 141.9.",
-        "Over/Under: Under 142.5 (52% chance, Low confidence). Too close to the market line to call with confidence.",
-        "Team-total value: UC Riverside Highlanders UNDER 75.5 @ FanDuel -116 (edge +1.1%)."
+        "Pinnacle's game total is 140.5 (50% Over after removing the vig).",
+        "Props lean adds -0.25 to the total, so we expect 140.1.",
+        "Over/Under: Under 140.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "UC Riverside Highlanders",
-        "win_prob": 0.725,
-        "pred_away": 68.8,
-        "pred_home": 75.2,
-        "pred_total": 144.0,
-        "ou_pick": "Over",
-        "ou_ref": 144.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "UC Riverside Highlanders",
@@ -33471,6 +33459,17 @@
         "ou_pick": "Under",
         "ou_ref": 142.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
+        "winner": "UC Riverside Highlanders",
+        "win_prob": 0.747,
+        "pred_away": 66.2,
+        "pred_home": 73.9,
+        "pred_total": 140.1,
+        "ou_pick": "Under",
+        "ou_ref": 140.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -33510,59 +33509,48 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "UC Santa Barbara Gauchos",
-      "win_prob": 0.843,
+      "win_prob": 0.844,
       "win_conf": "High",
-      "alert_pick": null,
+      "alert_pick": "Cal Poly Mustangs",
       "model_winner": "UC Santa Barbara Gauchos",
-      "alert_ou": "Under",
+      "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 74.7,
-      "pred_home": 85.6,
-      "pred_margin": 10.9,
-      "pred_total": 160.3,
+      "pred_away": 74.6,
+      "pred_home": 85.5,
+      "pred_margin": 11.0,
+      "pred_total": 160.1,
       "pin_total": 160.0,
       "soft_total": null,
       "ou_ref": 160.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.3,
+      "ou_gap": 0.1,
       "ou_conf": "Low",
-      "ou_prob": 0.506,
+      "ou_prob": 0.502,
       "pin_favorite": "UC Santa Barbara Gauchos",
-      "pin_win_prob": 0.844,
+      "pin_win_prob": 0.846,
       "market_win_prob_home": 0.848,
-      "adj_away": 0.17,
-      "adj_home": -0.08,
+      "adj_away": 0.08,
+      "adj_home": -0.17,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Cal Poly Mustangs 74.7, UC Santa Barbara Gauchos 85.8.",
-        "Cal Poly Mustangs: 1 Over / 0 Under prop plays (+0.17 to its score).",
-        "UC Santa Barbara Gauchos: 0 Over / 1 Under prop plays (-0.08 to its score).",
-        "Cal Poly Mustangs's expected score moved +1.8 since the day's first snapshot.",
+        "Line alert (info only, not used for NCAAB picks yet): Cal Poly Mustangs team total flagged Over and UC Santa Barbara Gauchos Under, which points to Cal Poly Mustangs, but the model has UC Santa Barbara Gauchos.",
+        "Pinnacle team totals imply Cal Poly Mustangs 74.6, UC Santa Barbara Gauchos 85.8.",
+        "Cal Poly Mustangs: 1 Over / 0 Under prop plays (+0.08 to its score).",
+        "UC Santa Barbara Gauchos: 0 Over / 1 Under prop plays (-0.17 to its score).",
+        "Cal Poly Mustangs's expected score moved +1.7 since the day's first snapshot.",
         "UC Santa Barbara Gauchos's expected score moved +0.9 since the day's first snapshot.",
         "Pinnacle moneyline gives UC Santa Barbara Gauchos 85% to win.",
         "Spread: UC Santa Barbara Gauchos -11.5.",
         "Pinnacle's game total is 160.0 (50% Over after removing the vig).",
-        "Props lean adds +0.08 to the total, so we expect 160.3.",
-        "Over/Under: Over 160.0 (51% chance, Low confidence)."
+        "Props lean adds -0.08 to the total, so we expect 160.1.",
+        "Over/Under: Over 160.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "UC Santa Barbara Gauchos",
-        "win_prob": 0.857,
-        "pred_away": 72.9,
-        "pred_home": 84.6,
-        "pred_total": 157.6,
-        "ou_pick": "Under",
-        "ou_ref": 158.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "UC Santa Barbara Gauchos",
@@ -33881,6 +33869,17 @@
         "ou_pick": "Over",
         "ou_ref": 160.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
+        "winner": "UC Santa Barbara Gauchos",
+        "win_prob": 0.844,
+        "pred_away": 74.6,
+        "pred_home": 85.5,
+        "pred_total": 160.1,
+        "ou_pick": "Over",
+        "ou_ref": 160.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -33920,57 +33919,44 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "Utah Tech Trailblazers",
-      "win_prob": 0.597,
+      "win_prob": 0.596,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Utah Tech Trailblazers",
-      "alert_ou": "Under",
+      "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 74.9,
+      "pred_away": 75.0,
       "pred_home": 77.7,
-      "pred_margin": 2.8,
-      "pred_total": 152.7,
+      "pred_margin": 2.7,
+      "pred_total": 152.8,
       "pin_total": 152.5,
       "soft_total": null,
       "ou_ref": 152.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.2,
+      "ou_gap": 0.3,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
+      "ou_prob": 0.507,
       "pin_favorite": "Utah Tech Trailblazers",
       "pin_win_prob": 0.6,
       "market_win_prob_home": 0.594,
-      "adj_away": -0.08,
+      "adj_away": 0.0,
       "adj_home": -0.08,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
         "Pinnacle team totals imply Idaho State Bengals 74.9, Utah Tech Trailblazers 77.7.",
-        "Idaho State Bengals: 0 Over / 1 Under prop plays (-0.08 to its score).",
         "Utah Tech Trailblazers: 0 Over / 1 Under prop plays (-0.08 to its score).",
         "Pinnacle moneyline gives Utah Tech Trailblazers 59% to win.",
         "Spread: Utah Tech Trailblazers -3.0.",
         "Pinnacle's game total is 152.5 (51% Over after removing the vig).",
-        "Props lean adds -0.17 to the total, so we expect 152.7.",
-        "Over/Under: Over 152.5 (50% chance, Low confidence)."
+        "Props lean adds -0.08 to the total, so we expect 152.8.",
+        "Over/Under: Over 152.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "Utah Tech Trailblazers",
-        "win_prob": 0.57,
-        "pred_away": 75.1,
-        "pred_home": 77.1,
-        "pred_total": 152.2,
-        "ou_pick": "Under",
-        "ou_ref": 152.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "Utah Tech Trailblazers",
@@ -34289,6 +34275,17 @@
         "ou_pick": "Over",
         "ou_ref": 152.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
+        "winner": "Utah Tech Trailblazers",
+        "win_prob": 0.596,
+        "pred_away": 75.0,
+        "pred_home": 77.7,
+        "pred_total": 152.8,
+        "ou_pick": "Over",
+        "ou_ref": 152.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -34328,7 +34325,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "Seattle Redhawks",
       "win_prob": 0.588,
       "win_conf": "Medium",
@@ -34367,19 +34364,8 @@
         "Over/Under: Over 147.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "Seattle Redhawks",
-        "win_prob": 0.568,
-        "pred_away": 73.9,
-        "pred_home": 72.1,
-        "pred_total": 146.0,
-        "ou_pick": "Over",
-        "ou_ref": 146.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "Seattle Redhawks",
@@ -34698,6 +34684,17 @@
         "ou_pick": "Over",
         "ou_ref": 147.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
+        "winner": "Seattle Redhawks",
+        "win_prob": 0.588,
+        "pred_away": 74.9,
+        "pred_home": 72.1,
+        "pred_total": 147.0,
+        "ou_pick": "Over",
+        "ou_ref": 147.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -34737,58 +34734,48 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "UC Irvine Anteaters",
       "win_prob": 0.717,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "UC Irvine Anteaters",
       "alert_ou": "Under",
-      "model_ou_pick": "Over",
+      "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 73.5,
-      "pred_home": 79.6,
+      "pred_away": 73.8,
+      "pred_home": 79.9,
       "pred_margin": 6.1,
-      "pred_total": 153.2,
-      "pin_total": 153.0,
+      "pred_total": 153.8,
+      "pin_total": 154.0,
       "soft_total": null,
-      "ou_ref": 153.0,
+      "ou_ref": 154.0,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Over",
+      "ou_pick": "Under",
       "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
+      "ou_prob": 0.506,
       "pin_favorite": "UC Irvine Anteaters",
-      "pin_win_prob": 0.715,
+      "pin_win_prob": 0.714,
       "market_win_prob_home": 0.723,
       "adj_away": -0.06,
       "adj_home": -0.19,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply UC San Diego Tritons 73.7, UC Irvine Anteaters 80.0.",
+        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
+        "Pinnacle team totals imply UC San Diego Tritons 73.6, UC Irvine Anteaters 79.8.",
         "UC San Diego Tritons: 0 Over / 1 Under prop plays (-0.06 to its score).",
         "UC Irvine Anteaters: 0 Over / 1 Under prop plays (-0.19 to its score).",
-        "UC San Diego Tritons's expected score moved +1.3 since the day's first snapshot.",
+        "UC San Diego Tritons's expected score moved +1.2 since the day's first snapshot.",
         "Pinnacle moneyline gives UC Irvine Anteaters 72% to win.",
         "Spread: UC Irvine Anteaters -6.5.",
-        "Pinnacle's game total is 153.0 (51% Over after removing the vig).",
-        "Props lean adds -0.25 to the total, so we expect 153.2.",
-        "Over/Under: Over 153.0 (50% chance, Low confidence)."
+        "Pinnacle's game total is 154.0 (50% Over after removing the vig).",
+        "Props lean adds -0.25 to the total, so we expect 153.8.",
+        "Over/Under: Under 154.0 (51% chance, Low confidence).",
+        "Team-total value: UC Irvine Anteaters UNDER 80.5 @ Caesars -105 (edge +1.4%)."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "UC Irvine Anteaters",
-        "win_prob": 0.732,
-        "pred_away": 72.7,
-        "pred_home": 79.4,
-        "pred_total": 152.1,
-        "ou_pick": "Under",
-        "ou_ref": 153.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "UC Irvine Anteaters",
@@ -35107,6 +35094,17 @@
         "ou_pick": "Over",
         "ou_ref": 153.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
+        "winner": "UC Irvine Anteaters",
+        "win_prob": 0.717,
+        "pred_away": 73.8,
+        "pred_home": 79.9,
+        "pred_total": 153.8,
+        "ou_pick": "Under",
+        "ou_ref": 154.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -35146,7 +35144,7 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "UCLA Bruins",
       "win_prob": 0.534,
       "win_conf": "Low",
@@ -35184,19 +35182,8 @@
         "Over/Under: Under 151.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 41,
+    "n_updates": 42,
     "history": [
-      {
-        "t": "2026-12-05T05:45:21.659339-05:00",
-        "winner": "UCLA Bruins",
-        "win_prob": 0.543,
-        "pred_away": 75.1,
-        "pred_home": 76.4,
-        "pred_total": 151.5,
-        "ou_pick": "Under",
-        "ou_ref": 152.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-05T06:15:23.624910-05:00",
         "winner": "UCLA Bruins",
@@ -35507,6 +35494,17 @@
       },
       {
         "t": "2026-12-05T20:15:23.375906-05:00",
+        "winner": "UCLA Bruins",
+        "win_prob": 0.534,
+        "pred_away": 74.9,
+        "pred_home": 75.8,
+        "pred_total": 150.8,
+        "ou_pick": "Under",
+        "ou_ref": 151.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
         "winner": "UCLA Bruins",
         "win_prob": 0.534,
         "pred_away": 74.9,
@@ -37513,7 +37511,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-05T20:15:23.375906-05:00",
+      "t": "2026-12-05T20:45:23.610824-05:00",
       "winner": "Dallas Stars",
       "win_prob": 0.772,
       "win_conf": "High",
@@ -37548,7 +37546,7 @@
         "Over/Under: Over 6.0 (53% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 26,
+    "n_updates": 27,
     "history": [
       {
         "t": "2026-12-05T07:45:22.658859-05:00",
@@ -37827,6 +37825,17 @@
       },
       {
         "t": "2026-12-05T20:15:23.375906-05:00",
+        "winner": "Dallas Stars",
+        "win_prob": 0.772,
+        "pred_away": 4.1,
+        "pred_home": 2.2,
+        "pred_total": 6.3,
+        "ou_pick": "Over",
+        "ou_ref": 6.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-05T20:45:23.610824-05:00",
         "winner": "Dallas Stars",
         "win_prob": 0.772,
         "pred_away": 4.1,
