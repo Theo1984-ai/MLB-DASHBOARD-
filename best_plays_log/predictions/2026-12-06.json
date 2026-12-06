@@ -850,9 +850,9 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Edmonton Oilers",
-      "win_prob": 0.667,
+      "win_prob": 0.665,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Edmonton Oilers",
@@ -862,18 +862,18 @@
       "pred_away": 3.6,
       "pred_home": 2.5,
       "pred_margin": 1.1,
-      "pred_total": 6.2,
+      "pred_total": 6.1,
       "pin_total": 6.0,
       "soft_total": null,
       "ou_ref": 6.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.2,
+      "ou_gap": 0.1,
       "ou_conf": "Low",
-      "ou_prob": 0.502,
+      "ou_prob": 0.505,
       "pin_favorite": "Edmonton Oilers",
-      "pin_win_prob": 0.677,
-      "market_win_prob_home": 0.342,
+      "pin_win_prob": 0.676,
+      "market_win_prob_home": 0.344,
       "adj_away": -0.01,
       "adj_home": 0.0,
       "reasons": [
@@ -882,23 +882,12 @@
         "Pinnacle moneyline gives Chicago Blackhawks 34% to win.",
         "Spread: Edmonton Oilers -1.5.",
         "Pinnacle's game total is 6.0 (50% Over after removing the vig).",
-        "Props lean adds -0.01 to the total, so we expect 6.2.",
+        "Props lean adds -0.01 to the total, so we expect 6.1.",
         "Over/Under: Under 6.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Edmonton Oilers",
-        "win_prob": 0.669,
-        "pred_away": 3.6,
-        "pred_home": 2.5,
-        "pred_total": 6.1,
-        "ou_pick": "Under",
-        "ou_ref": 6.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Edmonton Oilers",
@@ -1217,6 +1206,17 @@
         "ou_pick": "Under",
         "ou_ref": 6.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Edmonton Oilers",
+        "win_prob": 0.665,
+        "pred_away": 3.6,
+        "pred_home": 2.5,
+        "pred_total": 6.1,
+        "ou_pick": "Under",
+        "ou_ref": 6.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -1256,56 +1256,47 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Montr\u00e9al Canadiens",
-      "win_prob": 0.55,
+      "win_prob": 0.513,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Montr\u00e9al Canadiens",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Under",
-      "alert_applied": false,
-      "pred_away": 2.8,
-      "pred_home": 3.3,
-      "pred_margin": 0.4,
-      "pred_total": 6.1,
+      "alert_applied": true,
+      "pred_away": 3.0,
+      "pred_home": 3.0,
+      "pred_margin": 0.0,
+      "pred_total": 6.0,
       "pin_total": 6.0,
       "soft_total": null,
       "ou_ref": 6.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.1,
-      "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_gap": 0.0,
+      "ou_conf": "Medium",
+      "ou_prob": 0.524,
       "pin_favorite": "Montr\u00e9al Canadiens",
-      "pin_win_prob": 0.565,
-      "market_win_prob_home": 0.531,
+      "pin_win_prob": 0.502,
+      "market_win_prob_home": 0.524,
       "adj_away": -0.01,
-      "adj_home": 0.01,
+      "adj_home": -0.01,
       "reasons": [
-        "Pinnacle team totals imply Ottawa Senators 3.0, Montr\u00e9al Canadiens 3.4.",
+        "Line alert: both team totals flagged Under, so we lean Under 6.0.",
+        "Pinnacle team totals imply Ottawa Senators 3.0, Montr\u00e9al Canadiens 3.0.",
         "Ottawa Senators: 0 Over / 1 Under prop plays (-0.01 to its score).",
-        "Montr\u00e9al Canadiens: 1 Over / 0 Under prop plays (+0.01 to its score).",
-        "Pinnacle moneyline gives Montr\u00e9al Canadiens 53% to win.",
+        "Montr\u00e9al Canadiens: 0 Over / 1 Under prop plays (-0.01 to its score).",
+        "Montr\u00e9al Canadiens's expected score moved -0.3 since the day's first snapshot.",
+        "Pinnacle moneyline gives Montr\u00e9al Canadiens 52% to win.",
         "Spread: Montr\u00e9al Canadiens -1.5.",
-        "Pinnacle's game total is 6.0 (49% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 6.1.",
-        "Over/Under: Under 6.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 6.0 (48% Over after removing the vig).",
+        "Props lean adds -0.03 to the total, so we expect 6.0.",
+        "Over/Under: Under 6.0 (52% chance, Medium confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Montr\u00e9al Canadiens",
-        "win_prob": 0.535,
-        "pred_away": 3.0,
-        "pred_home": 3.2,
-        "pred_total": 6.2,
-        "ou_pick": "Over",
-        "ou_ref": 6.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Montr\u00e9al Canadiens",
@@ -1624,6 +1615,17 @@
         "ou_pick": "Under",
         "ou_ref": 6.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Montr\u00e9al Canadiens",
+        "win_prob": 0.513,
+        "pred_away": 3.0,
+        "pred_home": 3.0,
+        "pred_total": 6.0,
+        "ou_pick": "Under",
+        "ou_ref": 6.0,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -1663,7 +1665,7 @@
       "adj_home": -0.03
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Buffalo Sabres",
       "win_prob": 0.609,
       "win_conf": "Medium",
@@ -1699,19 +1701,8 @@
         "Over/Under: Over 6.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Buffalo Sabres",
-        "win_prob": 0.604,
-        "pred_away": 3.7,
-        "pred_home": 3.0,
-        "pred_total": 6.7,
-        "ou_pick": "Under",
-        "ou_ref": 6.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Buffalo Sabres",
@@ -2030,6 +2021,17 @@
         "ou_pick": "Over",
         "ou_ref": 6.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Buffalo Sabres",
+        "win_prob": 0.609,
+        "pred_away": 3.8,
+        "pred_home": 3.0,
+        "pred_total": 6.8,
+        "ou_pick": "Over",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -2069,56 +2071,46 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Anaheim Ducks",
-      "win_prob": 0.566,
+      "win_prob": 0.572,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Anaheim Ducks",
       "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 3.3,
+      "pred_away": 3.2,
       "pred_home": 3.7,
       "pred_margin": 0.4,
-      "pred_total": 7.0,
+      "pred_total": 6.9,
       "pin_total": 6.5,
       "soft_total": null,
       "ou_ref": 6.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.5,
+      "ou_gap": 0.4,
       "ou_conf": "Medium",
-      "ou_prob": 0.551,
+      "ou_prob": 0.535,
       "pin_favorite": "Anaheim Ducks",
       "pin_win_prob": 0.568,
-      "market_win_prob_home": 0.569,
-      "adj_away": 0.03,
-      "adj_home": -0.01,
+      "market_win_prob_home": 0.574,
+      "adj_away": 0.0,
+      "adj_home": 0.01,
       "reasons": [
-        "Pinnacle team totals imply Winnipeg Jets 3.2, Anaheim Ducks 3.7.",
-        "Winnipeg Jets: 2 Over / 0 Under prop plays (+0.03 to its score).",
-        "Anaheim Ducks: 0 Over / 1 Under prop plays (-0.01 to its score).",
+        "Pinnacle team totals imply Winnipeg Jets 3.1, Anaheim Ducks 3.5.",
+        "Winnipeg Jets: 1 Over / 1 Under prop plays (+0.00 to its score).",
+        "Anaheim Ducks: 1 Over / 0 Under prop plays (+0.01 to its score).",
+        "Winnipeg Jets's expected score moved -0.2 since the day's first snapshot.",
         "Pinnacle moneyline gives Anaheim Ducks 57% to win.",
         "Spread: Anaheim Ducks -1.5.",
-        "Pinnacle's game total is 6.5 (55% Over after removing the vig).",
-        "Props lean adds +0.02 to the total, so we expect 7.0.",
-        "Over/Under: Over 6.5 (55% chance, Medium confidence)."
+        "Pinnacle's game total is 6.5 (53% Over after removing the vig).",
+        "Props lean adds +0.02 to the total, so we expect 6.9.",
+        "Over/Under: Over 6.5 (53% chance, Medium confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Anaheim Ducks",
-        "win_prob": 0.575,
-        "pred_away": 3.2,
-        "pred_home": 3.7,
-        "pred_total": 7.0,
-        "ou_pick": "Over",
-        "ou_ref": 6.5,
-        "ou_conf": "Medium"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Anaheim Ducks",
@@ -2434,6 +2426,17 @@
         "pred_away": 3.3,
         "pred_home": 3.7,
         "pred_total": 7.0,
+        "ou_pick": "Over",
+        "ou_ref": 6.5,
+        "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Anaheim Ducks",
+        "win_prob": 0.572,
+        "pred_away": 3.2,
+        "pred_home": 3.7,
+        "pred_total": 6.9,
         "ou_pick": "Over",
         "ou_ref": 6.5,
         "ou_conf": "Medium"
@@ -4114,58 +4117,47 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Minnesota Timberwolves",
-      "win_prob": 0.701,
-      "win_conf": "High",
+      "win_prob": 0.699,
+      "win_conf": "Medium",
       "alert_pick": "Minnesota Timberwolves",
       "model_winner": "Minnesota Timberwolves",
       "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 105.6,
-      "pred_home": 112.3,
-      "pred_margin": 6.7,
-      "pred_total": 217.9,
+      "pred_away": 105.5,
+      "pred_home": 112.1,
+      "pred_margin": 6.5,
+      "pred_total": 217.6,
       "pin_total": 217.0,
       "soft_total": null,
       "ou_ref": 217.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.9,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.521,
+      "ou_prob": 0.513,
       "pin_favorite": "Minnesota Timberwolves",
       "pin_win_prob": 0.71,
       "market_win_prob_home": 0.691,
-      "adj_away": 0.35,
+      "adj_away": 0.5,
       "adj_home": 0.39,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): Minnesota Timberwolves team total flagged Over and Los Angeles Clippers Under, which points to Minnesota Timberwolves, the same as the model.",
-        "Pinnacle team totals imply Los Angeles Clippers 105.4, Minnesota Timberwolves 112.1.",
-        "Los Angeles Clippers: 4 Over / 3 Under prop plays (+0.35 to its score).",
+        "Pinnacle team totals imply Los Angeles Clippers 105.2, Minnesota Timberwolves 111.8.",
+        "Los Angeles Clippers: 4 Over / 2 Under prop plays (+0.50 to its score).",
         "Minnesota Timberwolves: 4 Over / 1 Under prop plays (+0.39 to its score).",
-        "Minnesota Timberwolves's expected score moved -1.0 since the day's first snapshot.",
+        "Minnesota Timberwolves's expected score moved -1.3 since the day's first snapshot.",
         "Pinnacle moneyline gives Minnesota Timberwolves 69% to win.",
         "Spread: Minnesota Timberwolves -6.5.",
-        "Pinnacle's game total is 217.0 (50% Over after removing the vig).",
-        "Props lean adds +0.74 to the total, so we expect 217.9.",
-        "Over/Under: Over 217.0 (52% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 217.0 (49% Over after removing the vig).",
+        "Props lean adds +0.89 to the total, so we expect 217.6.",
+        "Over/Under: Over 217.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Minnesota Timberwolves",
-        "win_prob": 0.746,
-        "pred_away": 105.6,
-        "pred_home": 114.1,
-        "pred_total": 219.7,
-        "ou_pick": "Over",
-        "ou_ref": 219.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Minnesota Timberwolves",
@@ -4484,6 +4476,17 @@
         "ou_pick": "Over",
         "ou_ref": 217.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Minnesota Timberwolves",
+        "win_prob": 0.699,
+        "pred_away": 105.5,
+        "pred_home": 112.1,
+        "pred_total": 217.6,
+        "ou_pick": "Over",
+        "ou_ref": 217.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4523,59 +4526,47 @@
       "adj_home": 0.12
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Oklahoma City Thunder",
-      "win_prob": 0.518,
+      "win_prob": 0.517,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Oklahoma City Thunder",
       "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 111.6,
-      "pred_home": 112.0,
-      "pred_margin": 0.4,
-      "pred_total": 223.5,
+      "pred_away": 111.4,
+      "pred_home": 111.7,
+      "pred_margin": 0.3,
+      "pred_total": 223.1,
       "pin_total": 222.5,
       "soft_total": null,
       "ou_ref": 222.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 1.0,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.522,
+      "ou_prob": 0.512,
       "pin_favorite": "Oklahoma City Thunder",
-      "pin_win_prob": 0.533,
+      "pin_win_prob": 0.532,
       "market_win_prob_home": 0.524,
       "adj_away": 0.6,
-      "adj_home": -0.0,
+      "adj_home": -0.05,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Los Angeles Lakers 111.0, Oklahoma City Thunder 112.0.",
+        "Pinnacle team totals imply Los Angeles Lakers 110.8, Oklahoma City Thunder 111.7.",
         "Los Angeles Lakers: 5 Over / 0 Under prop plays (+0.60 to its score).",
-        "Oklahoma City Thunder: 3 Over / 2 Under prop plays (-0.00 to its score).",
-        "Los Angeles Lakers's expected score moved -2.2 since the day's first snapshot.",
-        "Oklahoma City Thunder's expected score moved +0.5 since the day's first snapshot.",
+        "Oklahoma City Thunder: 3 Over / 3 Under prop plays (-0.05 to its score).",
+        "Los Angeles Lakers's expected score moved -2.4 since the day's first snapshot.",
         "Pinnacle moneyline gives Oklahoma City Thunder 52% to win.",
         "Spread: Oklahoma City Thunder -1.5.",
-        "Pinnacle's game total is 222.5 (51% Over after removing the vig).",
-        "Props lean adds +0.60 to the total, so we expect 223.5.",
-        "Over/Under: Over 222.5 (52% chance, Low confidence)."
+        "Pinnacle's game total is 222.5 (50% Over after removing the vig).",
+        "Props lean adds +0.55 to the total, so we expect 223.1.",
+        "Over/Under: Over 222.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Los Angeles Lakers",
-        "win_prob": 0.543,
-        "pred_away": 112.9,
-        "pred_home": 111.6,
-        "pred_total": 224.5,
-        "ou_pick": "Over",
-        "ou_ref": 224.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Los Angeles Lakers",
@@ -4894,6 +4885,17 @@
         "ou_pick": "Over",
         "ou_ref": 222.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Oklahoma City Thunder",
+        "win_prob": 0.517,
+        "pred_away": 111.4,
+        "pred_home": 111.7,
+        "pred_total": 223.1,
+        "ou_pick": "Over",
+        "ou_ref": 222.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4933,18 +4935,18 @@
       "adj_home": -0.12
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Denver Nuggets",
-      "win_prob": 0.87,
+      "win_prob": 0.876,
       "win_conf": "High",
       "alert_pick": "Denver Nuggets",
       "model_winner": "Denver Nuggets",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 108.5,
-      "pred_home": 122.3,
-      "pred_margin": 13.8,
+      "pred_away": 108.4,
+      "pred_home": 122.5,
+      "pred_margin": 14.1,
       "pred_total": 230.8,
       "pin_total": 231.0,
       "soft_total": null,
@@ -4953,39 +4955,28 @@
       "ou_pick": "Under",
       "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
+      "ou_prob": 0.503,
       "pin_favorite": "Denver Nuggets",
-      "pin_win_prob": 0.886,
-      "market_win_prob_home": 0.866,
-      "adj_away": 0.35,
+      "pin_win_prob": 0.892,
+      "market_win_prob_home": 0.872,
+      "adj_away": 0.4,
       "adj_home": -0.35,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): Denver Nuggets team total flagged Over and Sacramento Kings Under, which points to Denver Nuggets, the same as the model.",
-        "Pinnacle team totals imply Sacramento Kings 108.0, Denver Nuggets 122.4.",
-        "Sacramento Kings: 3 Over / 3 Under prop plays (+0.35 to its score).",
+        "Pinnacle team totals imply Sacramento Kings 107.8, Denver Nuggets 122.6.",
+        "Sacramento Kings: 3 Over / 3 Under prop plays (+0.40 to its score).",
         "Denver Nuggets: 3 Over / 3 Under prop plays (-0.35 to its score).",
-        "Denver Nuggets's expected score moved +0.6 since the day's first snapshot.",
+        "Denver Nuggets's expected score moved +0.7 since the day's first snapshot.",
         "Pinnacle moneyline gives Denver Nuggets 87% to win.",
-        "Spread: Denver Nuggets -14.0.",
+        "Spread: Denver Nuggets -15.0.",
         "Blowout risk: starters may sit, which hurts the Over.",
         "Pinnacle's game total is 231.0 (50% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 230.8.",
+        "Props lean adds +0.05 to the total, so we expect 230.8.",
         "Over/Under: Under 231.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Denver Nuggets",
-        "win_prob": 0.878,
-        "pred_away": 107.2,
-        "pred_home": 121.4,
-        "pred_total": 228.6,
-        "ou_pick": "Under",
-        "ou_ref": 229.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Denver Nuggets",
@@ -5300,6 +5291,17 @@
         "win_prob": 0.87,
         "pred_away": 108.5,
         "pred_home": 122.3,
+        "pred_total": 230.8,
+        "ou_pick": "Under",
+        "ou_ref": 231.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Denver Nuggets",
+        "win_prob": 0.876,
+        "pred_away": 108.4,
+        "pred_home": 122.5,
         "pred_total": 230.8,
         "ou_pick": "Under",
         "ou_ref": 231.0,
@@ -13322,9 +13324,9 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Tennessee Volunteers",
-      "win_prob": 0.668,
+      "win_prob": 0.665,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Tennessee Volunteers",
@@ -13345,7 +13347,7 @@
       "ou_prob": 0.51,
       "pin_favorite": "Tennessee Volunteers",
       "pin_win_prob": 0.67,
-      "market_win_prob_home": 0.665,
+      "market_win_prob_home": 0.66,
       "adj_away": -0.17,
       "adj_home": -0.17,
       "reasons": [
@@ -13361,19 +13363,8 @@
         "Over/Under: Under 147.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Tennessee Volunteers",
-        "win_prob": 0.648,
-        "pred_away": 70.9,
-        "pred_home": 74.9,
-        "pred_total": 145.8,
-        "ou_pick": "Under",
-        "ou_ref": 146.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Tennessee Volunteers",
@@ -13692,6 +13683,17 @@
         "ou_pick": "Under",
         "ou_ref": 147.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Tennessee Volunteers",
+        "win_prob": 0.665,
+        "pred_away": 70.9,
+        "pred_home": 75.7,
+        "pred_total": 146.6,
+        "ou_pick": "Under",
+        "ou_ref": 147.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -13731,7 +13733,7 @@
       "adj_home": 0.25
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Tulsa Golden Hurricane",
       "win_prob": 0.83,
       "win_conf": "High",
@@ -13770,19 +13772,8 @@
         "Over/Under: Over 141.5 (52% chance, Low confidence)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Tulsa Golden Hurricane",
-        "win_prob": 0.83,
-        "pred_away": 75.6,
-        "pred_home": 65.4,
-        "pred_total": 141.0,
-        "ou_pick": "Over",
-        "ou_ref": 141.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Tulsa Golden Hurricane",
@@ -14101,6 +14092,17 @@
         "ou_pick": "Over",
         "ou_ref": 141.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Tulsa Golden Hurricane",
+        "win_prob": 0.83,
+        "pred_away": 76.5,
+        "pred_home": 65.9,
+        "pred_total": 142.4,
+        "ou_pick": "Over",
+        "ou_ref": 141.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -14140,55 +14142,44 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Vanderbilt Commodores",
-      "win_prob": 0.788,
+      "win_prob": 0.792,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Vanderbilt Commodores",
       "alert_ou": null,
-      "model_ou_pick": "Under",
+      "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 79.6,
-      "pred_home": 70.7,
-      "pred_margin": 9.0,
-      "pred_total": 150.3,
+      "pred_away": 80.1,
+      "pred_home": 71.0,
+      "pred_margin": 9.1,
+      "pred_total": 151.0,
       "pin_total": 151.0,
       "soft_total": null,
       "ou_ref": 151.0,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Under",
-      "ou_gap": 0.7,
+      "ou_pick": "Over",
+      "ou_gap": 0.0,
       "ou_conf": "Low",
-      "ou_prob": 0.517,
+      "ou_prob": 0.5,
       "pin_favorite": "Vanderbilt Commodores",
-      "pin_win_prob": 0.799,
-      "market_win_prob_home": 0.216,
+      "pin_win_prob": 0.802,
+      "market_win_prob_home": 0.212,
       "adj_away": -0.25,
       "adj_home": 0.0,
       "reasons": [
-        "Pinnacle team totals imply Vanderbilt Commodores 79.6, California Golden Bears 70.4.",
+        "Pinnacle team totals imply Vanderbilt Commodores 80.0, California Golden Bears 70.6.",
         "Vanderbilt Commodores: 0 Over / 1 Under prop plays (-0.25 to its score).",
-        "Pinnacle moneyline gives California Golden Bears 22% to win.",
+        "Pinnacle moneyline gives California Golden Bears 21% to win.",
         "Spread: Vanderbilt Commodores -9.0.",
-        "Pinnacle's game total is 151.0 (49% Over after removing the vig).",
-        "Props lean adds -0.25 to the total, so we expect 150.3.",
-        "Over/Under: Under 151.0 (52% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 151.0 (51% Over after removing the vig).",
+        "Props lean adds -0.25 to the total, so we expect 151.0.",
+        "Over/Under: Over 151.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Vanderbilt Commodores",
-        "win_prob": 0.799,
-        "pred_away": 79.9,
-        "pred_home": 70.8,
-        "pred_total": 150.7,
-        "ou_pick": "Under",
-        "ou_ref": 151.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Vanderbilt Commodores",
@@ -14505,6 +14496,17 @@
         "pred_home": 70.7,
         "pred_total": 150.3,
         "ou_pick": "Under",
+        "ou_ref": 151.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Vanderbilt Commodores",
+        "win_prob": 0.792,
+        "pred_away": 80.1,
+        "pred_home": 71.0,
+        "pred_total": 151.0,
+        "ou_pick": "Over",
         "ou_ref": 151.0,
         "ou_conf": "Low"
       }
@@ -18925,59 +18927,48 @@
       "adj_home": 0.26
     },
     "last": {
-      "t": "2026-12-06T18:00:34.059382-05:00",
+      "t": "2026-12-06T18:30:23.737667-05:00",
       "winner": "Houston Texans",
-      "win_prob": 0.555,
+      "win_prob": 0.55,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Houston Texans",
       "alert_ou": "Over",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 19.6,
+      "pred_away": 19.4,
       "pred_home": 17.4,
-      "pred_margin": 2.2,
-      "pred_total": 37.0,
+      "pred_margin": 2.0,
+      "pred_total": 36.7,
       "pin_total": 36.5,
       "soft_total": null,
       "ou_ref": 36.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.5,
+      "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_prob": 0.507,
       "pin_favorite": "Houston Texans",
-      "pin_win_prob": 0.555,
-      "market_win_prob_home": 0.456,
-      "adj_away": 0.6,
-      "adj_home": 0.24,
+      "pin_win_prob": 0.552,
+      "market_win_prob_home": 0.461,
+      "adj_away": 0.54,
+      "adj_home": 0.25,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Over, the same as the model.",
-        "Pinnacle team totals imply Houston Texans 19.9, Pittsburgh Steelers 18.1.",
-        "Houston Texans: 9 Over / 3 Under prop plays (+0.60 to its score).",
-        "Pittsburgh Steelers: 7 Over / 5 Under prop plays (+0.24 to its score).",
+        "Pinnacle team totals imply Houston Texans 19.8, Pittsburgh Steelers 18.1.",
+        "Houston Texans: 9 Over / 3 Under prop plays (+0.54 to its score).",
+        "Pittsburgh Steelers: 7 Over / 5 Under prop plays (+0.25 to its score).",
         "Pinnacle moneyline gives Pittsburgh Steelers 46% to win.",
         "Spread: Houston Texans -2.5.",
-        "Pinnacle's game total is 36.5 (49% Over after removing the vig).",
-        "Props lean adds +0.84 to the total, so we expect 37.0.",
+        "Pinnacle's game total is 36.5 (48% Over after removing the vig).",
+        "Props lean adds +0.79 to the total, so we expect 36.7.",
         "Over/Under: Over 36.5 (51% chance, Low confidence).",
-        "Team-total value: Houston Texans OVER 18.5 @ FanDuel -118 (edge +3.5%).",
-        "Team-total value: Pittsburgh Steelers OVER 17.5 @ BetOnline +100 (edge +3.4%)."
+        "Team-total value: Pittsburgh Steelers OVER 17.5 @ BetOnline +100 (edge +3.4%).",
+        "Team-total value: Houston Texans OVER 18.5 @ FanDuel -118 (edge +2.9%)."
       ]
     },
-    "n_updates": 37,
+    "n_updates": 38,
     "history": [
-      {
-        "t": "2026-12-06T03:45:24.222722-05:00",
-        "winner": "Houston Texans",
-        "win_prob": 0.568,
-        "pred_away": 20.3,
-        "pred_home": 17.7,
-        "pred_total": 38.0,
-        "ou_pick": "Over",
-        "ou_ref": 36.5,
-        "ou_conf": "Medium"
-      },
       {
         "t": "2026-12-06T04:15:25.930435-05:00",
         "winner": "Houston Texans",
@@ -19293,6 +19284,17 @@
         "pred_away": 19.6,
         "pred_home": 17.4,
         "pred_total": 37.0,
+        "ou_pick": "Over",
+        "ou_ref": 36.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-06T18:30:23.737667-05:00",
+        "winner": "Houston Texans",
+        "win_prob": 0.55,
+        "pred_away": 19.4,
+        "pred_home": 17.4,
+        "pred_total": 36.7,
         "ou_pick": "Over",
         "ou_ref": 36.5,
         "ou_conf": "Low"
