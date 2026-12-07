@@ -20,7 +20,7 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2026-12-07T02:30:25.652960-05:00",
+      "t": "2026-12-07T03:00:31.559761-05:00",
       "line": 59.5,
       "price": -113,
       "book": "draftkings",
@@ -85,6 +85,15 @@
         "book_line": 59.5,
         "book_over": -111,
         "book_under": -113
+      },
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
+        "pin_line": 57.5,
+        "pin_over": 100,
+        "pin_under": -126,
+        "book_line": 59.5,
+        "book_over": -111,
+        "book_under": -113
       }
     ],
     "result": null,
@@ -130,7 +139,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-07T02:30:25.652960-05:00",
+      "t": "2026-12-07T03:00:31.559761-05:00",
       "line": 16.5,
       "price": -113,
       "book": "betrivers",
@@ -189,6 +198,15 @@
       },
       {
         "t": "2026-12-07T02:30:25.652960-05:00",
+        "pin_line": 12.5,
+        "pin_over": -112,
+        "pin_under": -112,
+        "book_line": 16.5,
+        "book_over": -118,
+        "book_under": -113
+      },
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
         "pin_line": 12.5,
         "pin_over": -112,
         "pin_under": -112,
@@ -295,6 +313,15 @@
         "book_line": 19.5,
         "book_over": -111,
         "book_under": -115
+      },
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
+        "pin_line": 18.5,
+        "pin_over": -114,
+        "pin_under": -116,
+        "book_line": 19.5,
+        "book_over": -102,
+        "book_under": -125
       }
     ],
     "result": null,
@@ -375,6 +402,15 @@
         "book_line": 2.5,
         "book_over": -139,
         "book_under": 106
+      },
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
+        "pin_line": 3.5,
+        "pin_over": 142,
+        "pin_under": -192,
+        "book_line": 2.5,
+        "book_over": -142,
+        "book_under": 108
       }
     ],
     "result": null,
@@ -439,6 +475,15 @@
         "book_line": 28.5,
         "book_over": -117,
         "book_under": -114
+      },
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
+        "pin_line": 24.5,
+        "pin_over": -115,
+        "pin_under": -109,
+        "book_line": 25.5,
+        "book_over": -120,
+        "book_under": -112
       }
     ],
     "result": null,
@@ -461,6 +506,70 @@
     "tier_why": [
       "big gap to Pinnacle (often news)",
       "football yardage prop"
+    ]
+  },
+  "2026-12-07|NBA|prop|Brooklyn Nets @ Chicago Bulls|Buddy Hield|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Brooklyn Nets @ Chicago Bulls",
+    "who": "Buddy Hield",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-08T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-07T03:00:31.559761-05:00",
+      "line": 14.5,
+      "price": -111,
+      "book": "draftkings",
+      "pin_line": 13.5,
+      "pin_over": -125,
+      "pin_under": -106,
+      "edge": 0.0229,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-07T03:00:31.559761-05:00",
+      "line": 14.5,
+      "price": -111,
+      "book": "draftkings",
+      "pin_line": 13.5,
+      "pin_over": -125,
+      "pin_under": -106,
+      "edge": 0.0229,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-07T03:00:31.559761-05:00",
+        "pin_line": 13.5,
+        "pin_over": -125,
+        "pin_under": -106,
+        "book_line": 14.5,
+        "book_over": -115,
+        "book_under": -111
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Chicago Bulls",
+      "opp": "Brooklyn Nets",
+      "scope": "team",
+      "shift": -0.06,
+      "tag": "neutral",
+      "win_prob": 0.588,
+      "fav": "Chicago Bulls",
+      "fav_win_prob": 0.588,
+      "fav_spread": -3.0,
+      "blowout": false,
+      "total": 230.5,
+      "total_over": -107,
+      "total_under": -107
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
     ]
   }
 }
