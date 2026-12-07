@@ -20,7 +20,7 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2026-12-07T01:00:31.945399-05:00",
+      "t": "2026-12-07T01:30:27.198038-05:00",
       "line": 59.5,
       "price": -113,
       "book": "draftkings",
@@ -52,6 +52,15 @@
       },
       {
         "t": "2026-12-07T01:00:31.945399-05:00",
+        "pin_line": 57.5,
+        "pin_over": -103,
+        "pin_under": -122,
+        "book_line": 59.5,
+        "book_over": -111,
+        "book_under": -113
+      },
+      {
+        "t": "2026-12-07T01:30:27.198038-05:00",
         "pin_line": 57.5,
         "pin_over": -103,
         "pin_under": -122,
@@ -103,7 +112,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-07T01:00:31.945399-05:00",
+      "t": "2026-12-07T01:30:27.198038-05:00",
       "line": 13.5,
       "price": -110,
       "book": "betrivers",
@@ -135,6 +144,15 @@
       },
       {
         "t": "2026-12-07T01:00:31.945399-05:00",
+        "pin_line": 12.5,
+        "pin_over": -112,
+        "pin_under": -112,
+        "book_line": 13.5,
+        "book_over": -121,
+        "book_under": -110
+      },
+      {
+        "t": "2026-12-07T01:30:27.198038-05:00",
         "pin_line": 12.5,
         "pin_over": -112,
         "pin_under": -112,
@@ -185,7 +203,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-07T00:30:25.626569-05:00",
+      "t": "2026-12-07T01:30:27.198038-05:00",
       "line": 19.5,
       "price": -115,
       "book": "draftkings",
@@ -214,6 +232,15 @@
         "book_line": 19.5,
         "book_over": -111,
         "book_under": -115
+      },
+      {
+        "t": "2026-12-07T01:30:27.198038-05:00",
+        "pin_line": 18.5,
+        "pin_over": -114,
+        "pin_under": -116,
+        "book_line": 19.5,
+        "book_over": -111,
+        "book_under": -115
       }
     ],
     "result": null,
@@ -234,5 +261,69 @@
     },
     "tier": "A",
     "tier_why": []
+  },
+  "2026-12-07|NBA|prop|Golden State Warriors @ New Orleans Pelicans|Stephen Curry|rebounds|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Golden State Warriors @ New Orleans Pelicans",
+    "who": "Stephen Curry",
+    "market": "rebounds",
+    "bet": "OVER",
+    "commence_time": "2026-12-08T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-07T01:30:27.198038-05:00",
+      "line": 2.5,
+      "price": -139,
+      "book": "draftkings",
+      "pin_line": 3.5,
+      "pin_over": 142,
+      "pin_under": -192,
+      "edge": 0.0276,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-07T01:30:27.198038-05:00",
+      "line": 2.5,
+      "price": -139,
+      "book": "draftkings",
+      "pin_line": 3.5,
+      "pin_over": 142,
+      "pin_under": -192,
+      "edge": 0.0276,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-07T01:30:27.198038-05:00",
+        "pin_line": 3.5,
+        "pin_over": 142,
+        "pin_under": -192,
+        "book_line": 2.5,
+        "book_over": -139,
+        "book_under": 106
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Golden State Warriors",
+      "opp": "New Orleans Pelicans",
+      "scope": "team",
+      "shift": -0.22,
+      "tag": "n/a",
+      "win_prob": 0.563,
+      "fav": "Golden State Warriors",
+      "fav_win_prob": 0.563,
+      "fav_spread": -3.5,
+      "blowout": false,
+      "total": 231.0,
+      "total_over": -101,
+      "total_under": -114
+    },
+    "tier": "B",
+    "tier_why": [
+      "Pinnacle's price leans against this side"
+    ]
   }
 }
