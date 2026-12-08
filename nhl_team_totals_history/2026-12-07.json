@@ -3,7 +3,7 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 3,
+  "n_snapshots": 4,
   "snapshots": [
     {
       "captured_at": "2026-12-07T19:17:00.050134-05:00",
@@ -111,6 +111,44 @@
               "home": {
                 "line": 2.5,
                 "over_price": -108,
+                "under_price": -118
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-12-07T20:48:20.296951-05:00",
+      "n_games": 1,
+      "games": [
+        {
+          "game": "Washington Capitals @ Vancouver Canucks",
+          "away_team": "Washington Capitals",
+          "home_team": "Vancouver Canucks",
+          "first_pitch": "2026-12-08T02:10:00Z",
+          "away": {
+            "line": 4.5,
+            "over_price": 138,
+            "under_price": -176
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -106,
+            "under_price": -118
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 4.5,
+                "over_price": 138,
+                "under_price": -176
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -106,
                 "under_price": -118
               }
             }
