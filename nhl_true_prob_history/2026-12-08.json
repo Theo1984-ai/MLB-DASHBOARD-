@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "snapshot_at": "2026-12-08T20:31:47.745339-05:00",
-  "n_picks": 15,
+  "snapshot_at": "2026-12-08T21:13:28.683690-05:00",
+  "n_picks": 16,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 15,
+    "n_total": 16,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -532,18 +532,18 @@
       "side": "Home",
       "point": 1.5,
       "best_book": "draftkings",
-      "best_price": -325,
-      "true_prob_pct": 78.42,
-      "ev_per_100": 8.28,
+      "best_price": -340,
+      "true_prob_pct": 78.63,
+      "ev_per_100": 5.98,
       "n_books": 4,
       "all_prices": [
         [
           "draftkings",
-          -325
+          -340
         ],
         [
           "pinnacle",
-          -364
+          -365
         ],
         [
           "fanduel",
@@ -554,9 +554,9 @@
           -390
         ]
       ],
-      "n_appearances": 6,
+      "n_appearances": 7,
       "first_seen_at": "2026-12-08T00:29:35.579306-05:00",
-      "last_seen_at": "2026-12-08T20:31:47.745283-05:00",
+      "last_seen_at": "2026-12-08T21:13:28.683630-05:00",
       "scan_history": [
         {
           "t": "2026-12-08T00:29:35.579306-05:00",
@@ -593,6 +593,12 @@
           "tp": 78.42,
           "ev": 8.28,
           "price": -325
+        },
+        {
+          "t": "2026-12-08T21:13:28.683630-05:00",
+          "tp": 78.63,
+          "ev": 5.98,
+          "price": -340
         }
       ]
     },
@@ -809,12 +815,18 @@
           -375
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-08T20:31:47.745283-05:00",
-      "last_seen_at": "2026-12-08T20:31:47.745283-05:00",
+      "last_seen_at": "2026-12-08T21:13:28.683630-05:00",
       "scan_history": [
         {
           "t": "2026-12-08T20:31:47.745283-05:00",
+          "tp": 78.5,
+          "ev": 3.03,
+          "price": -351
+        },
+        {
+          "t": "2026-12-08T21:13:28.683630-05:00",
           "tp": 78.5,
           "ev": 3.03,
           "price": -351
@@ -908,6 +920,55 @@
           "tp": 76.13,
           "ev": 6.9,
           "price": -290
+        }
+      ]
+    },
+    {
+      "event_id": "5a63a7925601135e1eca6f91ec27cda6",
+      "game": "Kraken @ Sharks",
+      "away_team": "Seattle Kraken",
+      "home_team": "San Jose Sharks",
+      "first_pitch": "2026-12-09T03:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Seattle Kraken +2.5",
+      "player": "Seattle Kraken",
+      "side": "Away",
+      "point": 2.5,
+      "best_book": "draftkings",
+      "best_price": -375,
+      "true_prob_pct": 79.74,
+      "ev_per_100": 3.74,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -375
+        ],
+        [
+          "pinnacle",
+          -381
+        ],
+        [
+          "fanduel",
+          -410
+        ],
+        [
+          "bovada",
+          -410
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-08T21:13:28.683630-05:00",
+      "last_seen_at": "2026-12-08T21:13:28.683630-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-08T21:13:28.683630-05:00",
+          "tp": 79.74,
+          "ev": 3.74,
+          "price": -375
         }
       ]
     }
