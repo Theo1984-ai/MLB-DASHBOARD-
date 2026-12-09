@@ -20,7 +20,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-09T07:45:22.248675-05:00",
+      "t": "2026-12-09T08:15:25.183805-05:00",
       "line": 85.5,
       "price": -104,
       "book": "fanduel",
@@ -29,7 +29,7 @@
       "pin_under": -105,
       "edge": 0.0143,
       "stale": 3,
-      "n_books": 3
+      "n_books": 4
     },
     "checks": [
       {
@@ -61,6 +61,15 @@
       },
       {
         "t": "2026-12-09T07:45:22.248675-05:00",
+        "pin_line": 84.5,
+        "pin_over": -120,
+        "pin_under": -105,
+        "book_line": 85.5,
+        "book_over": -120,
+        "book_under": -104
+      },
+      {
+        "t": "2026-12-09T08:15:25.183805-05:00",
         "pin_line": 84.5,
         "pin_over": -120,
         "pin_under": -105,
@@ -111,7 +120,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-09T07:45:22.248675-05:00",
+      "t": "2026-12-09T08:15:25.183805-05:00",
       "line": 75.5,
       "price": -104,
       "book": "fanduel",
@@ -119,8 +128,8 @@
       "pin_over": -119,
       "pin_under": -105,
       "edge": 0.0153,
-      "stale": 3,
-      "n_books": 3
+      "stale": 4,
+      "n_books": 4
     },
     "checks": [
       {
@@ -134,6 +143,15 @@
       },
       {
         "t": "2026-12-09T07:45:22.248675-05:00",
+        "pin_line": 74.5,
+        "pin_over": -119,
+        "pin_under": -105,
+        "book_line": 75.5,
+        "book_over": -120,
+        "book_under": -104
+      },
+      {
+        "t": "2026-12-09T08:15:25.183805-05:00",
         "pin_line": 74.5,
         "pin_over": -119,
         "pin_under": -105,
@@ -204,6 +222,15 @@
         "book_line": 85.5,
         "book_over": -112,
         "book_under": -112
+      },
+      {
+        "t": "2026-12-09T08:15:25.183805-05:00",
+        "pin_line": 84.5,
+        "pin_over": -110,
+        "pin_under": -114,
+        "book_line": 84.5,
+        "book_over": -120,
+        "book_under": -104
       }
     ],
     "result": null,
@@ -268,6 +295,15 @@
         "book_line": 78.5,
         "book_over": -105,
         "book_under": -115
+      },
+      {
+        "t": "2026-12-09T08:15:25.183805-05:00",
+        "pin_line": 77.5,
+        "pin_over": -108,
+        "pin_under": -117,
+        "book_line": 77.5,
+        "book_over": -120,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -284,6 +320,70 @@
       "blowout": false,
       "total": 152.0,
       "total_over": -107,
+      "total_under": -113
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-09|NCAAB|team total|West Virginia Mountaineers @ Pittsburgh Panthers|West Virginia Mountaineers|team total|UNDER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "West Virginia Mountaineers @ Pittsburgh Panthers",
+    "who": "West Virginia Mountaineers",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-09T23:00:00Z",
+    "first_seen": {
+      "t": "2026-12-09T08:15:25.183805-05:00",
+      "line": 69.5,
+      "price": -110,
+      "book": "fanduel",
+      "pin_line": 68.5,
+      "pin_over": -114,
+      "pin_under": -110,
+      "edge": 0.0118,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-09T08:15:25.183805-05:00",
+      "line": 69.5,
+      "price": -110,
+      "book": "fanduel",
+      "pin_line": 68.5,
+      "pin_over": -114,
+      "pin_under": -110,
+      "edge": 0.0118,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-09T08:15:25.183805-05:00",
+        "pin_line": 68.5,
+        "pin_over": -114,
+        "pin_under": -110,
+        "book_line": 69.5,
+        "book_over": -114,
+        "book_under": -110
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "West Virginia Mountaineers",
+      "opp": "Pittsburgh Panthers",
+      "scope": "team",
+      "shift": 0.45,
+      "tag": "neutral",
+      "win_prob": 0.564,
+      "fav": "West Virginia Mountaineers",
+      "fav_win_prob": 0.564,
+      "fav_spread": -2.5,
+      "blowout": false,
+      "total": 136.5,
+      "total_over": -108,
       "total_under": -113
     },
     "tier": "B",
