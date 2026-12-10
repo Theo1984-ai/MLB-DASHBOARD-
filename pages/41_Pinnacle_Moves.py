@@ -121,3 +121,38 @@ for tab, sport in zip(tabs, sorted(by_sport)):
         up = sum(r["direction"] == "UP" for r in rows)
         down = sum(r["direction"] == "DOWN" for r in rows)
         st.caption(f"Net direction: {up} up, {down} down, {len(rows) - up - down} round trips.")
+
+
+# ── Saved history: how the big movers ended up (best_plays_log/pinnacle_moves/<day>.json, kept by the Best Plays Auto job) ──
+@st.cache_data(ttl=600, show_spinner=False)
+def load_history(_token_present):
+    from data import github_storage as gh
+    out = {}
+    try:
+        items = _retry(lambda: gh.list_dir(GH_TOKEN, OWNER, REPO, f"{pm.LOG_DIR}/pinnacle_moves"))
+    except Exception:  # noqa: BLE001
+        return out
+    for item in items:
+        if item["name"].endswith(".json"):
+            try:
+                out[item["name"][:-5]] = _retry(lambda: gh.load_json(GH_TOKEN, OWNER, REPO, f"{pm.LOG_DIR}/pinnacle_moves/{item['name']}")) or {}
+            except Exception:  # noqa: BLE001
+                continue
+    return out
+
+
+with st.expander("📚 Saved history: how the 2+ point movers ended up", expanded=False):
+    from scripts import pinnacle_move_log as pml
+    saved = load_history(bool(GH_TOKEN))
+    hist = pml.history(saved)
+    if not hist:
+        st.info("No settled days saved yet. The Best Plays Auto job saves each tick and the final score; it builds up from now.")
+    else:
+        st.caption(f"{len(saved)} saved days. Team totals whose Pinnacle line moved 2+ points, by net direction; "
+                   "the final team score vs the last pre-game line and vs the first line. Pushes count as neither.")
+        st.dataframe(pd.DataFrame([{
+            "Net move": d, "Team totals": h["n"],
+            "Went Over last line": f"{h['over_last']} ({h['over_last'] / max(h['over_last'] + h['under_last'], 1):.0%})",
+            "Went Over first line": f"{h['over_first']} ({h['over_first'] / max(h['over_first'] + h['under_first'], 1):.0%})",
+            "Avg score minus last line": round(h["diff"] / h["n"], 2)} for d, h in sorted(hist.items())]),
+            use_container_width=True, hide_index=True)
