@@ -1,9 +1,8 @@
 """
-Pinnacle Big Moves: games and team totals where Pinnacle's line moved a lot during one day.
+Pinnacle Big Moves: team totals where Pinnacle's line moved a lot during one day.
 
-Reads the half-hourly snapshots in best_plays_log/snapshots/<day>/<SPORT>_<hhmm>_{totals,game}.json:
-  totals  -> Pinnacle's team total for each team   (sides[team]["pinnacle"]["line"])
-  game    -> Pinnacle's game total and spread      (ctx["total"]["line"], ctx["spread"][home]["line"])
+Reads the half-hourly snapshots in best_plays_log/snapshots/<day>/<SPORT>_<hhmm>_totals.json:
+Pinnacle's team total for each team (sides[team]["pinnacle"]["line"]).
 For each line it keeps the first and the latest quote of the day plus the highest and lowest. A line "moved" when its range
 (highest minus lowest) is at least `min_move`; the net move is latest minus first. Pure functions, no Streamlit.
 """
@@ -12,8 +11,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 LOG_DIR = "best_plays_log"
-KINDS = ("totals", "game")
-_NAME = re.compile(r"^([A-Z0-9]+)_(\d{4})_(totals|game)\.json$")
+KINDS = ("totals",)
+_NAME = re.compile(r"^([A-Z0-9]+)_(\d{4})_(totals)\.json$")
 
 
 def list_files(list_dir, day):
@@ -39,26 +38,16 @@ def pick_files(files, stride=3):
 
 
 def _quotes(snap, kind):
-    """[(line key, game, who, commence_time, line)] for the Pinnacle lines in one snapshot."""
+    """[(line key, game, team, commence_time, line)] for the Pinnacle team totals in one snapshot."""
     out = []
     for g in (snap or {}).get("games", []):
         if g.get("started"):
             continue                    # after the start the quote is no longer a pre-game line
         game, ct = g.get("game"), g.get("commence_time")
-        if kind == "totals":
-            for team, bd in (g.get("sides") or {}).items():
-                line = ((bd or {}).get("pinnacle") or {}).get("line")
-                if line is not None:
-                    out.append((("Team total", game, team), game, team, ct, line))
-        else:
-            ctx = g.get("ctx") or {}
-            line = (ctx.get("total") or {}).get("line")
+        for team, bd in (g.get("sides") or {}).items():
+            line = ((bd or {}).get("pinnacle") or {}).get("line")
             if line is not None:
-                out.append((("Game total", game, ""), game, "", ct, line))
-            home = g.get("home")
-            sp = ((ctx.get("spread") or {}).get(home) or {}).get("line") if home else None
-            if sp is not None:
-                out.append((("Spread", game, home), game, home, ct, sp))
+                out.append((("Team total", game, team), game, team, ct, line))
     return out
 
 

@@ -1,8 +1,7 @@
 """
-📉 Pinnacle Big Moves — games and team totals where Pinnacle moved its line 2+ points during the day.
+📉 Pinnacle Big Moves — team totals where Pinnacle moved the line 2+ points during the day.
 
-Reads the half-hourly snapshots (best_plays_log/snapshots/<day>/) through scripts/pinnacle_moves.py: Pinnacle's team totals,
-game totals and spreads. A line counts as moved when its range (highest minus lowest quote of the day) reaches the slider.
+Reads the half-hourly snapshots (best_plays_log/snapshots/<day>/) through scripts/pinnacle_moves.py: Pinnacle's team totals. A line counts as moved when its range (highest minus lowest quote of the day) reaches the slider.
 """
 import os
 import sys
@@ -36,7 +35,7 @@ GH_TOKEN = _resolve_secret("GITHUB_TOKEN")
 
 st.set_page_config(page_title="Pinnacle Big Moves", page_icon="📉", layout="wide")
 st.title("📉 Pinnacle Big Moves")
-st.caption("Team totals, game totals and spreads where Pinnacle's line moved 2+ points during the day (highest quote minus "
+st.caption("Team totals where Pinnacle's line moved 2+ points during the day (highest quote minus "
            "lowest). Read from the half-hourly snapshots, about every 90 minutes. Pre-game lines only. Times are Eastern.")
 
 if not GH_TOKEN:
@@ -81,10 +80,9 @@ if not days:
     st.info("No snapshots found yet.")
     st.stop()
 
-c1, c2, c3 = st.columns([1, 1, 2])
+c1, c2 = st.columns([1, 1])
 day = c1.selectbox("Day", days)
 min_move = c2.slider("Moved at least (points)", 1.0, 6.0, 2.0, 0.5)
-markets = c3.multiselect("Lines", ["Team total", "Game total", "Spread"], default=["Team total", "Game total", "Spread"])
 if st.button("🔄 Refresh"):
     load_days.clear()
     load_moves.clear()
@@ -98,13 +96,12 @@ if not by_sport:
 tabs = st.tabs(sorted(by_sport))
 for tab, sport in zip(tabs, sorted(by_sport)):
     with tab:
-        rows = [r for r in pm.big_moves(by_sport[sport], min_move) if r["market"] in markets]
+        rows = [r for r in pm.big_moves(by_sport[sport], min_move)]
         total = len(by_sport[sport])
-        st.write(f"**{len(rows)}** of {total} lines moved {min_move:g}+ points on {day}.")
+        st.write(f"**{len(rows)}** of {total} team totals moved {min_move:g}+ points on {day}.")
         if not rows:
             continue
         df = pd.DataFrame([{
-            "Line": r["market"],
             "Game": r["game"],
             "Team": r["who"] or "-",
             "First": r["first"],
@@ -120,5 +117,4 @@ for tab, sport in zip(tabs, sorted(by_sport)):
         st.dataframe(df, use_container_width=True, hide_index=True)
         up = sum(r["direction"] == "UP" for r in rows)
         down = sum(r["direction"] == "DOWN" for r in rows)
-        st.caption(f"Net direction: {up} up, {down} down, {len(rows) - up - down} round trips. "
-                   "Spread moves are in the home team's line (negative = home favorite).")
+        st.caption(f"Net direction: {up} up, {down} down, {len(rows) - up - down} round trips.")
