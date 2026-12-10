@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-10T11:47:00.198697-05:00",
+  "captured_at": "2026-12-10T12:31:45.683527-05:00",
   "sport": "CFB",
   "games": {
     "Mercer vs. Montana State": [
@@ -19,7 +19,7 @@
             "delta": 16.5,
             "avg": 8.37,
             "top_wallet_pct": 68,
-            "odds": 567
+            "odds": 614
           },
           {
             "name": "Montana State",
@@ -30,7 +30,40 @@
             "delta": -16.5,
             "avg": 3.95,
             "top_wallet_pct": 27,
-            "odds": -567
+            "odds": -614
+          }
+        ]
+      }
+    ],
+    "Prairie View A&M vs. South Carolina State": [
+      {
+        "kind": "Moneyline",
+        "question": "Prairie View A&M vs. South Carolina State",
+        "condition_id": "0x015d597cc8e58c6b995865555fe6ab936a000000000000000000000000000000",
+        "volume": 92.99,
+        "trades": 10,
+        "sides": [
+          {
+            "name": "Prairie View A&M",
+            "cash": 77.34,
+            "orders": 5,
+            "cash_pct": 83.2,
+            "orders_pct": 50.0,
+            "delta": 33.2,
+            "avg": 15.47,
+            "top_wallet_pct": 96,
+            "odds": 277
+          },
+          {
+            "name": "South Carolina State",
+            "cash": 15.65,
+            "orders": 5,
+            "cash_pct": 16.8,
+            "orders_pct": 50.0,
+            "delta": -33.2,
+            "avg": 3.13,
+            "top_wallet_pct": 42,
+            "odds": -277
           }
         ]
       }
@@ -40,6 +73,10 @@
     "Mercer vs. Montana State": {
       "start": "2026-12-12T02:00:00+00:00",
       "slug": "cfb-merc-monst-2026-12-11"
+    },
+    "Prairie View A&M vs. South Carolina State": {
+      "start": "2026-12-12T17:00:00+00:00",
+      "slug": "cfb-pvam-scarst-2026-12-12"
     }
   }
 }
