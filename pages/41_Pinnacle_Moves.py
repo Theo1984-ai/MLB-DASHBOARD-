@@ -80,10 +80,11 @@ if not days:
     st.info("No snapshots found yet.")
     st.stop()
 
-c1, c2 = st.columns([1, 1])
+c1, c2, c3 = st.columns([1, 1, 1])
 day = c1.selectbox("Day", days)
 min_move = c2.slider("Moved at least (points)", 1.0, 6.0, 2.0, 0.5)
-if st.button("🔄 Refresh"):
+c3.write("")
+if c3.button("🔄 Refresh latest movement", type="primary"):
     load_days.clear()
     load_moves.clear()
     st.rerun()
@@ -93,6 +94,8 @@ if not by_sport:
     st.info(f"No snapshots with Pinnacle lines on {day}.")
     st.stop()
 
+newest = max((r["last_t"] for recs in by_sport.values() for r in recs.values()), default=None)
+st.caption(f"Latest snapshot read: {_clock(newest)} ET. Press Refresh to pull the newest one.")
 tabs = st.tabs(sorted(by_sport))
 for tab, sport in zip(tabs, sorted(by_sport)):
     with tab:
