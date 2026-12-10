@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-10T14:31:55.087703-05:00",
+  "captured_at": "2026-12-10T15:01:49.338593-05:00",
   "sport": "CFB",
   "games": {
     "Mercer vs. Montana State": [
@@ -52,7 +52,7 @@
             "delta": 33.2,
             "avg": 15.47,
             "top_wallet_pct": 96,
-            "odds": 285
+            "odds": 270
           },
           {
             "name": "South Carolina State",
@@ -63,7 +63,135 @@
             "delta": -33.2,
             "avg": 3.13,
             "top_wallet_pct": 42,
-            "odds": -285
+            "odds": -270
+          }
+        ]
+      }
+    ],
+    "Navy vs. Army": [
+      {
+        "kind": "Moneyline",
+        "question": "Navy vs. Army",
+        "condition_id": "0xa3e9fbb31caa90320e4e9bfcf1f6eab8cc73361dac94c91780c69a16ebdd0206",
+        "volume": 566.85,
+        "trades": 22,
+        "sides": [
+          {
+            "name": "Navy",
+            "cash": 395.1,
+            "orders": 9,
+            "cash_pct": 69.7,
+            "orders_pct": 40.9,
+            "delta": 28.8,
+            "avg": 43.9,
+            "top_wallet_pct": 76,
+            "odds": -135
+          },
+          {
+            "name": "Army",
+            "cash": 171.75,
+            "orders": 13,
+            "cash_pct": 30.3,
+            "orders_pct": 59.1,
+            "delta": -28.8,
+            "avg": 13.21,
+            "top_wallet_pct": 44,
+            "odds": 135
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Army (-1.5)",
+        "condition_id": "0x418b19ad9d9386af0bef3d05adb3557f1b9918b4c62b5531cf7c8729c21ecc8c",
+        "volume": 2.0,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Army",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 150
+          },
+          {
+            "name": "Navy",
+            "cash": 2.0,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.0,
+            "top_wallet_pct": 100,
+            "odds": -150
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Navy vs. Army: O/U 37.5",
+        "condition_id": "0x1a7b001812978cfeb11390e75f5dbba2dabd912ad930fe69f02943f079cf77ac",
+        "volume": 3339.57,
+        "trades": 17,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 3198.4,
+            "orders": 6,
+            "cash_pct": 95.8,
+            "orders_pct": 35.3,
+            "delta": 60.5,
+            "avg": 533.07,
+            "top_wallet_pct": 60,
+            "odds": 106
+          },
+          {
+            "name": "Under",
+            "cash": 141.17,
+            "orders": 11,
+            "cash_pct": 4.2,
+            "orders_pct": 64.7,
+            "delta": -60.5,
+            "avg": 12.83,
+            "top_wallet_pct": 35,
+            "odds": -106
+          }
+        ]
+      }
+    ],
+    "Austin Peay vs. Stephen F. Austin": [
+      {
+        "kind": "Moneyline",
+        "question": "Austin Peay vs. Stephen F. Austin",
+        "condition_id": "0x0176658214efcff679d87a6071f9517e54000000000000000000000000000000",
+        "volume": 648.25,
+        "trades": 19,
+        "sides": [
+          {
+            "name": "Austin Peay",
+            "cash": 10.65,
+            "orders": 7,
+            "cash_pct": 1.6,
+            "orders_pct": 36.8,
+            "delta": -35.2,
+            "avg": 1.52,
+            "top_wallet_pct": 58,
+            "odds": 344
+          },
+          {
+            "name": "Stephen F. Austin",
+            "cash": 637.6,
+            "orders": 12,
+            "cash_pct": 98.4,
+            "orders_pct": 63.2,
+            "delta": 35.2,
+            "avg": 53.13,
+            "top_wallet_pct": 80,
+            "odds": -344
           }
         ]
       }
@@ -77,6 +205,14 @@
     "Prairie View A&M vs. South Carolina State": {
       "start": "2026-12-12T17:00:00+00:00",
       "slug": "cfb-pvam-scarst-2026-12-12"
+    },
+    "Navy vs. Army": {
+      "start": "2026-12-12T20:00:00+00:00",
+      "slug": "cfb-navy-army-2026-12-12"
+    },
+    "Austin Peay vs. Stephen F. Austin": {
+      "start": "2026-12-12T20:00:00+00:00",
+      "slug": "cfb-ausp-sfaus-2026-12-12"
     }
   }
 }
