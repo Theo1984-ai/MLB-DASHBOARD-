@@ -3,10 +3,48 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 1,
+  "n_snapshots": 2,
   "snapshots": [
     {
       "captured_at": "2026-12-09T20:15:33.749370-05:00",
+      "n_games": 1,
+      "games": [
+        {
+          "game": "San Jose Sharks @ Los Angeles Kings",
+          "away_team": "San Jose Sharks",
+          "home_team": "Los Angeles Kings",
+          "first_pitch": "2026-12-10T02:40:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -138,
+            "under_price": null
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -122,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -138,
+                "under_price": null
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -122,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-12-09T20:24:54.704965-05:00",
       "n_games": 1,
       "games": [
         {
