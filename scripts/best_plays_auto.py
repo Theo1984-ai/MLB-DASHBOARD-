@@ -19,6 +19,7 @@ from scripts import best_plays_alerts as alerts  # noqa: E402
 from scripts import injuries as injm  # noqa: E402
 from scripts import first_seen as fs  # noqa: E402
 from scripts import clv as clvm  # noqa: E402
+from scripts import pinnacle_move_log as pml  # noqa: E402
 from scripts import filter_alerts as falerts  # noqa: E402
 from scripts import prop_signals as psig  # noqa: E402
 from scripts import td_props as tdp  # noqa: E402
@@ -321,6 +322,13 @@ def main():
             print(f"CLV: {n_clv} closing lines")
         except Exception as e:  # noqa: BLE001
             errors.append(f"CLV: {e}")
+        try:
+            # Pinnacle team-total line ticks of the day (and yesterday's, to settle the finished games) for the Pinnacle Big Moves page.
+            tk = [pml.catch_up(d, now_et, _snapshot_names, load, _save_json)
+                  for d in (date, (now_et - timedelta(days=1)).strftime("%Y-%m-%d"))]
+            print(f"Pinnacle moves: {sum(t[0] for t in tk)} new ticks, {sum(t[1] for t in tk)} settled")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"Pinnacle moves: {e}")
         try:
             # Market Flow (Polymarket trades): about every 30 minutes, a report for each sport, then record the playable sides and
             # grade the finished games. This job wakes reliably; the separate Market flow workflow's own timer did not.
