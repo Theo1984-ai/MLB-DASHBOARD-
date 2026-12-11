@@ -1,225 +1,35 @@
 {
-  "captured_at": "2026-12-11T01:01:39.098974-05:00",
+  "captured_at": "2026-12-11T01:31:11.355840-05:00",
   "sport": "NBA",
   "games": {
-    "Jazz vs. Lakers": [
-      {
-        "kind": "Moneyline",
-        "question": "Jazz vs. Lakers",
-        "condition_id": "0x1475b3de8098cb5d7c2ba889465cde091e32bbbdafa80b75896ab9635a1ab235",
-        "volume": 793435.56,
-        "trades": 3291,
-        "sides": [
-          {
-            "name": "Jazz",
-            "cash": 111694.55,
-            "orders": 1484,
-            "cash_pct": 14.1,
-            "orders_pct": 45.1,
-            "delta": -31.0,
-            "avg": 75.27,
-            "top_wallet_pct": 14,
-            "odds": -199900
-          },
-          {
-            "name": "Lakers",
-            "cash": 681741.01,
-            "orders": 1807,
-            "cash_pct": 85.9,
-            "orders_pct": 54.9,
-            "delta": 31.0,
-            "avg": 377.28,
-            "top_wallet_pct": 48,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Lakers (-1.5)",
-        "condition_id": "0x53e5db77abf0d01e010a126786a9ed27e92f0edc468cb6f2e7b2173c7c39ebe7",
-        "volume": 44269.93,
-        "trades": 101,
-        "sides": [
-          {
-            "name": "Lakers",
-            "cash": 996.6,
-            "orders": 8,
-            "cash_pct": 2.3,
-            "orders_pct": 7.9,
-            "delta": -5.7,
-            "avg": 124.58,
-            "top_wallet_pct": 78,
-            "odds": 199900
-          },
-          {
-            "name": "Jazz",
-            "cash": 43273.33,
-            "orders": 93,
-            "cash_pct": 97.7,
-            "orders_pct": 92.1,
-            "delta": 5.7,
-            "avg": 465.3,
-            "top_wallet_pct": 81,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Jazz vs. Lakers: O/U 243.5",
-        "condition_id": "0xe0396f0e6d1eee12cf852fbe44309d256e95acc22f9479c77776067a56a95cc0",
-        "volume": 129674.88,
-        "trades": 219,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 65461.57,
-            "orders": 157,
-            "cash_pct": 50.5,
-            "orders_pct": 71.7,
-            "delta": -21.2,
-            "avg": 416.95,
-            "top_wallet_pct": 60,
-            "odds": 199900
-          },
-          {
-            "name": "Under",
-            "cash": 64213.31,
-            "orders": 62,
-            "cash_pct": 49.5,
-            "orders_pct": 28.3,
-            "delta": 21.2,
-            "avg": 1035.7,
-            "top_wallet_pct": 73,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
-    "Rockets vs. Clippers": [
-      {
-        "kind": "Moneyline",
-        "question": "Rockets vs. Clippers",
-        "condition_id": "0x76addde3744d6376a1beb2ca1dd818ff641df0db3513375c522be489756f3892",
-        "volume": 435606.92,
-        "trades": 1291,
-        "sides": [
-          {
-            "name": "Rockets",
-            "cash": 420780.33,
-            "orders": 724,
-            "cash_pct": 96.6,
-            "orders_pct": 56.1,
-            "delta": 40.5,
-            "avg": 581.19,
-            "top_wallet_pct": 21,
-            "odds": -199900
-          },
-          {
-            "name": "Clippers",
-            "cash": 14826.59,
-            "orders": 567,
-            "cash_pct": 3.4,
-            "orders_pct": 43.9,
-            "delta": -40.5,
-            "avg": 26.15,
-            "top_wallet_pct": 10,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Rockets (-9.5)",
-        "condition_id": "0x5fc1badbe646e5d521ec14af9b63f8f89d99b3039ddc616689749ddd3eee4f29",
-        "volume": 98902.07,
-        "trades": 267,
-        "sides": [
-          {
-            "name": "Rockets",
-            "cash": 29495.19,
-            "orders": 123,
-            "cash_pct": 29.8,
-            "orders_pct": 46.1,
-            "delta": -16.2,
-            "avg": 239.8,
-            "top_wallet_pct": 57,
-            "odds": -14186
-          },
-          {
-            "name": "Clippers",
-            "cash": 69406.88,
-            "orders": 144,
-            "cash_pct": 70.2,
-            "orders_pct": 53.9,
-            "delta": 16.2,
-            "avg": 481.99,
-            "top_wallet_pct": 85,
-            "odds": 14186
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Rockets vs. Clippers: O/U 221.5",
-        "condition_id": "0x9162b77da073bcb29ba46caf2cef8dc64586d740ac1b5728e84f3abe03a4194d",
-        "volume": 75028.41,
-        "trades": 175,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 22167.73,
-            "orders": 97,
-            "cash_pct": 29.5,
-            "orders_pct": 55.4,
-            "delta": -25.9,
-            "avg": 228.53,
-            "top_wallet_pct": 33,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 52860.68,
-            "orders": 78,
-            "cash_pct": 70.5,
-            "orders_pct": 44.6,
-            "delta": 25.9,
-            "avg": 677.7,
-            "top_wallet_pct": 47,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
     "Spurs vs. Celtics": [
       {
         "kind": "Moneyline",
         "question": "Spurs vs. Celtics",
         "condition_id": "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000",
-        "volume": 36562.1,
-        "trades": 425,
+        "volume": 39779.81,
+        "trades": 477,
         "sides": [
           {
             "name": "Spurs",
-            "cash": 20620.01,
-            "orders": 246,
-            "cash_pct": 56.4,
-            "orders_pct": 57.9,
-            "delta": -1.5,
-            "avg": 83.82,
-            "top_wallet_pct": 17,
+            "cash": 22153.74,
+            "orders": 271,
+            "cash_pct": 55.7,
+            "orders_pct": 56.8,
+            "delta": -1.1,
+            "avg": 81.75,
+            "top_wallet_pct": 15,
             "odds": -125
           },
           {
             "name": "Celtics",
-            "cash": 15942.09,
-            "orders": 179,
-            "cash_pct": 43.6,
-            "orders_pct": 42.1,
-            "delta": 1.5,
-            "avg": 89.06,
-            "top_wallet_pct": 38,
+            "cash": 17626.07,
+            "orders": 206,
+            "cash_pct": 44.3,
+            "orders_pct": 43.2,
+            "delta": 1.1,
+            "avg": 85.56,
+            "top_wallet_pct": 35,
             "odds": 125
           }
         ]
@@ -228,30 +38,30 @@
         "kind": "Spread",
         "question": "Spread: Spurs (-2.5)",
         "condition_id": "0x01a41fe498ff4005f888062e6b25b79668000000000000000000000000000000",
-        "volume": 3249.22,
-        "trades": 30,
+        "volume": 3274.22,
+        "trades": 32,
         "sides": [
           {
             "name": "Spurs",
-            "cash": 1516.83,
-            "orders": 10,
-            "cash_pct": 46.7,
-            "orders_pct": 33.3,
-            "delta": 13.3,
-            "avg": 151.68,
-            "top_wallet_pct": 76,
-            "odds": 108
+            "cash": 1541.83,
+            "orders": 12,
+            "cash_pct": 47.1,
+            "orders_pct": 37.5,
+            "delta": 9.6,
+            "avg": 128.49,
+            "top_wallet_pct": 75,
+            "odds": 106
           },
           {
             "name": "Celtics",
             "cash": 1732.39,
             "orders": 20,
-            "cash_pct": 53.3,
-            "orders_pct": 66.7,
-            "delta": -13.3,
+            "cash_pct": 52.9,
+            "orders_pct": 62.5,
+            "delta": -9.6,
             "avg": 86.62,
             "top_wallet_pct": 60,
-            "odds": -108
+            "odds": -106
           }
         ]
       },
@@ -259,29 +69,29 @@
         "kind": "Total",
         "question": "Spurs vs. Celtics: O/U 211.5",
         "condition_id": "0x01e931244a90e0470ff15b6f1941820129000000000000000000000000000000",
-        "volume": 1342.96,
-        "trades": 17,
+        "volume": 1343.96,
+        "trades": 18,
         "sides": [
           {
             "name": "Over",
             "cash": 1158.91,
             "orders": 12,
-            "cash_pct": 86.3,
-            "orders_pct": 70.6,
-            "delta": 15.7,
+            "cash_pct": 86.2,
+            "orders_pct": 66.7,
+            "delta": 19.6,
             "avg": 96.58,
             "top_wallet_pct": 94,
             "odds": -115
           },
           {
             "name": "Under",
-            "cash": 184.05,
-            "orders": 5,
-            "cash_pct": 13.7,
-            "orders_pct": 29.4,
-            "delta": -15.7,
-            "avg": 36.81,
-            "top_wallet_pct": 78,
+            "cash": 185.05,
+            "orders": 6,
+            "cash_pct": 13.8,
+            "orders_pct": 33.3,
+            "delta": -19.6,
+            "avg": 30.84,
+            "top_wallet_pct": 77,
             "odds": 115
           }
         ]
@@ -292,29 +102,29 @@
         "kind": "Moneyline",
         "question": "Bucks vs. Grizzlies",
         "condition_id": "0x34d01c0aed6f40ff09b01d44ab67c16abf39a5959f0b8b1cdc8818ce1bcd17cb",
-        "volume": 1006.02,
-        "trades": 91,
+        "volume": 1195.7,
+        "trades": 100,
         "sides": [
           {
             "name": "Bucks",
-            "cash": 242.63,
-            "orders": 44,
-            "cash_pct": 24.1,
-            "orders_pct": 48.4,
-            "delta": -24.2,
-            "avg": 5.51,
+            "cash": 248.61,
+            "orders": 47,
+            "cash_pct": 20.8,
+            "orders_pct": 47.0,
+            "delta": -26.2,
+            "avg": 5.29,
             "top_wallet_pct": 37,
             "odds": 365
           },
           {
             "name": "Grizzlies",
-            "cash": 763.39,
-            "orders": 47,
-            "cash_pct": 75.9,
-            "orders_pct": 51.6,
-            "delta": 24.2,
-            "avg": 16.24,
-            "top_wallet_pct": 35,
+            "cash": 947.09,
+            "orders": 53,
+            "cash_pct": 79.2,
+            "orders_pct": 53.0,
+            "delta": 26.2,
+            "avg": 17.87,
+            "top_wallet_pct": 44,
             "odds": -365
           }
         ]
@@ -325,29 +135,29 @@
         "kind": "Moneyline",
         "question": "Hornets vs. Wizards",
         "condition_id": "0x57e659e9661f7f5336db59a83b8a6aa244e6543ec74743c79239d72c2d740bc2",
-        "volume": 479.5,
-        "trades": 29,
+        "volume": 502.02,
+        "trades": 32,
         "sides": [
           {
             "name": "Hornets",
-            "cash": 343.76,
-            "orders": 17,
-            "cash_pct": 71.7,
-            "orders_pct": 58.6,
-            "delta": 13.1,
-            "avg": 20.22,
-            "top_wallet_pct": 75,
+            "cash": 352.4,
+            "orders": 18,
+            "cash_pct": 70.2,
+            "orders_pct": 56.2,
+            "delta": 13.9,
+            "avg": 19.58,
+            "top_wallet_pct": 74,
             "odds": 111
           },
           {
             "name": "Wizards",
-            "cash": 135.74,
-            "orders": 12,
-            "cash_pct": 28.3,
-            "orders_pct": 41.4,
-            "delta": -13.1,
-            "avg": 11.31,
-            "top_wallet_pct": 34,
+            "cash": 149.62,
+            "orders": 14,
+            "cash_pct": 29.8,
+            "orders_pct": 43.8,
+            "delta": -13.9,
+            "avg": 10.69,
+            "top_wallet_pct": 31,
             "odds": -111
           }
         ]
@@ -358,29 +168,29 @@
         "kind": "Moneyline",
         "question": "Magic vs. 76ers",
         "condition_id": "0xa251be071de8f3b1c79fb5858a738fe58c5c5b7ceac28f313d78b938a5b61940",
-        "volume": 2267.56,
-        "trades": 54,
+        "volume": 2709.98,
+        "trades": 68,
         "sides": [
           {
             "name": "Magic",
-            "cash": 175.63,
-            "orders": 18,
-            "cash_pct": 7.7,
-            "orders_pct": 33.3,
-            "delta": -25.6,
-            "avg": 9.76,
-            "top_wallet_pct": 28,
+            "cash": 360.83,
+            "orders": 24,
+            "cash_pct": 13.3,
+            "orders_pct": 35.3,
+            "delta": -22.0,
+            "avg": 15.03,
+            "top_wallet_pct": 51,
             "odds": 153
           },
           {
             "name": "76ers",
-            "cash": 2091.93,
-            "orders": 36,
-            "cash_pct": 92.3,
-            "orders_pct": 66.7,
-            "delta": 25.6,
-            "avg": 58.11,
-            "top_wallet_pct": 79,
+            "cash": 2349.15,
+            "orders": 44,
+            "cash_pct": 86.7,
+            "orders_pct": 64.7,
+            "delta": 22.0,
+            "avg": 53.39,
+            "top_wallet_pct": 70,
             "odds": -153
           }
         ]
@@ -391,28 +201,28 @@
         "kind": "Moneyline",
         "question": "Warriors vs. Cavaliers",
         "condition_id": "0xc8b07e4c101de4a6f7611a26ef94f0f37d1160b5faa46865d03b10187cb0f64c",
-        "volume": 4398.39,
-        "trades": 130,
+        "volume": 5365.15,
+        "trades": 167,
         "sides": [
           {
             "name": "Warriors",
-            "cash": 3594.07,
-            "orders": 116,
-            "cash_pct": 81.7,
-            "orders_pct": 89.2,
-            "delta": -7.5,
-            "avg": 30.98,
-            "top_wallet_pct": 46,
+            "cash": 4559.83,
+            "orders": 152,
+            "cash_pct": 85.0,
+            "orders_pct": 91.0,
+            "delta": -6.0,
+            "avg": 30.0,
+            "top_wallet_pct": 57,
             "odds": 111
           },
           {
             "name": "Cavaliers",
-            "cash": 804.32,
-            "orders": 14,
-            "cash_pct": 18.3,
-            "orders_pct": 10.8,
-            "delta": 7.5,
-            "avg": 57.45,
+            "cash": 805.32,
+            "orders": 15,
+            "cash_pct": 15.0,
+            "orders_pct": 9.0,
+            "delta": 6.0,
+            "avg": 53.69,
             "top_wallet_pct": 34,
             "odds": -111
           }
@@ -424,28 +234,28 @@
         "kind": "Moneyline",
         "question": "Knicks vs. Heat",
         "condition_id": "0x918d485dd26943ff75a9f1771f3f8e4d04992c2292a0ff141312453d21bc1641",
-        "volume": 428.64,
-        "trades": 39,
+        "volume": 439.6,
+        "trades": 41,
         "sides": [
           {
             "name": "Knicks",
             "cash": 95.58,
             "orders": 17,
-            "cash_pct": 22.3,
-            "orders_pct": 43.6,
-            "delta": -21.3,
+            "cash_pct": 21.7,
+            "orders_pct": 41.5,
+            "delta": -19.7,
             "avg": 5.62,
             "top_wallet_pct": 26,
             "odds": 125
           },
           {
             "name": "Heat",
-            "cash": 333.06,
-            "orders": 22,
-            "cash_pct": 77.7,
-            "orders_pct": 56.4,
-            "delta": 21.3,
-            "avg": 15.14,
+            "cash": 344.02,
+            "orders": 24,
+            "cash_pct": 78.3,
+            "orders_pct": 58.5,
+            "delta": 19.7,
+            "avg": 14.33,
             "top_wallet_pct": 63,
             "odds": -125
           }
@@ -457,29 +267,29 @@
         "kind": "Moneyline",
         "question": "Timberwolves vs. Suns",
         "condition_id": "0xb17f4c1673e9dd04fa39134c8dc133ea37f378feb6ff750c76abedd2c70ab7ca",
-        "volume": 1749.04,
-        "trades": 72,
+        "volume": 1762.43,
+        "trades": 74,
         "sides": [
           {
             "name": "Timberwolves",
-            "cash": 1101.74,
-            "orders": 53,
-            "cash_pct": 63.0,
-            "orders_pct": 73.6,
-            "delta": -10.6,
-            "avg": 20.79,
+            "cash": 1106.87,
+            "orders": 54,
+            "cash_pct": 62.8,
+            "orders_pct": 73.0,
+            "delta": -10.2,
+            "avg": 20.5,
             "top_wallet_pct": 27,
             "odds": -127
           },
           {
             "name": "Suns",
-            "cash": 647.3,
-            "orders": 19,
-            "cash_pct": 37.0,
-            "orders_pct": 26.4,
-            "delta": 10.6,
-            "avg": 34.07,
-            "top_wallet_pct": 46,
+            "cash": 655.56,
+            "orders": 20,
+            "cash_pct": 37.2,
+            "orders_pct": 27.0,
+            "delta": 10.2,
+            "avg": 32.78,
+            "top_wallet_pct": 45,
             "odds": 127
           }
         ]
@@ -490,29 +300,29 @@
         "kind": "Moneyline",
         "question": "Nuggets vs. Jazz",
         "condition_id": "0xcff92a6442b6710d3b59b6facfae8ef79101b838f7158eda542b7134f8ad401c",
-        "volume": 291.85,
-        "trades": 17,
+        "volume": 373.97,
+        "trades": 26,
         "sides": [
           {
             "name": "Nuggets",
-            "cash": 248.74,
-            "orders": 10,
-            "cash_pct": 85.2,
-            "orders_pct": 58.8,
-            "delta": 26.4,
-            "avg": 24.87,
-            "top_wallet_pct": 60,
+            "cash": 287.28,
+            "orders": 13,
+            "cash_pct": 76.8,
+            "orders_pct": 50.0,
+            "delta": 26.8,
+            "avg": 22.1,
+            "top_wallet_pct": 52,
             "odds": -208
           },
           {
             "name": "Jazz",
-            "cash": 43.11,
-            "orders": 7,
-            "cash_pct": 14.8,
-            "orders_pct": 41.2,
-            "delta": -26.4,
-            "avg": 6.16,
-            "top_wallet_pct": 71,
+            "cash": 86.69,
+            "orders": 13,
+            "cash_pct": 23.2,
+            "orders_pct": 50.0,
+            "delta": -26.8,
+            "avg": 6.67,
+            "top_wallet_pct": 58,
             "odds": 208
           }
         ]
@@ -523,44 +333,36 @@
         "kind": "Moneyline",
         "question": "Hawks vs. Trail Blazers",
         "condition_id": "0x3dcfb1be94683785d3a7488fcbb6d0c44ccbfcd628b4c34f7a08efd201207f5e",
-        "volume": 266.35,
-        "trades": 30,
+        "volume": 352.15,
+        "trades": 34,
         "sides": [
           {
             "name": "Hawks",
             "cash": 181.2,
             "orders": 18,
-            "cash_pct": 68.0,
-            "orders_pct": 60.0,
-            "delta": 8.0,
+            "cash_pct": 51.5,
+            "orders_pct": 52.9,
+            "delta": -1.5,
             "avg": 10.07,
             "top_wallet_pct": 43,
-            "odds": 117
+            "odds": 120
           },
           {
             "name": "Trail Blazers",
-            "cash": 85.15,
-            "orders": 12,
-            "cash_pct": 32.0,
-            "orders_pct": 40.0,
-            "delta": -8.0,
-            "avg": 7.1,
-            "top_wallet_pct": 36,
-            "odds": -117
+            "cash": 170.95,
+            "orders": 16,
+            "cash_pct": 48.5,
+            "orders_pct": 47.1,
+            "delta": 1.5,
+            "avg": 10.68,
+            "top_wallet_pct": 67,
+            "odds": -120
           }
         ]
       }
     ]
   },
   "meta": {
-    "Jazz vs. Lakers": {
-      "start": "2026-12-11T03:00:00+00:00",
-      "slug": "nba-uta-lal-2026-12-10"
-    },
-    "Rockets vs. Clippers": {
-      "start": "2026-12-11T03:30:00+00:00",
-      "slug": "nba-hou-lac-2026-12-10"
-    },
     "Spurs vs. Celtics": {
       "start": "2026-12-12T01:00:00+00:00",
       "slug": "nba-sas-bos-2026-12-11"
