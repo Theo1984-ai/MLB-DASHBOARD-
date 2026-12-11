@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "snapshot_at": "2026-12-11T06:17:54.757389-05:00",
-  "n_picks": 3,
+  "snapshot_at": "2026-12-11T06:52:17.200755-05:00",
+  "n_picks": 6,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 3,
+    "n_total": 6,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -37,14 +37,14 @@
       "side": "Home",
       "point": null,
       "best_book": "pinnacle",
-      "best_price": -389,
+      "best_price": -390,
       "true_prob_pct": 80.33,
-      "ev_per_100": 3.8,
+      "ev_per_100": 3.64,
       "n_books": 5,
       "all_prices": [
         [
           "pinnacle",
-          -389
+          -390
         ],
         [
           "draftkings",
@@ -63,9 +63,9 @@
           -435
         ]
       ],
-      "n_appearances": 5,
+      "n_appearances": 6,
       "first_seen_at": "2026-12-11T02:52:16.629693-05:00",
-      "last_seen_at": "2026-12-11T06:17:54.757348-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
       "scan_history": [
         {
           "t": "2026-12-11T02:52:16.629693-05:00",
@@ -96,6 +96,12 @@
           "tp": 80.33,
           "ev": 3.8,
           "price": -389
+        },
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 80.33,
+          "ev": 3.64,
+          "price": -390
         }
       ]
     },
@@ -115,13 +121,17 @@
       "point": 1.5,
       "best_book": "draftkings",
       "best_price": -320,
-      "true_prob_pct": 78.12,
-      "ev_per_100": 8.12,
-      "n_books": 3,
+      "true_prob_pct": 78.16,
+      "ev_per_100": 8.26,
+      "n_books": 4,
       "all_prices": [
         [
           "draftkings",
           -320
+        ],
+        [
+          "fanduel",
+          -360
         ],
         [
           "pinnacle",
@@ -132,9 +142,9 @@
           -390
         ]
       ],
-      "n_appearances": 5,
+      "n_appearances": 6,
       "first_seen_at": "2026-12-11T02:52:16.629693-05:00",
-      "last_seen_at": "2026-12-11T06:17:54.757348-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
       "scan_history": [
         {
           "t": "2026-12-11T02:52:16.629693-05:00",
@@ -165,6 +175,12 @@
           "tp": 78.12,
           "ev": 8.12,
           "price": -320
+        },
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 78.16,
+          "ev": 8.26,
+          "price": -320
         }
       ]
     },
@@ -183,27 +199,31 @@
       "side": "Away",
       "point": 2.5,
       "best_book": "pinnacle",
-      "best_price": -284,
-      "true_prob_pct": 75.05,
-      "ev_per_100": 4.19,
-      "n_books": 3,
+      "best_price": -281,
+      "true_prob_pct": 75.48,
+      "ev_per_100": 6.56,
+      "n_books": 4,
       "all_prices": [
         [
           "pinnacle",
-          -284
+          -281
         ],
         [
           "bovada",
-          -300
+          -295
         ],
         [
           "draftkings",
           -320
+        ],
+        [
+          "fanduel",
+          -340
         ]
       ],
-      "n_appearances": 5,
+      "n_appearances": 6,
       "first_seen_at": "2026-12-11T02:52:16.629693-05:00",
-      "last_seen_at": "2026-12-11T06:17:54.757348-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
       "scan_history": [
         {
           "t": "2026-12-11T02:52:16.629693-05:00",
@@ -234,6 +254,151 @@
           "tp": 75.05,
           "ev": 4.19,
           "price": -284
+        },
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 75.48,
+          "ev": 6.56,
+          "price": -281
+        }
+      ]
+    },
+    {
+      "event_id": "4563ee054876f9ae7b70e88f7c86041f",
+      "game": "Flames @ Flyers",
+      "away_team": "Calgary Flames",
+      "home_team": "Philadelphia Flyers",
+      "first_pitch": "2026-12-12T00:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 7.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 7.5,
+      "best_book": "draftkings",
+      "best_price": -360,
+      "true_prob_pct": 79.59,
+      "ev_per_100": 6.12,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -360
+        ],
+        [
+          "bovada",
+          -385
+        ],
+        [
+          "fanduel",
+          -430
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 79.59,
+          "ev": 6.12,
+          "price": -360
+        }
+      ]
+    },
+    {
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "game": "Rangers @ Wings",
+      "away_team": "New York Rangers",
+      "home_team": "Detroit Red Wings",
+      "first_pitch": "2026-12-12T00:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 7.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 7.5,
+      "best_book": "bovada",
+      "best_price": -350,
+      "true_prob_pct": 78.68,
+      "ev_per_100": 4.06,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "bovada",
+          -350
+        ],
+        [
+          "draftkings",
+          -360
+        ],
+        [
+          "fanduel",
+          -400
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 78.68,
+          "ev": 4.06,
+          "price": -350
+        }
+      ]
+    },
+    {
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "game": "Rangers @ Wings",
+      "away_team": "New York Rangers",
+      "home_team": "Detroit Red Wings",
+      "first_pitch": "2026-12-12T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Detroit Red Wings +1.5",
+      "player": "Detroit Red Wings",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -275,
+      "true_prob_pct": 75.26,
+      "ev_per_100": 7.24,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -275
+        ],
+        [
+          "pinnacle",
+          -306
+        ],
+        [
+          "fanduel",
+          -310
+        ],
+        [
+          "bovada",
+          -330
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "last_seen_at": "2026-12-11T06:52:17.200700-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-11T06:52:17.200700-05:00",
+          "tp": 75.26,
+          "ev": 7.24,
+          "price": -275
         }
       ]
     }
