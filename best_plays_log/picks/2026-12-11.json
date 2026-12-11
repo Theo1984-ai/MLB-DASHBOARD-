@@ -184,6 +184,15 @@
         "book_line": 12.5,
         "book_over": 102,
         "book_under": -132
+      },
+      {
+        "t": "2026-12-11T08:30:29.888188-05:00",
+        "pin_line": 12.5,
+        "pin_over": 106,
+        "pin_under": -140,
+        "book_line": 12.5,
+        "book_over": 102,
+        "book_under": -132
       }
     ],
     "result": null,
@@ -226,7 +235,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-11T08:00:30.636949-05:00",
+      "t": "2026-12-11T08:30:29.888188-05:00",
       "line": 81.5,
       "price": -106,
       "book": "fanduel",
@@ -234,8 +243,8 @@
       "pin_over": -118,
       "pin_under": -106,
       "edge": 0.0127,
-      "stale": 3,
-      "n_books": 3
+      "stale": 4,
+      "n_books": 4
     },
     "checks": [
       {
@@ -249,6 +258,15 @@
       },
       {
         "t": "2026-12-11T08:00:30.636949-05:00",
+        "pin_line": 80.5,
+        "pin_over": -118,
+        "pin_under": -106,
+        "book_line": 81.5,
+        "book_over": -118,
+        "book_under": -106
+      },
+      {
+        "t": "2026-12-11T08:30:29.888188-05:00",
         "pin_line": 80.5,
         "pin_over": -118,
         "pin_under": -106,
@@ -272,6 +290,70 @@
       "total": 161.0,
       "total_over": -105,
       "total_under": -115
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-11|NBA|prop|San Antonio Spurs @ Boston Celtics|Payton Pritchard|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "San Antonio Spurs @ Boston Celtics",
+    "who": "Payton Pritchard",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-12T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-11T08:30:29.888188-05:00",
+      "line": 13.5,
+      "price": -107,
+      "book": "draftkings",
+      "pin_line": 12.5,
+      "pin_over": -138,
+      "pin_under": 104,
+      "edge": 0.0127,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-11T08:30:29.888188-05:00",
+      "line": 13.5,
+      "price": -107,
+      "book": "draftkings",
+      "pin_line": 12.5,
+      "pin_over": -138,
+      "pin_under": 104,
+      "edge": 0.0127,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-11T08:30:29.888188-05:00",
+        "pin_line": 12.5,
+        "pin_over": -138,
+        "pin_under": 104,
+        "book_line": 13.5,
+        "book_over": -119,
+        "book_under": -107
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Boston Celtics",
+      "opp": "San Antonio Spurs",
+      "scope": "team",
+      "shift": 0.76,
+      "tag": "conflicts",
+      "win_prob": 0.463,
+      "fav": "San Antonio Spurs",
+      "fav_win_prob": 0.537,
+      "fav_spread": -2.0,
+      "blowout": false,
+      "total": 214.5,
+      "total_over": -104,
+      "total_under": -108
     },
     "tier": "B",
     "tier_why": [
