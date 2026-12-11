@@ -19717,6 +19717,15 @@
         "book_line": 4.5,
         "book_over": -128,
         "book_under": 100
+      },
+      {
+        "t": "2026-12-10T22:30:27.184860-05:00",
+        "pin_line": 5.5,
+        "pin_over": 141,
+        "pin_under": -190,
+        "book_line": 4.5,
+        "book_over": -128,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -19739,5 +19748,67 @@
     "tier_why": [
       "Pinnacle's price leans against this side"
     ]
+  },
+  "2026-12-10|NBA|prop|Houston Rockets @ Los Angeles Clippers|Fred VanVleet|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Houston Rockets @ Los Angeles Clippers",
+    "who": "Fred VanVleet",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-11T03:40:00Z",
+    "first_seen": {
+      "t": "2026-12-10T22:30:27.184860-05:00",
+      "line": 11.5,
+      "price": -114,
+      "book": "betonlineag",
+      "pin_line": 12.5,
+      "pin_over": -102,
+      "pin_under": -130,
+      "edge": 0.0106,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-10T22:30:27.184860-05:00",
+      "line": 11.5,
+      "price": -114,
+      "book": "betonlineag",
+      "pin_line": 12.5,
+      "pin_over": -102,
+      "pin_under": -130,
+      "edge": 0.0106,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-10T22:30:27.184860-05:00",
+        "pin_line": 12.5,
+        "pin_over": -102,
+        "pin_under": -130,
+        "book_line": 11.5,
+        "book_over": -114,
+        "book_under": -114
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Houston Rockets",
+      "opp": "Los Angeles Clippers",
+      "scope": "team",
+      "shift": -0.74,
+      "tag": "conflicts",
+      "win_prob": 0.77,
+      "fav": "Houston Rockets",
+      "fav_win_prob": 0.77,
+      "fav_spread": -9.0,
+      "blowout": false,
+      "total": 221.0,
+      "total_over": -102,
+      "total_under": -110
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
