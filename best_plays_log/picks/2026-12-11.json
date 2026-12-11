@@ -238,6 +238,15 @@
         "book_line": 12.5,
         "book_over": -108,
         "book_under": -120
+      },
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 11.5,
+        "pin_over": -124,
+        "pin_under": -107,
+        "book_line": 11.5,
+        "book_over": -123,
+        "book_under": -104
       }
     ],
     "result": null,
@@ -363,6 +372,15 @@
         "book_line": 81.5,
         "book_over": -118,
         "book_under": -106
+      },
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 81.5,
+        "pin_over": -115,
+        "pin_under": -109,
+        "book_line": 81.5,
+        "book_over": -118,
+        "book_under": -106
       }
     ],
     "result": null,
@@ -472,6 +490,15 @@
         "book_line": 14.5,
         "book_over": -105,
         "book_under": -122
+      },
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 13.5,
+        "pin_over": -114,
+        "pin_under": -114,
+        "book_line": 13.5,
+        "book_over": -120,
+        "book_under": -106
       }
     ],
     "result": null,
@@ -545,6 +572,15 @@
         "book_line": 79.5,
         "book_over": -116,
         "book_under": -106
+      },
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 78.5,
+        "pin_over": -125,
+        "pin_under": -101,
+        "book_line": 79.5,
+        "book_over": -116,
+        "book_under": -106
       }
     ],
     "result": null,
@@ -566,6 +602,133 @@
     "tier": "B",
     "tier_why": [
       "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-11|NBA|prop|San Antonio Spurs @ Boston Celtics|Devin Vassell|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "San Antonio Spurs @ Boston Celtics",
+    "who": "Devin Vassell",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-12T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-11T11:30:30.687311-05:00",
+      "line": 12.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 11.5,
+      "pin_over": -124,
+      "pin_under": -107,
+      "edge": 0.0296,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-11T11:30:30.687311-05:00",
+      "line": 12.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 11.5,
+      "pin_over": -124,
+      "pin_under": -107,
+      "edge": 0.0296,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 11.5,
+        "pin_over": -124,
+        "pin_under": -107,
+        "book_line": 12.5,
+        "book_over": -114,
+        "book_under": -112
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "San Antonio Spurs",
+      "opp": "Boston Celtics",
+      "scope": "team",
+      "shift": 0.81,
+      "tag": "conflicts",
+      "win_prob": 0.54,
+      "fav": "San Antonio Spurs",
+      "fav_win_prob": 0.54,
+      "fav_spread": -2.0,
+      "blowout": false,
+      "total": 214.5,
+      "total_over": 101,
+      "total_under": -114
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-11|NBA|prop|San Antonio Spurs @ Boston Celtics|Paul George|threes|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "San Antonio Spurs @ Boston Celtics",
+    "who": "Paul George",
+    "market": "threes",
+    "bet": "OVER",
+    "commence_time": "2026-12-12T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-11T11:30:30.687311-05:00",
+      "line": 2.5,
+      "price": 119,
+      "book": "draftkings",
+      "pin_line": 3.5,
+      "pin_over": 270,
+      "pin_under": -399,
+      "edge": 0.0117,
+      "stale": 6,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-11T11:30:30.687311-05:00",
+      "line": 2.5,
+      "price": 119,
+      "book": "draftkings",
+      "pin_line": 3.5,
+      "pin_over": 270,
+      "pin_under": -399,
+      "edge": 0.0117,
+      "stale": 6,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-11T11:30:30.687311-05:00",
+        "pin_line": 3.5,
+        "pin_over": 270,
+        "pin_under": -399,
+        "book_line": 2.5,
+        "book_over": 119,
+        "book_under": -157
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Boston Celtics",
+      "opp": "San Antonio Spurs",
+      "scope": "team",
+      "shift": 0.61,
+      "tag": "backed",
+      "win_prob": 0.46,
+      "fav": "San Antonio Spurs",
+      "fav_win_prob": 0.54,
+      "fav_spread": -2.0,
+      "blowout": false,
+      "total": 214.5,
+      "total_over": 101,
+      "total_under": -114
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
     ]
   }
 }
