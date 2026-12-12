@@ -17,6 +17,7 @@ import os
 import sys
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -73,50 +74,66 @@ def _retry(fn, tries=3):
     raise last
 
 
-@st.cache_data(ttl=120, show_spinner=False)
-def load_all(_token_present):
-    """({day: {pick id: record}}, [days that could not be loaded])."""
+def _fetch_all(paths, workers=8):
+    """({path: data or {}}, [paths that could not be loaded]): the files are read 8 at a time instead of one after another."""
     from data import github_storage as gh
-    out, failed = {}, []
-    for item in _retry(lambda: gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{fs.LOG_SUB}")):
-        name = item["name"]
-        if not name.endswith(".json"):
-            continue
+
+    def one(path):
         try:
-            out[name[:-5]] = _retry(lambda: gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{fs.LOG_SUB}/{name}")) or {}
+            return path, _retry(lambda: gh.load_json(GH_TOKEN, OWNER, REPO, path)) or {}, False
         except Exception:  # noqa: BLE001
-            failed.append(name[:-5])
+            return path, {}, True
+
+    out, failed = {}, []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for path, data, bad in ex.map(one, paths):
+            out[path] = data
+            if bad:
+                failed.append(path)
     return out, failed
 
 
-@st.cache_data(ttl=120, show_spinner=False)
+@st.cache_data(ttl=600, show_spinner=False)
+def load_all(_token_present):
+    """({day: {pick id: record}}, [days that could not be loaded])."""
+    from data import github_storage as gh
+    names = [i["name"] for i in _retry(lambda: gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/{fs.LOG_SUB}"))
+             if i["name"].endswith(".json")]
+    data, failed = _fetch_all([f"{LOG_DIR}/{fs.LOG_SUB}/{n}" for n in names])
+    out = {n[:-5]: data[f"{LOG_DIR}/{fs.LOG_SUB}/{n}"] for n in names if f"{LOG_DIR}/{fs.LOG_SUB}/{n}" not in failed}
+    return out, [f.rsplit("/", 1)[1][:-5] for f in failed]
+
+
+@st.cache_data(ttl=600, show_spinner=False)
 def load_alerts(_token_present):
     """{day: {"<SPORT>|<key>": line alert record}} for the NCAAB and CFB team-total line alerts (best_plays_log/line_alert_results/<SPORT>).
     Only the NCAAB rule shows cards; the CFB alerts feed the forward scorecard's CFB candidate."""
     from data import github_storage as gh
-    out = {}
+    paths = []
     for sport in ("NCAAB", "CFB"):
         folder = f"{LOG_DIR}/line_alert_results/{sport}"
         try:
             items = _retry(lambda: gh.list_dir(GH_TOKEN, OWNER, REPO, folder))
         except Exception:  # noqa: BLE001
             continue
-        for item in items:
-            name = item["name"]
-            if name.endswith(".json"):
-                try:
-                    day = _retry(lambda: gh.load_json(GH_TOKEN, OWNER, REPO, f"{folder}/{name}")) or {}
-                except Exception:  # noqa: BLE001
-                    continue
-                out.setdefault(name[:-5], {}).update({f"{sport}|{k}": v for k, v in day.items()})
+        paths += [(sport, i["name"], f"{folder}/{i['name']}") for i in items if i["name"].endswith(".json")]
+    data, _failed = _fetch_all([p for _, _, p in paths])
+    out = {}
+    for sport, name, path in paths:
+        if path in data and path not in _failed:
+            out.setdefault(name[:-5], {}).update({f"{sport}|{k}": v for k, v in data[path].items()})
     return out
 
 
 @st.cache_data(ttl=600, show_spinner=False)
 def load_box(_token_present, today):
     """{player: [(day, threes made, threes attempted), ...]} from the saved NBA box scores of the last 14 days."""
-    from data import github_storage as gh
-    return dict(tp.load_recent_box(lambda path: gh.load_json(GH_TOKEN, OWNER, REPO, path), today, log_dir=LOG_DIR))
+    end = datetime.strptime(today, "%Y-%m-%d")
+    paths = [f"{LOG_DIR}/nba_box/{(end - timedelta(days=i)).strftime('%Y-%m-%d')}.json" for i in range(14)]
+    data, failed = _fetch_all(paths)
+    for f in failed:
+        data.pop(f, None)               # a day that could not be read is skipped, as before
+    return dict(tp.load_recent_box(lambda path: data.get(path) or {}, today, log_dir=LOG_DIR))
 
 
 @st.cache_data(ttl=120, show_spinner=False)
@@ -141,44 +158,28 @@ def load_live(_token_present, today):
 def load_clv(_token_present):
     """{day: {pick id: {pin_move, gap_close, close_line}}} from best_plays_log/clv (days from the forward start on)."""
     from data import github_storage as gh
-    out = {}
     try:
         items = _retry(lambda: gh.list_dir(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/clv"))
     except Exception:  # noqa: BLE001
-        return out
-    for item in items:
-        name = item["name"]
-        if name.endswith(".json") and name[:-5] >= tp.FORWARD_START:
-            try:
-                out[name[:-5]] = _retry(lambda: gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/clv/{name}")) or {}
-            except Exception:  # noqa: BLE001
-                continue
-    return out
+        return {}
+    names = [i["name"] for i in items if i["name"].endswith(".json") and i["name"][:-5] >= tp.FORWARD_START]
+    data, failed = _fetch_all([f"{LOG_DIR}/clv/{n}" for n in names])
+    return {n[:-5]: data[f"{LOG_DIR}/clv/{n}"] for n in names if f"{LOG_DIR}/clv/{n}" not in failed}
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
 def load_rosters(_token_present):
     """{sport: {team: {"names": [...]}}} from best_plays_log/rosters (used to show which team a player is on)."""
-    from data import github_storage as gh
-    out = {}
-    for sport in ("NBA", "NHL", "NFL", "CFB", "NCAAB"):
-        try:
-            out[sport] = gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/rosters/{sport}.json") or {}
-        except Exception:  # noqa: BLE001
-            out[sport] = {}
-    return out
+    sports = ("NBA", "NHL", "NFL", "CFB", "NCAAB")
+    data, _failed = _fetch_all([f"{LOG_DIR}/rosters/{sp}.json" for sp in sports])
+    return {sp: data.get(f"{LOG_DIR}/rosters/{sp}.json") or {} for sp in sports}
 
 
 @st.cache_data(ttl=600, show_spinner=False)
 def load_injuries(_token_present):
-    from data import github_storage as gh
-    out = {}
-    for sport in injm.PATHS:
-        try:
-            out[sport] = gh.load_json(GH_TOKEN, OWNER, REPO, f"{LOG_DIR}/injuries/{sport}.json") or {}
-        except Exception:  # noqa: BLE001
-            out[sport] = {}
-    return out
+    sports = list(injm.PATHS)
+    data, _failed = _fetch_all([f"{LOG_DIR}/injuries/{sp}.json" for sp in sports])
+    return {sp: data.get(f"{LOG_DIR}/injuries/{sp}.json") or {} for sp in sports}
 
 
 if st.button("🔄 Refresh", key="tp_refresh",
@@ -282,10 +283,12 @@ def passes(r):
     return tp.matches(r, sports=(r["sport"],), markets=tuple(markets_by_sport.get(r["sport"], [])), side=side)
 
 
-try:
-    box_hist = load_box(True, now.strftime("%Y-%m-%d"))
-except Exception:  # noqa: BLE001
-    box_hist = {}
+def get_box_hist():
+    """The NBA box score history, read only when an NBA threes card needs it (last-5 form); cached for 10 minutes."""
+    try:
+        return load_box(True, now.strftime("%Y-%m-%d"))
+    except Exception:  # noqa: BLE001
+        return {}
 
 c1, c2, c3 = st.columns(3)
 show_started = c1.checkbox("Include games already started", value=False, key="tp_started")
@@ -428,7 +431,7 @@ def render_cards(sport):
             if n in (tp.RULE_NBA_ALL, tp.RULE_NHL_POINTS) else
             (f'<span style="background:#15803d;color:#fff;font-size:10px;font-weight:700;'
              f'padding:1px 7px;border-radius:3px;">⭐ {html.escape(n)}</span>') for n in shown)
-        note = tp.form_note(box_hist, r, tip.strftime("%Y-%m-%d")) if r["sport"] == "NBA" and r["market"] == "threes" else ""
+        note = tp.form_note(get_box_hist(), r, tip.strftime("%Y-%m-%d")) if r["sport"] == "NBA" and r["market"] == "threes" else ""
         e = injm.play_injury(injuries, {**r, "line": l["line"]})
         inj_html = injm.badge(e)
         book = bp.BOOK_DISPLAY.get(l["book"], l["book"])
