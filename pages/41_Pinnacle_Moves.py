@@ -68,6 +68,14 @@ def load_moves(_token_present, day):
                        lambda path: gh.load_json(GH_TOKEN, OWNER, REPO, path), day)
 
 
+def _tip(iso):
+    """Game start as 'Sat 7:30 PM' Eastern."""
+    try:
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(EASTERN).strftime("%a %-I:%M %p")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def _clock(iso):
     try:
         return datetime.fromisoformat(iso).astimezone(EASTERN).strftime("%-I:%M %p")
@@ -106,6 +114,7 @@ for tab, sport in zip(tabs, sorted(by_sport)):
             continue
         df = pd.DataFrame([{
             "Game": r["game"],
+            "Tip-off (ET)": _tip(r["commence_time"]),
             "Team": r["who"] or "-",
             "First": r["first"],
             "Latest": r["last"],
