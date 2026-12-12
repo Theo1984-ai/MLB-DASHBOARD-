@@ -1255,9 +1255,9 @@
       "adj_home": -0.03
     },
     "last": {
-      "t": "2026-12-11T21:00:27.991845-05:00",
+      "t": "2026-12-11T21:30:23.723914-05:00",
       "winner": "Los Angeles Kings",
-      "win_prob": 0.565,
+      "win_prob": 0.566,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Los Angeles Kings",
@@ -1275,10 +1275,10 @@
       "ou_pick": "Over",
       "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
+      "ou_prob": 0.507,
       "pin_favorite": "Los Angeles Kings",
       "pin_win_prob": 0.571,
-      "market_win_prob_home": 0.445,
+      "market_win_prob_home": 0.443,
       "adj_away": 0.01,
       "adj_home": -0.01,
       "reasons": [
@@ -1287,24 +1287,13 @@
         "San Jose Sharks: 0 Over / 1 Under prop plays (-0.01 to its score).",
         "Pinnacle moneyline gives San Jose Sharks 44% to win.",
         "Spread: Los Angeles Kings -1.5.",
-        "Pinnacle's game total is 6.5 (50% Over after removing the vig).",
+        "Pinnacle's game total is 6.5 (51% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 6.7.",
-        "Over/Under: Over 6.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
+        "Over/Under: Over 6.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 43,
+    "n_updates": 44,
     "history": [
-      {
-        "t": "2026-12-11T06:30:32.550841-05:00",
-        "winner": "Los Angeles Kings",
-        "win_prob": 0.568,
-        "pred_away": 3.5,
-        "pred_home": 3.1,
-        "pred_total": 6.6,
-        "ou_pick": "Under",
-        "ou_ref": 6.5,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-11T07:00:32.017511-05:00",
         "winner": "Los Angeles Kings",
@@ -1617,6 +1606,17 @@
         "t": "2026-12-11T21:00:27.991845-05:00",
         "winner": "Los Angeles Kings",
         "win_prob": 0.565,
+        "pred_away": 3.6,
+        "pred_home": 3.1,
+        "pred_total": 6.7,
+        "ou_pick": "Over",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-11T21:30:23.723914-05:00",
+        "winner": "Los Angeles Kings",
+        "win_prob": 0.566,
         "pred_away": 3.6,
         "pred_home": 3.1,
         "pred_total": 6.7,
@@ -4882,58 +4882,46 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-11T21:00:27.991845-05:00",
+      "t": "2026-12-11T21:30:23.723914-05:00",
       "winner": "San Diego St Aztecs",
-      "win_prob": 0.883,
+      "win_prob": 0.884,
       "win_conf": "High",
       "alert_pick": "Montana St Bobcats",
       "model_winner": "San Diego St Aztecs",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 66.8,
-      "pred_home": 79.9,
+      "pred_away": 66.5,
+      "pred_home": 79.6,
       "pred_margin": 13.1,
-      "pred_total": 146.8,
+      "pred_total": 146.0,
       "pin_total": 147.0,
       "soft_total": null,
       "ou_ref": 147.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.2,
+      "ou_gap": 1.0,
       "ou_conf": "Low",
-      "ou_prob": 0.506,
+      "ou_prob": 0.524,
       "pin_favorite": "San Diego St Aztecs",
-      "pin_win_prob": 0.888,
+      "pin_win_prob": 0.889,
       "market_win_prob_home": 0.884,
       "adj_away": 0.12,
       "adj_home": -0.19,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): Montana St Bobcats team total flagged Over and San Diego St Aztecs Under, which points to Montana St Bobcats, but the model has San Diego St Aztecs.",
-        "Pinnacle team totals imply Montana St Bobcats 66.8, San Diego St Aztecs 80.2.",
+        "Pinnacle team totals imply Montana St Bobcats 66.5, San Diego St Aztecs 79.9.",
         "Montana St Bobcats: 1 Over / 0 Under prop plays (+0.12 to its score).",
         "San Diego St Aztecs: 0 Over / 1 Under prop plays (-0.19 to its score).",
-        "Montana St Bobcats's expected score moved +1.0 since the day's first snapshot.",
         "Pinnacle moneyline gives San Diego St Aztecs 88% to win.",
         "Spread: San Diego St Aztecs -14.0.",
-        "Pinnacle's game total is 147.0 (50% Over after removing the vig).",
-        "Props lean adds -0.06 to the total, so we expect 146.8.",
-        "Over/Under: Under 147.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 147.0 (48% Over after removing the vig).",
+        "Props lean adds -0.06 to the total, so we expect 146.0.",
+        "Over/Under: Under 147.0 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 43,
+    "n_updates": 44,
     "history": [
-      {
-        "t": "2026-12-11T06:30:32.550841-05:00",
-        "winner": "San Diego St Aztecs",
-        "win_prob": 0.895,
-        "pred_away": 66.0,
-        "pred_home": 79.9,
-        "pred_total": 145.9,
-        "ou_pick": "Under",
-        "ou_ref": 146.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-11T07:00:32.017511-05:00",
         "winner": "San Diego St Aztecs",
@@ -5252,6 +5240,17 @@
         "ou_pick": "Under",
         "ou_ref": 147.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-11T21:30:23.723914-05:00",
+        "winner": "San Diego St Aztecs",
+        "win_prob": 0.884,
+        "pred_away": 66.5,
+        "pred_home": 79.6,
+        "pred_total": 146.0,
+        "ou_pick": "Under",
+        "ou_ref": 147.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -5291,7 +5290,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-11T21:00:27.991845-05:00",
+      "t": "2026-12-11T21:30:23.723914-05:00",
       "winner": "UC Irvine Anteaters",
       "win_prob": 0.847,
       "win_conf": "High",
@@ -5330,19 +5329,8 @@
         "Over/Under: Over 147.0 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 43,
+    "n_updates": 44,
     "history": [
-      {
-        "t": "2026-12-11T06:30:32.550841-05:00",
-        "winner": "UC Irvine Anteaters",
-        "win_prob": 0.841,
-        "pred_away": 67.8,
-        "pred_home": 78.8,
-        "pred_total": 146.6,
-        "ou_pick": "Over",
-        "ou_ref": 146.0,
-        "ou_conf": "Low"
-      },
       {
         "t": "2026-12-11T07:00:32.017511-05:00",
         "winner": "UC Irvine Anteaters",
@@ -5653,6 +5641,17 @@
       },
       {
         "t": "2026-12-11T21:00:27.991845-05:00",
+        "winner": "UC Irvine Anteaters",
+        "win_prob": 0.847,
+        "pred_away": 67.9,
+        "pred_home": 79.2,
+        "pred_total": 147.2,
+        "ou_pick": "Over",
+        "ou_ref": 147.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-11T21:30:23.723914-05:00",
         "winner": "UC Irvine Anteaters",
         "win_prob": 0.847,
         "pred_away": 67.9,
