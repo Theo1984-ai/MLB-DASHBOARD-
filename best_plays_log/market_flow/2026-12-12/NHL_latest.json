@@ -1,226 +1,36 @@
 {
-  "captured_at": "2026-12-12T16:02:01.244439-05:00",
+  "captured_at": "2026-12-12T16:31:31.376318-05:00",
   "sport": "NHL",
   "games": {
-    "Canadiens vs. Blue Jackets": [
-      {
-        "kind": "Moneyline",
-        "question": "Canadiens vs. Blue Jackets",
-        "condition_id": "0x01ae5bc3f8e10af4a95f4667e73bce4e50000000000000000000000000000000",
-        "volume": 88144.25,
-        "trades": 216,
-        "sides": [
-          {
-            "name": "Canadiens",
-            "cash": 72834.65,
-            "orders": 147,
-            "cash_pct": 82.6,
-            "orders_pct": 68.1,
-            "delta": 14.6,
-            "avg": 495.47,
-            "top_wallet_pct": 78,
-            "odds": -199900
-          },
-          {
-            "name": "Blue Jackets",
-            "cash": 15309.6,
-            "orders": 69,
-            "cash_pct": 17.4,
-            "orders_pct": 31.9,
-            "delta": -14.6,
-            "avg": 221.88,
-            "top_wallet_pct": 31,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Canadiens (-3.5)",
-        "condition_id": "0x01191bec69b3143a556ec70e428a75666d000000000000000000000000000000",
-        "volume": 14154.62,
-        "trades": 83,
-        "sides": [
-          {
-            "name": "Canadiens",
-            "cash": 9318.96,
-            "orders": 37,
-            "cash_pct": 65.8,
-            "orders_pct": 44.6,
-            "delta": 21.3,
-            "avg": 251.86,
-            "top_wallet_pct": 100,
-            "odds": 199900
-          },
-          {
-            "name": "Blue Jackets",
-            "cash": 4835.66,
-            "orders": 46,
-            "cash_pct": 34.2,
-            "orders_pct": 55.4,
-            "delta": -21.3,
-            "avg": 105.12,
-            "top_wallet_pct": 59,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Canadiens vs. Blue Jackets: O/U 5.5",
-        "condition_id": "0x01504e7aabd788f67743ae68a5a759bd38000000000000000000000000000000",
-        "volume": 17050.87,
-        "trades": 131,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 12587.46,
-            "orders": 68,
-            "cash_pct": 73.8,
-            "orders_pct": 51.9,
-            "delta": 21.9,
-            "avg": 185.11,
-            "top_wallet_pct": 58,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 4463.41,
-            "orders": 63,
-            "cash_pct": 26.2,
-            "orders_pct": 48.1,
-            "delta": -21.9,
-            "avg": 70.85,
-            "top_wallet_pct": 24,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
-    "Devils vs. Bruins": [
-      {
-        "kind": "Moneyline",
-        "question": "Devils vs. Bruins",
-        "condition_id": "0x01a738ac6761746a3d4123c92b8858aaba000000000000000000000000000000",
-        "volume": 100973.79,
-        "trades": 374,
-        "sides": [
-          {
-            "name": "Devils",
-            "cash": 39238.15,
-            "orders": 256,
-            "cash_pct": 38.9,
-            "orders_pct": 68.4,
-            "delta": -29.6,
-            "avg": 153.27,
-            "top_wallet_pct": 19,
-            "odds": -199900
-          },
-          {
-            "name": "Bruins",
-            "cash": 61735.64,
-            "orders": 118,
-            "cash_pct": 61.1,
-            "orders_pct": 31.6,
-            "delta": 29.6,
-            "avg": 523.18,
-            "top_wallet_pct": 90,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Devils (-1.5)",
-        "condition_id": "0x01c175f38508de446c771581a72f7db73d000000000000000000000000000000",
-        "volume": 7475.88,
-        "trades": 46,
-        "sides": [
-          {
-            "name": "Devils",
-            "cash": 5755.32,
-            "orders": 16,
-            "cash_pct": 77.0,
-            "orders_pct": 34.8,
-            "delta": 42.2,
-            "avg": 359.71,
-            "top_wallet_pct": 60,
-            "odds": -199900
-          },
-          {
-            "name": "Bruins",
-            "cash": 1720.56,
-            "orders": 30,
-            "cash_pct": 23.0,
-            "orders_pct": 65.2,
-            "delta": -42.2,
-            "avg": 57.35,
-            "top_wallet_pct": 51,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Devils vs. Bruins: O/U 6.5",
-        "condition_id": "0x01be6cff6b87cdf8a2327e32f5b1137ce2000000000000000000000000000000",
-        "volume": 26827.57,
-        "trades": 86,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 18872.45,
-            "orders": 40,
-            "cash_pct": 70.3,
-            "orders_pct": 46.5,
-            "delta": 23.8,
-            "avg": 471.81,
-            "top_wallet_pct": 61,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 7955.12,
-            "orders": 46,
-            "cash_pct": 29.7,
-            "orders_pct": 53.5,
-            "delta": -23.8,
-            "avg": 172.94,
-            "top_wallet_pct": 53,
-            "odds": null
-          }
-        ]
-      }
-    ],
     "Jets vs. Wild": [
       {
         "kind": "Moneyline",
         "question": "Jets vs. Wild",
         "condition_id": "0x015ac9fbf9d53d0f240fe43f59cfddd24d000000000000000000000000000000",
-        "volume": 181504.53,
-        "trades": 193,
+        "volume": 182596.76,
+        "trades": 222,
         "sides": [
           {
             "name": "Jets",
-            "cash": 47942.54,
-            "orders": 86,
-            "cash_pct": 26.4,
-            "orders_pct": 44.6,
-            "delta": -18.1,
-            "avg": 557.47,
-            "top_wallet_pct": 72,
-            "odds": -111
+            "cash": 48414.16,
+            "orders": 105,
+            "cash_pct": 26.5,
+            "orders_pct": 47.3,
+            "delta": -20.8,
+            "avg": 461.09,
+            "top_wallet_pct": 71,
+            "odds": 365
           },
           {
             "name": "Wild",
-            "cash": 133561.99,
-            "orders": 107,
-            "cash_pct": 73.6,
-            "orders_pct": 55.4,
-            "delta": 18.1,
-            "avg": 1248.24,
+            "cash": 134182.6,
+            "orders": 117,
+            "cash_pct": 73.5,
+            "orders_pct": 52.7,
+            "delta": 20.8,
+            "avg": 1146.86,
             "top_wallet_pct": 86,
-            "odds": 111
+            "odds": -365
           }
         ]
       },
@@ -228,30 +38,30 @@
         "kind": "Spread",
         "question": "Spread: Wild (-1.5)",
         "condition_id": "0x0199299872bfe3b32a5ddc561a01adb157000000000000000000000000000000",
-        "volume": 1043.92,
-        "trades": 11,
+        "volume": 1566.58,
+        "trades": 24,
         "sides": [
           {
             "name": "Wild",
-            "cash": 981.77,
-            "orders": 9,
-            "cash_pct": 94.0,
-            "orders_pct": 81.8,
-            "delta": 12.2,
-            "avg": 109.09,
-            "top_wallet_pct": 71,
-            "odds": 277
+            "cash": 1115.1,
+            "orders": 12,
+            "cash_pct": 71.2,
+            "orders_pct": 50.0,
+            "delta": 21.2,
+            "avg": 92.93,
+            "top_wallet_pct": 62,
+            "odds": -130
           },
           {
             "name": "Jets",
-            "cash": 62.15,
-            "orders": 2,
-            "cash_pct": 6.0,
-            "orders_pct": 18.2,
-            "delta": -12.2,
-            "avg": 31.08,
-            "top_wallet_pct": 53,
-            "odds": -277
+            "cash": 451.48,
+            "orders": 12,
+            "cash_pct": 28.8,
+            "orders_pct": 50.0,
+            "delta": -21.2,
+            "avg": 37.62,
+            "top_wallet_pct": 66,
+            "odds": 130
           }
         ]
       },
@@ -259,30 +69,30 @@
         "kind": "Total",
         "question": "Jets vs. Wild: O/U 6.5",
         "condition_id": "0x0181b07b49b23675cdf1f4fe3b223e77e6000000000000000000000000000000",
-        "volume": 16136.76,
-        "trades": 35,
+        "volume": 16139.26,
+        "trades": 36,
         "sides": [
           {
             "name": "Over",
             "cash": 6489.96,
             "orders": 16,
             "cash_pct": 40.2,
-            "orders_pct": 45.7,
-            "delta": -5.5,
+            "orders_pct": 44.4,
+            "delta": -4.2,
             "avg": 405.62,
             "top_wallet_pct": 67,
-            "odds": -133
+            "odds": -233
           },
           {
             "name": "Under",
-            "cash": 9646.8,
-            "orders": 19,
+            "cash": 9649.3,
+            "orders": 20,
             "cash_pct": 59.8,
-            "orders_pct": 54.3,
-            "delta": 5.5,
-            "avg": 507.73,
+            "orders_pct": 55.6,
+            "delta": 4.2,
+            "avg": 482.47,
             "top_wallet_pct": 43,
-            "odds": 133
+            "odds": 233
           }
         ]
       }
@@ -292,30 +102,30 @@
         "kind": "Moneyline",
         "question": "Penguins vs. Lightning",
         "condition_id": "0x0137086556de6420cd1a32e4635fef6d50000000000000000000000000000000",
-        "volume": 9358.21,
-        "trades": 98,
+        "volume": 11207.97,
+        "trades": 115,
         "sides": [
           {
             "name": "Penguins",
-            "cash": 7096.03,
-            "orders": 51,
-            "cash_pct": 75.8,
-            "orders_pct": 52.0,
-            "delta": 23.8,
-            "avg": 139.14,
-            "top_wallet_pct": 50,
-            "odds": 115
+            "cash": 8548.65,
+            "orders": 60,
+            "cash_pct": 76.3,
+            "orders_pct": 52.2,
+            "delta": 24.1,
+            "avg": 142.48,
+            "top_wallet_pct": 42,
+            "odds": 125
           },
           {
             "name": "Lightning",
-            "cash": 2262.18,
-            "orders": 47,
-            "cash_pct": 24.2,
-            "orders_pct": 48.0,
-            "delta": -23.8,
-            "avg": 48.13,
-            "top_wallet_pct": 36,
-            "odds": -115
+            "cash": 2659.32,
+            "orders": 55,
+            "cash_pct": 23.7,
+            "orders_pct": 47.8,
+            "delta": -24.1,
+            "avg": 48.35,
+            "top_wallet_pct": 31,
+            "odds": -125
           }
         ]
       },
@@ -335,7 +145,7 @@
             "delta": 35.3,
             "avg": 334.01,
             "top_wallet_pct": 80,
-            "odds": 300
+            "odds": 365
           },
           {
             "name": "Lightning",
@@ -346,7 +156,7 @@
             "delta": -35.3,
             "avg": 24.82,
             "top_wallet_pct": 87,
-            "odds": -300
+            "odds": -365
           }
         ]
       },
@@ -354,30 +164,30 @@
         "kind": "Total",
         "question": "Penguins vs. Lightning: O/U 6.5",
         "condition_id": "0x01c7a3232f5636923ab31fd6972a14ccfe000000000000000000000000000000",
-        "volume": 9393.4,
-        "trades": 22,
+        "volume": 9495.86,
+        "trades": 24,
         "sides": [
           {
             "name": "Over",
-            "cash": 1695.25,
-            "orders": 7,
-            "cash_pct": 18.0,
-            "orders_pct": 31.8,
-            "delta": -13.8,
-            "avg": 242.18,
+            "cash": 1697.71,
+            "orders": 8,
+            "cash_pct": 17.9,
+            "orders_pct": 33.3,
+            "delta": -15.5,
+            "avg": 212.21,
             "top_wallet_pct": 97,
-            "odds": 228
+            "odds": 506
           },
           {
             "name": "Under",
-            "cash": 7698.15,
-            "orders": 15,
-            "cash_pct": 82.0,
-            "orders_pct": 68.2,
-            "delta": 13.8,
-            "avg": 513.21,
-            "top_wallet_pct": 92,
-            "odds": -228
+            "cash": 7798.15,
+            "orders": 16,
+            "cash_pct": 82.1,
+            "orders_pct": 66.7,
+            "delta": 15.5,
+            "avg": 487.38,
+            "top_wallet_pct": 91,
+            "odds": -506
           }
         ]
       }
@@ -387,27 +197,27 @@
         "kind": "Moneyline",
         "question": "Golden Knights vs. Maple Leafs",
         "condition_id": "0x01c8714bdff14fff181db2cb97170988fe000000000000000000000000000000",
-        "volume": 11950.95,
-        "trades": 64,
+        "volume": 11991.27,
+        "trades": 65,
         "sides": [
           {
             "name": "Golden Knights",
-            "cash": 3986.86,
-            "orders": 43,
-            "cash_pct": 33.4,
-            "orders_pct": 67.2,
-            "delta": -33.8,
-            "avg": 92.72,
-            "top_wallet_pct": 67,
+            "cash": 4027.18,
+            "orders": 44,
+            "cash_pct": 33.6,
+            "orders_pct": 67.7,
+            "delta": -34.1,
+            "avg": 91.53,
+            "top_wallet_pct": 66,
             "odds": -125
           },
           {
             "name": "Maple Leafs",
             "cash": 7964.09,
             "orders": 21,
-            "cash_pct": 66.6,
-            "orders_pct": 32.8,
-            "delta": 33.8,
+            "cash_pct": 66.4,
+            "orders_pct": 32.3,
+            "delta": 34.1,
             "avg": 379.24,
             "top_wallet_pct": 92,
             "odds": 125
@@ -482,29 +292,29 @@
         "kind": "Moneyline",
         "question": "Oilers vs. Senators",
         "condition_id": "0x01d45c4d5fd9c3ee21d78ae5208b298386000000000000000000000000000000",
-        "volume": 1626.64,
-        "trades": 49,
+        "volume": 1666.95,
+        "trades": 52,
         "sides": [
           {
             "name": "Oilers",
-            "cash": 522.97,
-            "orders": 31,
-            "cash_pct": 32.2,
-            "orders_pct": 63.3,
-            "delta": -31.1,
-            "avg": 16.87,
+            "cash": 525.97,
+            "orders": 32,
+            "cash_pct": 31.6,
+            "orders_pct": 61.5,
+            "delta": -30.0,
+            "avg": 16.44,
             "top_wallet_pct": 15,
             "odds": 130
           },
           {
             "name": "Senators",
-            "cash": 1103.67,
-            "orders": 18,
-            "cash_pct": 67.8,
-            "orders_pct": 36.7,
-            "delta": 31.1,
-            "avg": 61.31,
-            "top_wallet_pct": 29,
+            "cash": 1140.98,
+            "orders": 20,
+            "cash_pct": 68.4,
+            "orders_pct": 38.5,
+            "delta": 30.0,
+            "avg": 57.05,
+            "top_wallet_pct": 28,
             "odds": -130
           }
         ]
@@ -513,27 +323,27 @@
         "kind": "Spread",
         "question": "Spread: Senators (-1.5)",
         "condition_id": "0x011c477ec08c1b3173cad177cc7d45ef4f000000000000000000000000000000",
-        "volume": 541.74,
-        "trades": 11,
+        "volume": 581.99,
+        "trades": 12,
         "sides": [
           {
             "name": "Senators",
-            "cash": 318.7,
-            "orders": 3,
-            "cash_pct": 58.8,
-            "orders_pct": 27.3,
-            "delta": 31.6,
-            "avg": 106.23,
-            "top_wallet_pct": 64,
+            "cash": 358.95,
+            "orders": 4,
+            "cash_pct": 61.7,
+            "orders_pct": 33.3,
+            "delta": 28.3,
+            "avg": 89.74,
+            "top_wallet_pct": 57,
             "odds": 190
           },
           {
             "name": "Oilers",
             "cash": 223.04,
             "orders": 8,
-            "cash_pct": 41.2,
-            "orders_pct": 72.7,
-            "delta": -31.6,
+            "cash_pct": 38.3,
+            "orders_pct": 66.7,
+            "delta": -28.3,
             "avg": 27.88,
             "top_wallet_pct": 61,
             "odds": -190
@@ -577,28 +387,28 @@
         "kind": "Moneyline",
         "question": "Panthers vs. Red Wings",
         "condition_id": "0x01b115000282b8cbdf79aeeb04f4a19d1e000000000000000000000000000000",
-        "volume": 8392.73,
-        "trades": 79,
+        "volume": 8437.59,
+        "trades": 81,
         "sides": [
           {
             "name": "Panthers",
-            "cash": 4589.45,
-            "orders": 52,
-            "cash_pct": 54.7,
-            "orders_pct": 65.8,
-            "delta": -11.1,
-            "avg": 88.26,
+            "cash": 4629.75,
+            "orders": 53,
+            "cash_pct": 54.9,
+            "orders_pct": 65.4,
+            "delta": -10.6,
+            "avg": 87.35,
             "top_wallet_pct": 26,
             "odds": -182
           },
           {
             "name": "Red Wings",
-            "cash": 3803.28,
-            "orders": 27,
-            "cash_pct": 45.3,
-            "orders_pct": 34.2,
-            "delta": 11.1,
-            "avg": 140.86,
+            "cash": 3807.84,
+            "orders": 28,
+            "cash_pct": 45.1,
+            "orders_pct": 34.6,
+            "delta": 10.6,
+            "avg": 135.99,
             "top_wallet_pct": 32,
             "odds": 182
           }
@@ -639,18 +449,18 @@
         "kind": "Total",
         "question": "Panthers vs. Red Wings: O/U 5.5",
         "condition_id": "0x01c67e7f36da922837323a215fa1f0d777000000000000000000000000000000",
-        "volume": 1927.82,
-        "trades": 8,
+        "volume": 1963.15,
+        "trades": 9,
         "sides": [
           {
             "name": "Over",
-            "cash": 1914.6,
-            "orders": 5,
+            "cash": 1949.93,
+            "orders": 6,
             "cash_pct": 99.3,
-            "orders_pct": 62.5,
-            "delta": 36.8,
-            "avg": 382.92,
-            "top_wallet_pct": 89,
+            "orders_pct": 66.7,
+            "delta": 32.7,
+            "avg": 324.99,
+            "top_wallet_pct": 87,
             "odds": -125
           },
           {
@@ -658,8 +468,8 @@
             "cash": 13.22,
             "orders": 3,
             "cash_pct": 0.7,
-            "orders_pct": 37.5,
-            "delta": -36.8,
+            "orders_pct": 33.3,
+            "delta": -32.7,
             "avg": 4.41,
             "top_wallet_pct": 48,
             "odds": 125
@@ -672,27 +482,27 @@
         "kind": "Moneyline",
         "question": "Utah vs. Blackhawks",
         "condition_id": "0x0181c1a923fc52220382b87669abe707ba000000000000000000000000000000",
-        "volume": 1675.23,
-        "trades": 81,
+        "volume": 1695.23,
+        "trades": 82,
         "sides": [
           {
             "name": "Utah",
-            "cash": 1414.04,
-            "orders": 77,
-            "cash_pct": 84.4,
+            "cash": 1434.04,
+            "orders": 78,
+            "cash_pct": 84.6,
             "orders_pct": 95.1,
-            "delta": -10.7,
-            "avg": 18.36,
-            "top_wallet_pct": 29,
+            "delta": -10.5,
+            "avg": 18.39,
+            "top_wallet_pct": 28,
             "odds": -199
           },
           {
             "name": "Blackhawks",
             "cash": 261.19,
             "orders": 4,
-            "cash_pct": 15.6,
+            "cash_pct": 15.4,
             "orders_pct": 4.9,
-            "delta": 10.7,
+            "delta": 10.5,
             "avg": 65.3,
             "top_wallet_pct": 41,
             "odds": 199
@@ -767,29 +577,29 @@
         "kind": "Moneyline",
         "question": "Ducks vs. Sabres",
         "condition_id": "0x01fcb06ae72b0c54044ac4501eba588f2f000000000000000000000000000000",
-        "volume": 1244.7,
-        "trades": 18,
+        "volume": 1256.76,
+        "trades": 19,
         "sides": [
           {
             "name": "Ducks",
             "cash": 665.41,
             "orders": 10,
-            "cash_pct": 53.5,
-            "orders_pct": 55.6,
-            "delta": -2.1,
+            "cash_pct": 52.9,
+            "orders_pct": 52.6,
+            "delta": 0.3,
             "avg": 66.54,
             "top_wallet_pct": 37,
             "odds": 115
           },
           {
             "name": "Sabres",
-            "cash": 579.29,
-            "orders": 8,
-            "cash_pct": 46.5,
-            "orders_pct": 44.4,
-            "delta": 2.1,
-            "avg": 72.41,
-            "top_wallet_pct": 93,
+            "cash": 591.35,
+            "orders": 9,
+            "cash_pct": 47.1,
+            "orders_pct": 47.4,
+            "delta": -0.3,
+            "avg": 65.71,
+            "top_wallet_pct": 91,
             "odds": -115
           }
         ]
@@ -862,28 +672,28 @@
         "kind": "Moneyline",
         "question": "Blues vs. Stars",
         "condition_id": "0x0105f8763618db892a8eaad490d24f1f92000000000000000000000000000000",
-        "volume": 5055.2,
-        "trades": 59,
+        "volume": 5073.2,
+        "trades": 60,
         "sides": [
           {
             "name": "Blues",
             "cash": 3025.11,
             "orders": 33,
-            "cash_pct": 59.8,
-            "orders_pct": 55.9,
-            "delta": 3.9,
+            "cash_pct": 59.6,
+            "orders_pct": 55.0,
+            "delta": 4.6,
             "avg": 91.67,
             "top_wallet_pct": 61,
             "odds": 182
           },
           {
             "name": "Stars",
-            "cash": 2030.09,
-            "orders": 26,
-            "cash_pct": 40.2,
-            "orders_pct": 44.1,
-            "delta": -3.9,
-            "avg": 78.08,
+            "cash": 2048.09,
+            "orders": 27,
+            "cash_pct": 40.4,
+            "orders_pct": 45.0,
+            "delta": -4.6,
+            "avg": 75.86,
             "top_wallet_pct": 48,
             "odds": -182
           }
@@ -957,28 +767,28 @@
         "kind": "Moneyline",
         "question": "Capitals vs. Avalanche",
         "condition_id": "0x0112efc68a1ccd45015688128f93e87880000000000000000000000000000000",
-        "volume": 71735.83,
-        "trades": 103,
+        "volume": 71767.36,
+        "trades": 107,
         "sides": [
           {
             "name": "Capitals",
-            "cash": 8375.82,
-            "orders": 36,
+            "cash": 8393.69,
+            "orders": 38,
             "cash_pct": 11.7,
-            "orders_pct": 35.0,
-            "delta": -23.3,
-            "avg": 232.66,
+            "orders_pct": 35.5,
+            "delta": -23.8,
+            "avg": 220.89,
             "top_wallet_pct": 38,
             "odds": 125
           },
           {
             "name": "Avalanche",
-            "cash": 63360.01,
-            "orders": 67,
+            "cash": 63373.67,
+            "orders": 69,
             "cash_pct": 88.3,
-            "orders_pct": 65.0,
-            "delta": 23.3,
-            "avg": 945.67,
+            "orders_pct": 64.5,
+            "delta": 23.8,
+            "avg": 918.46,
             "top_wallet_pct": 89,
             "odds": -125
           }
@@ -1031,7 +841,7 @@
             "delta": 0.0,
             "avg": 360.0,
             "top_wallet_pct": 100,
-            "odds": -5163
+            "odds": -5305
           },
           {
             "name": "Under",
@@ -1042,7 +852,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 5163
+            "odds": 5305
           }
         ]
       }
@@ -1052,28 +862,28 @@
         "kind": "Moneyline",
         "question": "Predators vs. Kraken",
         "condition_id": "0x0105a082282cdc570dd979f8ac168e2239000000000000000000000000000000",
-        "volume": 14839.9,
-        "trades": 66,
+        "volume": 14949.28,
+        "trades": 70,
         "sides": [
           {
             "name": "Predators",
-            "cash": 10519.17,
-            "orders": 43,
-            "cash_pct": 70.9,
-            "orders_pct": 65.2,
-            "delta": 5.7,
-            "avg": 244.63,
-            "top_wallet_pct": 38,
+            "cash": 10618.3,
+            "orders": 46,
+            "cash_pct": 71.0,
+            "orders_pct": 65.7,
+            "delta": 5.3,
+            "avg": 230.83,
+            "top_wallet_pct": 37,
             "odds": -160
           },
           {
             "name": "Kraken",
-            "cash": 4320.73,
-            "orders": 23,
-            "cash_pct": 29.1,
-            "orders_pct": 34.8,
-            "delta": -5.7,
-            "avg": 187.86,
+            "cash": 4330.98,
+            "orders": 24,
+            "cash_pct": 29.0,
+            "orders_pct": 34.3,
+            "delta": -5.3,
+            "avg": 180.46,
             "top_wallet_pct": 39,
             "odds": 160
           }
@@ -1095,7 +905,7 @@
             "delta": 0.0,
             "avg": 3.36,
             "top_wallet_pct": 100,
-            "odds": 669
+            "odds": 641
           },
           {
             "name": "Predators",
@@ -1106,7 +916,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -669
+            "odds": -641
           }
         ]
       },
@@ -1126,7 +936,7 @@
             "delta": -16.3,
             "avg": 257.37,
             "top_wallet_pct": 99,
-            "odds": -100
+            "odds": 102
           },
           {
             "name": "Under",
@@ -1137,7 +947,7 @@
             "delta": 16.3,
             "avg": 515.95,
             "top_wallet_pct": 97,
-            "odds": -100
+            "odds": -102
           }
         ]
       }
@@ -1147,28 +957,28 @@
         "kind": "Moneyline",
         "question": "Canucks vs. Kings",
         "condition_id": "0x0143fa67d55e944a39df9d6a6d1275ae86000000000000000000000000000000",
-        "volume": 7935.1,
-        "trades": 50,
+        "volume": 7959.1,
+        "trades": 51,
         "sides": [
           {
             "name": "Canucks",
             "cash": 703.83,
             "orders": 8,
-            "cash_pct": 8.9,
-            "orders_pct": 16.0,
-            "delta": -7.1,
+            "cash_pct": 8.8,
+            "orders_pct": 15.7,
+            "delta": -6.8,
             "avg": 87.98,
             "top_wallet_pct": 89,
             "odds": 228
           },
           {
             "name": "Kings",
-            "cash": 7231.27,
-            "orders": 42,
-            "cash_pct": 91.1,
-            "orders_pct": 84.0,
-            "delta": 7.1,
-            "avg": 172.17,
+            "cash": 7255.27,
+            "orders": 43,
+            "cash_pct": 91.2,
+            "orders_pct": 84.3,
+            "delta": 6.8,
+            "avg": 168.73,
             "top_wallet_pct": 68,
             "odds": -228
           }
@@ -1209,29 +1019,29 @@
         "kind": "Total",
         "question": "Canucks vs. Kings: O/U 6.5",
         "condition_id": "0x017693c9b162b30e8ff110496a87551b0f000000000000000000000000000000",
-        "volume": 3080.65,
-        "trades": 15,
+        "volume": 3091.97,
+        "trades": 16,
         "sides": [
           {
             "name": "Over",
             "cash": 3080.65,
             "orders": 15,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
+            "cash_pct": 99.6,
+            "orders_pct": 93.8,
+            "delta": 5.9,
             "avg": 205.38,
             "top_wallet_pct": 44,
             "odds": 115
           },
           {
             "name": "Under",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
+            "cash": 11.32,
+            "orders": 1,
+            "cash_pct": 0.4,
+            "orders_pct": 6.2,
+            "delta": -5.9,
+            "avg": 11.32,
+            "top_wallet_pct": 100,
             "odds": -115
           }
         ]
@@ -1446,7 +1256,7 @@
             "delta": -44.7,
             "avg": 10.93,
             "top_wallet_pct": 71,
-            "odds": -122
+            "odds": -125
           },
           {
             "name": "Blues",
@@ -1457,7 +1267,7 @@
             "delta": 44.7,
             "avg": 75.42,
             "top_wallet_pct": 76,
-            "odds": 122
+            "odds": 125
           }
         ]
       }
@@ -1497,14 +1307,6 @@
     ]
   },
   "meta": {
-    "Canadiens vs. Blue Jackets": {
-      "start": "2026-12-12T18:00:00+00:00",
-      "slug": "nhl-mon-cbj-2026-12-12"
-    },
-    "Devils vs. Bruins": {
-      "start": "2026-12-12T18:00:00+00:00",
-      "slug": "nhl-nj-bos-2026-12-12"
-    },
     "Jets vs. Wild": {
       "start": "2026-12-12T20:30:00+00:00",
       "slug": "nhl-wpg-min-2026-12-12"
