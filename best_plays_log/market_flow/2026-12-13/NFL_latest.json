@@ -1,903 +1,36 @@
 {
-  "captured_at": "2026-12-13T16:31:47.368526-05:00",
+  "captured_at": "2026-12-13T17:02:11.596547-05:00",
   "sport": "NFL",
   "games": {
-    "Buccaneers vs. Ravens": [
-      {
-        "kind": "Moneyline",
-        "question": "Buccaneers vs. Ravens",
-        "condition_id": "0x9ab5e3c9652b97ea1092dae381b1e92920f91d89bb8dfef4f4a2f72a43a86cd4",
-        "volume": 367822.37,
-        "trades": 1235,
-        "sides": [
-          {
-            "name": "Buccaneers",
-            "cash": 224740.0,
-            "orders": 575,
-            "cash_pct": 61.1,
-            "orders_pct": 46.6,
-            "delta": 14.5,
-            "avg": 390.85,
-            "top_wallet_pct": 30,
-            "odds": -199900
-          },
-          {
-            "name": "Ravens",
-            "cash": 143082.37,
-            "orders": 660,
-            "cash_pct": 38.9,
-            "orders_pct": 53.4,
-            "delta": -14.5,
-            "avg": 216.79,
-            "top_wallet_pct": 20,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Ravens (-2.5)",
-        "condition_id": "0xdf4e10dce352647d728d2090efeddb8a6c3321b4c15b32ce05dfac12cc8ee71d",
-        "volume": 78935.71,
-        "trades": 312,
-        "sides": [
-          {
-            "name": "Ravens",
-            "cash": 42576.71,
-            "orders": 193,
-            "cash_pct": 53.9,
-            "orders_pct": 61.9,
-            "delta": -7.9,
-            "avg": 220.6,
-            "top_wallet_pct": 81,
-            "odds": 199900
-          },
-          {
-            "name": "Buccaneers",
-            "cash": 36359.0,
-            "orders": 119,
-            "cash_pct": 46.1,
-            "orders_pct": 38.1,
-            "delta": 7.9,
-            "avg": 305.54,
-            "top_wallet_pct": 78,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Buccaneers vs. Ravens: O/U 44.5",
-        "condition_id": "0x279cc20706c0e555eb650651f8c77842eceadc4ef36110559845a1492232ae60",
-        "volume": 10481.61,
-        "trades": 67,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 8968.51,
-            "orders": 29,
-            "cash_pct": 85.6,
-            "orders_pct": 43.3,
-            "delta": 42.3,
-            "avg": 309.26,
-            "top_wallet_pct": 80,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 1513.1,
-            "orders": 38,
-            "cash_pct": 14.4,
-            "orders_pct": 56.7,
-            "delta": -42.3,
-            "avg": 39.82,
-            "top_wallet_pct": 36,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Saints vs. Panthers": [
-      {
-        "kind": "Moneyline",
-        "question": "Saints vs. Panthers",
-        "condition_id": "0x96248bd1588b6be9a3f6a97ad9a946a4d566b2fc11b5184e92244353d12a9e5d",
-        "volume": 258248.45,
-        "trades": 448,
-        "sides": [
-          {
-            "name": "Saints",
-            "cash": 31503.41,
-            "orders": 174,
-            "cash_pct": 12.2,
-            "orders_pct": 38.8,
-            "delta": -26.6,
-            "avg": 181.05,
-            "top_wallet_pct": 52,
-            "odds": 199900
-          },
-          {
-            "name": "Panthers",
-            "cash": 226745.04,
-            "orders": 274,
-            "cash_pct": 87.8,
-            "orders_pct": 61.2,
-            "delta": 26.6,
-            "avg": 827.54,
-            "top_wallet_pct": 44,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Panthers (-5.5)",
-        "condition_id": "0xca4312352cec2e93ffec3f116fe1fced9a4cc822e08cebdcb0a5f6d4f9de6c2d",
-        "volume": 90450.89,
-        "trades": 208,
-        "sides": [
-          {
-            "name": "Panthers",
-            "cash": 71380.31,
-            "orders": 135,
-            "cash_pct": 78.9,
-            "orders_pct": 64.9,
-            "delta": 14.0,
-            "avg": 528.74,
-            "top_wallet_pct": 38,
-            "odds": -199900
-          },
-          {
-            "name": "Saints",
-            "cash": 19070.58,
-            "orders": 73,
-            "cash_pct": 21.1,
-            "orders_pct": 35.1,
-            "delta": -14.0,
-            "avg": 261.24,
-            "top_wallet_pct": 90,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Panthers Team Total: O/U 26.5",
-        "condition_id": "0x35f17cac8facf15e8a7b523f3861e94ef5680b947c0d51b320528b485c0ea153",
-        "volume": 21687.23,
-        "trades": 75,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 2683.28,
-            "orders": 37,
-            "cash_pct": 12.4,
-            "orders_pct": 49.3,
-            "delta": -37.0,
-            "avg": 72.52,
-            "top_wallet_pct": 57,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 19003.95,
-            "orders": 38,
-            "cash_pct": 87.6,
-            "orders_pct": 50.7,
-            "delta": 37.0,
-            "avg": 500.1,
-            "top_wallet_pct": 52,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Bears vs. Dolphins": [
-      {
-        "kind": "Moneyline",
-        "question": "Bears vs. Dolphins",
-        "condition_id": "0x01c5637c9401bfa049d8bf6d3f9ba3db05398d5c9875d92b990973c3ba1e8b5b",
-        "volume": 300891.75,
-        "trades": 904,
-        "sides": [
-          {
-            "name": "Bears",
-            "cash": 286685.64,
-            "orders": 533,
-            "cash_pct": 95.3,
-            "orders_pct": 59.0,
-            "delta": 36.3,
-            "avg": 537.87,
-            "top_wallet_pct": 33,
-            "odds": null
-          },
-          {
-            "name": "Dolphins",
-            "cash": 14206.11,
-            "orders": 371,
-            "cash_pct": 4.7,
-            "orders_pct": 41.0,
-            "delta": -36.3,
-            "avg": 38.29,
-            "top_wallet_pct": 21,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Bears (-16.5)",
-        "condition_id": "0xbc336057f84b4c6c9f586698d03285eb963d059afc83e6fbe78934245cb1fcf6",
-        "volume": 115782.44,
-        "trades": 282,
-        "sides": [
-          {
-            "name": "Bears",
-            "cash": 34143.67,
-            "orders": 134,
-            "cash_pct": 29.5,
-            "orders_pct": 47.5,
-            "delta": -18.0,
-            "avg": 254.8,
-            "top_wallet_pct": 25,
-            "odds": null
-          },
-          {
-            "name": "Dolphins",
-            "cash": 81638.77,
-            "orders": 148,
-            "cash_pct": 70.5,
-            "orders_pct": 52.5,
-            "delta": 18.0,
-            "avg": 551.61,
-            "top_wallet_pct": 44,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Bears vs. Dolphins: O/U 40.5",
-        "condition_id": "0xcbcde16e8b6d6cf9ba83766f5b029f84a9d9f5a0fb4579d2e7d5533b4ae39d4b",
-        "volume": 80338.74,
-        "trades": 196,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 24776.96,
-            "orders": 104,
-            "cash_pct": 30.8,
-            "orders_pct": 53.1,
-            "delta": -22.2,
-            "avg": 238.24,
-            "top_wallet_pct": 31,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 55561.78,
-            "orders": 92,
-            "cash_pct": 69.2,
-            "orders_pct": 46.9,
-            "delta": 22.2,
-            "avg": 603.93,
-            "top_wallet_pct": 83,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Broncos vs. Jets": [
-      {
-        "kind": "Moneyline",
-        "question": "Broncos vs. Jets",
-        "condition_id": "0x9441e7c43b3963ab0fa18ec8c36ebc5ba3a47d43971dd2c257c8fc070cea0ba2",
-        "volume": 1076415.87,
-        "trades": 1879,
-        "sides": [
-          {
-            "name": "Broncos",
-            "cash": 891426.05,
-            "orders": 919,
-            "cash_pct": 82.8,
-            "orders_pct": 48.9,
-            "delta": 33.9,
-            "avg": 970.0,
-            "top_wallet_pct": 39,
-            "odds": -199900
-          },
-          {
-            "name": "Jets",
-            "cash": 184989.82,
-            "orders": 960,
-            "cash_pct": 17.2,
-            "orders_pct": 51.1,
-            "delta": -33.9,
-            "avg": 192.7,
-            "top_wallet_pct": 13,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Broncos (-2.5)",
-        "condition_id": "0xc022a63fd998e10fa269e69aa0b7bfc8775f9d62e0465f7eaf1d6e41e111cd3f",
-        "volume": 146609.86,
-        "trades": 206,
-        "sides": [
-          {
-            "name": "Broncos",
-            "cash": 65755.98,
-            "orders": 107,
-            "cash_pct": 44.9,
-            "orders_pct": 51.9,
-            "delta": -7.1,
-            "avg": 614.54,
-            "top_wallet_pct": 81,
-            "odds": 199900
-          },
-          {
-            "name": "Jets",
-            "cash": 80853.88,
-            "orders": 99,
-            "cash_pct": 55.1,
-            "orders_pct": 48.1,
-            "delta": 7.1,
-            "avg": 816.71,
-            "top_wallet_pct": 65,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Broncos vs. Jets: O/U 42.5",
-        "condition_id": "0x5d96d601834091627c93eea49150d083647eef6e8584fe4d9babe913f18871c5",
-        "volume": 31226.26,
-        "trades": 90,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 5871.19,
-            "orders": 53,
-            "cash_pct": 18.8,
-            "orders_pct": 58.9,
-            "delta": -40.1,
-            "avg": 110.78,
-            "top_wallet_pct": 32,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 25355.07,
-            "orders": 37,
-            "cash_pct": 81.2,
-            "orders_pct": 41.1,
-            "delta": 40.1,
-            "avg": 685.27,
-            "top_wallet_pct": 74,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
-    "Texans vs. Commanders": [
-      {
-        "kind": "Moneyline",
-        "question": "Texans vs. Commanders",
-        "condition_id": "0x72612d99261785491db735ea64b28be0e2f824796347db62dd13b45305ff3d1b",
-        "volume": 251759.55,
-        "trades": 764,
-        "sides": [
-          {
-            "name": "Texans",
-            "cash": 141387.61,
-            "orders": 354,
-            "cash_pct": 56.2,
-            "orders_pct": 46.3,
-            "delta": 9.8,
-            "avg": 399.4,
-            "top_wallet_pct": 11,
-            "odds": null
-          },
-          {
-            "name": "Commanders",
-            "cash": 110371.94,
-            "orders": 410,
-            "cash_pct": 43.8,
-            "orders_pct": 53.7,
-            "delta": -9.8,
-            "avg": 269.2,
-            "top_wallet_pct": 17,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Texans (-2.5)",
-        "condition_id": "0xbe673ad93e832a3c5a14fdf3aeafbadd44817caa69164febf05ccbbde29db6f5",
-        "volume": 20550.51,
-        "trades": 99,
-        "sides": [
-          {
-            "name": "Texans",
-            "cash": 2552.18,
-            "orders": 59,
-            "cash_pct": 12.4,
-            "orders_pct": 59.6,
-            "delta": -47.2,
-            "avg": 43.26,
-            "top_wallet_pct": 20,
-            "odds": null
-          },
-          {
-            "name": "Commanders",
-            "cash": 17998.33,
-            "orders": 40,
-            "cash_pct": 87.6,
-            "orders_pct": 40.4,
-            "delta": 47.2,
-            "avg": 449.96,
-            "top_wallet_pct": 47,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Texans vs. Commanders: O/U 44.5",
-        "condition_id": "0x866f238b353bb8346aa63be3c332e4d184cd72dd97badc30e46630067ba8c260",
-        "volume": 116488.17,
-        "trades": 159,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 20000.66,
-            "orders": 85,
-            "cash_pct": 17.2,
-            "orders_pct": 53.5,
-            "delta": -36.3,
-            "avg": 235.3,
-            "top_wallet_pct": 36,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 96487.51,
-            "orders": 74,
-            "cash_pct": 82.8,
-            "orders_pct": 46.5,
-            "delta": 36.3,
-            "avg": 1303.89,
-            "top_wallet_pct": 86,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Chiefs vs. Bengals": [
-      {
-        "kind": "Moneyline",
-        "question": "Chiefs vs. Bengals",
-        "condition_id": "0xde117c51eb8ff1616aaa342097bba0fd6f1eed48430089b33c64dd94cb31d000",
-        "volume": 639006.29,
-        "trades": 1623,
-        "sides": [
-          {
-            "name": "Chiefs",
-            "cash": 187036.58,
-            "orders": 929,
-            "cash_pct": 29.3,
-            "orders_pct": 57.2,
-            "delta": -28.0,
-            "avg": 201.33,
-            "top_wallet_pct": 27,
-            "odds": null
-          },
-          {
-            "name": "Bengals",
-            "cash": 451969.71,
-            "orders": 694,
-            "cash_pct": 70.7,
-            "orders_pct": 42.8,
-            "delta": 28.0,
-            "avg": 651.25,
-            "top_wallet_pct": 26,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Bengals (-3.5)",
-        "condition_id": "0xbc9f32a0ec60f015793fbe99f74c112d10a31c07759d4e0ebb5994a208d460af",
-        "volume": 136321.66,
-        "trades": 106,
-        "sides": [
-          {
-            "name": "Bengals",
-            "cash": 13274.77,
-            "orders": 41,
-            "cash_pct": 9.7,
-            "orders_pct": 38.7,
-            "delta": -28.9,
-            "avg": 323.77,
-            "top_wallet_pct": 55,
-            "odds": null
-          },
-          {
-            "name": "Chiefs",
-            "cash": 123046.89,
-            "orders": 65,
-            "cash_pct": 90.3,
-            "orders_pct": 61.3,
-            "delta": 28.9,
-            "avg": 1893.03,
-            "top_wallet_pct": 62,
-            "odds": null
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Chiefs vs. Bengals: O/U 50.5",
-        "condition_id": "0x77cba057b89501494cad646a0eca9a06f917839e88208e48275ac0f13ad5f1a9",
-        "volume": 161821.75,
-        "trades": 243,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 99360.06,
-            "orders": 102,
-            "cash_pct": 61.4,
-            "orders_pct": 42.0,
-            "delta": 19.4,
-            "avg": 974.12,
-            "top_wallet_pct": 38,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 62461.69,
-            "orders": 141,
-            "cash_pct": 38.6,
-            "orders_pct": 58.0,
-            "delta": -19.4,
-            "avg": 442.99,
-            "top_wallet_pct": 64,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Chiefs vs. Bengals - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Tee Higgins: Receiving Yards O/U 59.5",
-        "condition_id": "0x01f426cd729eb285c479de8af8fc479f9a000000000000000000000000000000",
-        "volume": 863.72,
-        "trades": 14,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 167.42,
-            "orders": 13,
-            "cash_pct": 19.4,
-            "orders_pct": 92.9,
-            "delta": -73.5,
-            "avg": 12.88,
-            "top_wallet_pct": 42,
-            "odds": 199900
-          },
-          {
-            "name": "Under",
-            "cash": 696.3,
-            "orders": 1,
-            "cash_pct": 80.6,
-            "orders_pct": 7.1,
-            "delta": 73.5,
-            "avg": 696.3,
-            "top_wallet_pct": 100,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
-    "Texans vs. Commanders - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Stefon Diggs: Receptions O/U 4.5",
-        "condition_id": "0x017cc3632730d7210e09af571f57239dfc000000000000000000000000000000",
-        "volume": 933.4,
-        "trades": 8,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 929.32,
-            "orders": 6,
-            "cash_pct": 99.6,
-            "orders_pct": 75.0,
-            "delta": 24.6,
-            "avg": 154.89,
-            "top_wallet_pct": 85,
-            "odds": 900
-          },
-          {
-            "name": "Under",
-            "cash": 4.08,
-            "orders": 2,
-            "cash_pct": 0.4,
-            "orders_pct": 25.0,
-            "delta": -24.6,
-            "avg": 2.04,
-            "top_wallet_pct": 75,
-            "odds": -900
-          }
-        ]
-      }
-    ],
-    "Colts vs. Eagles - Player Props": [
-      {
-        "kind": "Total",
-        "question": "DeVonta Smith: Receptions O/U 5.5",
-        "condition_id": "0x017f351eec855af593827b2a4bf72f8971000000000000000000000000000000",
-        "volume": 528.84,
-        "trades": 4,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 517.92,
-            "orders": 1,
-            "cash_pct": 97.9,
-            "orders_pct": 25.0,
-            "delta": 72.9,
-            "avg": 517.92,
-            "top_wallet_pct": 100,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 10.92,
-            "orders": 3,
-            "cash_pct": 2.1,
-            "orders_pct": 75.0,
-            "delta": -72.9,
-            "avg": 3.64,
-            "top_wallet_pct": 91,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Broncos vs. Jets - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Pat Bryant: Receptions O/U 2.5",
-        "condition_id": "0x015972b1164517d6e9a01632a2d30b71cb000000000000000000000000000000",
-        "volume": 803.43,
-        "trades": 15,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 793.68,
-            "orders": 14,
-            "cash_pct": 98.8,
-            "orders_pct": 93.3,
-            "delta": 5.5,
-            "avg": 56.69,
-            "top_wallet_pct": 77,
-            "odds": -49900
-          },
-          {
-            "name": "Under",
-            "cash": 9.75,
-            "orders": 1,
-            "cash_pct": 1.2,
-            "orders_pct": 6.7,
-            "delta": -5.5,
-            "avg": 9.75,
-            "top_wallet_pct": 100,
-            "odds": 49900
-          }
-        ]
-      }
-    ],
-    "Bears vs. Dolphins - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Kyle Monangai: Rushing Yards O/U 79.5",
-        "condition_id": "0x01a52a7c4fc1fb82223bf5cd3dd2d3c26d000000000000000000000000000000",
-        "volume": 4013.98,
-        "trades": 11,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 4010.98,
-            "orders": 7,
-            "cash_pct": 99.9,
-            "orders_pct": 63.6,
-            "delta": 36.3,
-            "avg": 573.0,
-            "top_wallet_pct": 71,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 3.0,
-            "orders": 4,
-            "cash_pct": 0.1,
-            "orders_pct": 36.4,
-            "delta": -36.3,
-            "avg": 0.75,
-            "top_wallet_pct": 100,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
-    "Titans vs. Lions - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Cam Ward: Passing Touchdowns O/U 1.5",
-        "condition_id": "0x0133a7d565ec5aa76949cd1b8c8f5ff62b000000000000000000000000000000",
-        "volume": 1336.44,
-        "trades": 29,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 1237.18,
-            "orders": 22,
-            "cash_pct": 92.6,
-            "orders_pct": 75.9,
-            "delta": 16.7,
-            "avg": 56.24,
-            "top_wallet_pct": 50,
-            "odds": -22122
-          },
-          {
-            "name": "Under",
-            "cash": 99.26,
-            "orders": 7,
-            "cash_pct": 7.4,
-            "orders_pct": 24.1,
-            "delta": -16.7,
-            "avg": 14.18,
-            "top_wallet_pct": 83,
-            "odds": 22122
-          }
-        ]
-      }
-    ],
-    "Falcons vs. Browns - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Denzel Boston: Receptions O/U 2.5",
-        "condition_id": "0x0103344f7842166cc309a0ec024cc584ba000000000000000000000000000000",
-        "volume": 1112.49,
-        "trades": 21,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 1110.49,
-            "orders": 19,
-            "cash_pct": 99.8,
-            "orders_pct": 90.5,
-            "delta": 9.3,
-            "avg": 58.45,
-            "top_wallet_pct": 75,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 2.0,
-            "orders": 2,
-            "cash_pct": 0.2,
-            "orders_pct": 9.5,
-            "delta": -9.3,
-            "avg": 1.0,
-            "top_wallet_pct": 100,
-            "odds": null
-          }
-        ]
-      }
-    ],
-    "Saints vs. Panthers - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Tommy Tremble: Receptions O/U 2.5",
-        "condition_id": "0x01c31cfe0d2df4a00987cf217e16d979ef000000000000000000000000000000",
-        "volume": 1000.32,
-        "trades": 15,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 962.44,
-            "orders": 10,
-            "cash_pct": 96.2,
-            "orders_pct": 66.7,
-            "delta": 29.5,
-            "avg": 96.24,
-            "top_wallet_pct": 95,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 37.88,
-            "orders": 5,
-            "cash_pct": 3.8,
-            "orders_pct": 33.3,
-            "delta": -29.5,
-            "avg": 7.58,
-            "top_wallet_pct": 66,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
-    "Buccaneers vs. Ravens - Player Props": [
-      {
-        "kind": "Total",
-        "question": "Rashod Bateman: Receptions O/U 1.5",
-        "condition_id": "0x01c680e6dc7aaf2c327b586231138ff46a000000000000000000000000000000",
-        "volume": 1458.32,
-        "trades": 10,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 1444.94,
-            "orders": 9,
-            "cash_pct": 99.1,
-            "orders_pct": 90.0,
-            "delta": 9.1,
-            "avg": 160.55,
-            "top_wallet_pct": 88,
-            "odds": -100
-          },
-          {
-            "name": "Under",
-            "cash": 13.38,
-            "orders": 1,
-            "cash_pct": 0.9,
-            "orders_pct": 10.0,
-            "delta": -9.1,
-            "avg": 13.38,
-            "top_wallet_pct": 100,
-            "odds": -100
-          }
-        ]
-      }
-    ],
     "Chargers vs. Raiders": [
       {
         "kind": "Moneyline",
         "question": "Chargers vs. Raiders",
         "condition_id": "0x7e2307085b82b5bb0d4050099d38b07440814c692519165ecdd1cd0b11f6b14c",
-        "volume": 171671.26,
-        "trades": 357,
+        "volume": 291942.87,
+        "trades": 527,
         "sides": [
           {
             "name": "Chargers",
-            "cash": 72590.37,
-            "orders": 176,
-            "cash_pct": 42.3,
-            "orders_pct": 49.3,
-            "delta": -7.0,
-            "avg": 412.45,
-            "top_wallet_pct": 30,
-            "odds": -111
+            "cash": 170134.75,
+            "orders": 265,
+            "cash_pct": 58.3,
+            "orders_pct": 50.3,
+            "delta": 8.0,
+            "avg": 642.02,
+            "top_wallet_pct": 18,
+            "odds": -388
           },
           {
             "name": "Raiders",
-            "cash": 99080.89,
-            "orders": 181,
-            "cash_pct": 57.7,
-            "orders_pct": 50.7,
-            "delta": 7.0,
-            "avg": 547.41,
-            "top_wallet_pct": 36,
-            "odds": 111
+            "cash": 121808.12,
+            "orders": 262,
+            "cash_pct": 41.7,
+            "orders_pct": 49.7,
+            "delta": -8.0,
+            "avg": 464.92,
+            "top_wallet_pct": 30,
+            "odds": 388
           }
         ]
       },
@@ -905,30 +38,30 @@
         "kind": "Spread",
         "question": "Spread: Raiders (-3.5)",
         "condition_id": "0x7c9867567261ab48fd261d3536008328d88350945b920a614bc1d13eac3e8104",
-        "volume": 121121.42,
-        "trades": 260,
+        "volume": 122899.19,
+        "trades": 267,
         "sides": [
           {
             "name": "Raiders",
-            "cash": 89726.63,
-            "orders": 103,
-            "cash_pct": 74.1,
-            "orders_pct": 39.6,
-            "delta": 34.5,
-            "avg": 871.13,
+            "cash": 89740.98,
+            "orders": 104,
+            "cash_pct": 73.0,
+            "orders_pct": 39.0,
+            "delta": 34.1,
+            "avg": 862.89,
             "top_wallet_pct": 79,
-            "odds": 208
+            "odds": 669
           },
           {
             "name": "Chargers",
-            "cash": 31394.79,
-            "orders": 157,
-            "cash_pct": 25.9,
-            "orders_pct": 60.4,
-            "delta": -34.5,
-            "avg": 199.97,
-            "top_wallet_pct": 53,
-            "odds": -208
+            "cash": 33158.21,
+            "orders": 163,
+            "cash_pct": 27.0,
+            "orders_pct": 61.0,
+            "delta": -34.1,
+            "avg": 203.42,
+            "top_wallet_pct": 50,
+            "odds": -669
           }
         ]
       },
@@ -936,99 +69,583 @@
         "kind": "Total",
         "question": "Chargers vs. Raiders: O/U 44.5",
         "condition_id": "0x65b47864e9bec1676544d248bb150ade3ee04886ab57c19f5555a2210e42a50b",
-        "volume": 24582.15,
-        "trades": 64,
+        "volume": 24669.27,
+        "trades": 66,
         "sides": [
           {
             "name": "Over",
-            "cash": 13080.65,
-            "orders": 28,
-            "cash_pct": 53.2,
-            "orders_pct": 43.8,
-            "delta": 9.5,
-            "avg": 467.17,
+            "cash": 13166.52,
+            "orders": 29,
+            "cash_pct": 53.4,
+            "orders_pct": 43.9,
+            "delta": 9.4,
+            "avg": 454.02,
+            "top_wallet_pct": 66,
+            "odds": -456
+          },
+          {
+            "name": "Under",
+            "cash": 11502.75,
+            "orders": 37,
+            "cash_pct": 46.6,
+            "orders_pct": 56.1,
+            "delta": -9.4,
+            "avg": 310.89,
+            "top_wallet_pct": 72,
+            "odds": 456
+          }
+        ]
+      }
+    ],
+    "Chargers vs. Raiders - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Ladd McConkey: Receptions O/U 4.5",
+        "condition_id": "0x01e74c1feced8698492239b471dd26a647000000000000000000000000000000",
+        "volume": 360.0,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 360.0,
+            "orders": 2,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 180.0,
+            "top_wallet_pct": 99,
+            "odds": -153
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 153
+          }
+        ]
+      }
+    ],
+    "Giants vs. Seahawks": [
+      {
+        "kind": "Moneyline",
+        "question": "Giants vs. Seahawks",
+        "condition_id": "0x855c5e9891f1c69e993f50066613961b62df7383539c290e74c2fdcab7baaf0d",
+        "volume": 136308.89,
+        "trades": 420,
+        "sides": [
+          {
+            "name": "Giants",
+            "cash": 33137.86,
+            "orders": 196,
+            "cash_pct": 24.3,
+            "orders_pct": 46.7,
+            "delta": -22.4,
+            "avg": 169.07,
+            "top_wallet_pct": 44,
+            "odds": 471
+          },
+          {
+            "name": "Seahawks",
+            "cash": 103171.03,
+            "orders": 224,
+            "cash_pct": 75.7,
+            "orders_pct": 53.3,
+            "delta": 22.4,
+            "avg": 460.58,
+            "top_wallet_pct": 50,
+            "odds": -471
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Seahawks (-9.5)",
+        "condition_id": "0xbab9d571b55436c0c72933c32678abe7514d75a2a1a6a49b1b56826ff78ac850",
+        "volume": 129168.18,
+        "trades": 264,
+        "sides": [
+          {
+            "name": "Seahawks",
+            "cash": 58090.03,
+            "orders": 149,
+            "cash_pct": 45.0,
+            "orders_pct": 56.4,
+            "delta": -11.5,
+            "avg": 389.87,
+            "top_wallet_pct": 38,
+            "odds": -102
+          },
+          {
+            "name": "Giants",
+            "cash": 71078.15,
+            "orders": 115,
+            "cash_pct": 55.0,
+            "orders_pct": 43.6,
+            "delta": 11.5,
+            "avg": 618.07,
+            "top_wallet_pct": 80,
+            "odds": 102
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Giants vs. Seahawks: O/U 40.5",
+        "condition_id": "0xc283958caa506326704da78ad644f24487af1c13c89d3471035ad17414c41285",
+        "volume": 37066.92,
+        "trades": 248,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 17809.88,
+            "orders": 184,
+            "cash_pct": 48.0,
+            "orders_pct": 74.2,
+            "delta": -26.1,
+            "avg": 96.79,
+            "top_wallet_pct": 40,
+            "odds": -264
+          },
+          {
+            "name": "Under",
+            "cash": 19257.04,
+            "orders": 64,
+            "cash_pct": 52.0,
+            "orders_pct": 25.8,
+            "delta": 26.1,
+            "avg": 300.89,
+            "top_wallet_pct": 31,
+            "odds": 264
+          }
+        ]
+      }
+    ],
+    "Rams vs. 49ers": [
+      {
+        "kind": "Moneyline",
+        "question": "Rams vs. 49ers",
+        "condition_id": "0x7fdac51f6fe44fd5970de14a00b3af0a333ebb875cfc6d7d76cc9e36cd074769",
+        "volume": 258968.45,
+        "trades": 633,
+        "sides": [
+          {
+            "name": "Rams",
+            "cash": 114834.09,
+            "orders": 263,
+            "cash_pct": 44.3,
+            "orders_pct": 41.5,
+            "delta": 2.8,
+            "avg": 436.63,
+            "top_wallet_pct": 34,
+            "odds": 264
+          },
+          {
+            "name": "49ers",
+            "cash": 144134.36,
+            "orders": 370,
+            "cash_pct": 55.7,
+            "orders_pct": 58.5,
+            "delta": -2.8,
+            "avg": 389.55,
+            "top_wallet_pct": 30,
+            "odds": -264
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: 49ers (-5.5)",
+        "condition_id": "0x73373f443040b6b2d4ae174930bedf215a1235a3a0eafdd153700e1500248909",
+        "volume": 139606.13,
+        "trades": 357,
+        "sides": [
+          {
+            "name": "49ers",
+            "cash": 31820.08,
+            "orders": 209,
+            "cash_pct": 22.8,
+            "orders_pct": 58.5,
+            "delta": -35.8,
+            "avg": 152.25,
+            "top_wallet_pct": 23,
+            "odds": 106
+          },
+          {
+            "name": "Rams",
+            "cash": 107786.05,
+            "orders": 148,
+            "cash_pct": 77.2,
+            "orders_pct": 41.5,
+            "delta": 35.8,
+            "avg": 728.28,
+            "top_wallet_pct": 72,
+            "odds": -106
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Rams vs. 49ers: O/U 46.5",
+        "condition_id": "0xfa5576e183a05e651c9575a21c6af0b07a2eb774d3e1c0e8189ee2816e63da23",
+        "volume": 84755.18,
+        "trades": 195,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 35831.44,
+            "orders": 111,
+            "cash_pct": 42.3,
+            "orders_pct": 56.9,
+            "delta": -14.6,
+            "avg": 322.81,
+            "top_wallet_pct": 58,
+            "odds": -199
+          },
+          {
+            "name": "Under",
+            "cash": 48923.74,
+            "orders": 84,
+            "cash_pct": 57.7,
+            "orders_pct": 43.1,
+            "delta": 14.6,
+            "avg": 582.43,
             "top_wallet_pct": 67,
+            "odds": 199
+          }
+        ]
+      }
+    ],
+    "Rams vs. 49ers - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Christian McCaffrey: Receptions O/U 3.5",
+        "condition_id": "0x01d9dc6d51f8e6e775d51a6d4bc2acb2c4000000000000000000000000000000",
+        "volume": 542.5,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 542.5,
+            "orders": 2,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 271.25,
+            "top_wallet_pct": 82,
+            "odds": 147
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -147
+          }
+        ]
+      }
+    ],
+    "Giants vs. Seahawks - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Jaxon Smith-Njigba: Receiving Yards O/U 79.5",
+        "condition_id": "0x01152a575adfd132059e5a97c9614a6213000000000000000000000000000000",
+        "volume": 500.0,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 500.0,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 500.0,
+            "top_wallet_pct": 100,
+            "odds": -100
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -100
+          }
+        ]
+      }
+    ],
+    "Bills vs. Packers": [
+      {
+        "kind": "Moneyline",
+        "question": "Bills vs. Packers",
+        "condition_id": "0x1a0f78871f68ffdc6f656cac9d20d897d2167f5dea3778141c37e4a3a1d30f4b",
+        "volume": 10203.33,
+        "trades": 203,
+        "sides": [
+          {
+            "name": "Bills",
+            "cash": 6814.97,
+            "orders": 118,
+            "cash_pct": 66.8,
+            "orders_pct": 58.1,
+            "delta": 8.7,
+            "avg": 57.75,
+            "top_wallet_pct": 19,
+            "odds": -135
+          },
+          {
+            "name": "Packers",
+            "cash": 3388.36,
+            "orders": 85,
+            "cash_pct": 33.2,
+            "orders_pct": 41.9,
+            "delta": -8.7,
+            "avg": 39.86,
+            "top_wallet_pct": 61,
+            "odds": 135
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Bills (-2.5)",
+        "condition_id": "0x7fe23a38b1e315ec1c7a9a014e020d8932d242c654d7c860a1b0537791c3403a",
+        "volume": 13881.01,
+        "trades": 114,
+        "sides": [
+          {
+            "name": "Bills",
+            "cash": 10176.62,
+            "orders": 77,
+            "cash_pct": 73.3,
+            "orders_pct": 67.5,
+            "delta": 5.8,
+            "avg": 132.16,
+            "top_wallet_pct": 33,
+            "odds": -111
+          },
+          {
+            "name": "Packers",
+            "cash": 3704.39,
+            "orders": 37,
+            "cash_pct": 26.7,
+            "orders_pct": 32.5,
+            "delta": -5.8,
+            "avg": 100.12,
+            "top_wallet_pct": 70,
+            "odds": 111
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Bills vs. Packers: O/U 50.5",
+        "condition_id": "0x21e918276fb493517e59013934bc386049c163b4fbce875161a4e9d00b3cfa6d",
+        "volume": 17276.06,
+        "trades": 54,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 17049.22,
+            "orders": 39,
+            "cash_pct": 98.7,
+            "orders_pct": 72.2,
+            "delta": 26.5,
+            "avg": 437.16,
+            "top_wallet_pct": 31,
             "odds": -115
           },
           {
             "name": "Under",
-            "cash": 11501.5,
-            "orders": 36,
-            "cash_pct": 46.8,
-            "orders_pct": 56.2,
-            "delta": -9.5,
-            "avg": 319.49,
-            "top_wallet_pct": 72,
+            "cash": 226.84,
+            "orders": 15,
+            "cash_pct": 1.3,
+            "orders_pct": 27.8,
+            "delta": -26.5,
+            "avg": 15.12,
+            "top_wallet_pct": 22,
             "odds": 115
+          }
+        ]
+      }
+    ],
+    "Bills vs. Packers - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Josh Allen: Rushing Yards O/U 39.5",
+        "condition_id": "0x01a14ae2c8c210f74fad4a9c089a6002f9000000000000000000000000000000",
+        "volume": 1085.54,
+        "trades": 13,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 711.38,
+            "orders": 10,
+            "cash_pct": 65.5,
+            "orders_pct": 76.9,
+            "delta": -11.4,
+            "avg": 71.14,
+            "top_wallet_pct": 56,
+            "odds": 426
+          },
+          {
+            "name": "Under",
+            "cash": 374.16,
+            "orders": 3,
+            "cash_pct": 34.5,
+            "orders_pct": 23.1,
+            "delta": 11.4,
+            "avg": 124.72,
+            "top_wallet_pct": 88,
+            "odds": -426
+          }
+        ]
+      }
+    ],
+    "Steelers vs. Jaguars": [
+      {
+        "kind": "Moneyline",
+        "question": "Steelers vs. Jaguars",
+        "condition_id": "0x49168bd0c3145638acec523f2c88d10e5ea64b6b07fcabb03ad75aa21da2632a",
+        "volume": 3039.79,
+        "trades": 77,
+        "sides": [
+          {
+            "name": "Steelers",
+            "cash": 759.02,
+            "orders": 35,
+            "cash_pct": 25.0,
+            "orders_pct": 45.5,
+            "delta": -20.5,
+            "avg": 21.69,
+            "top_wallet_pct": 33,
+            "odds": 264
+          },
+          {
+            "name": "Jaguars",
+            "cash": 2280.77,
+            "orders": 42,
+            "cash_pct": 75.0,
+            "orders_pct": 54.5,
+            "delta": 20.5,
+            "avg": 54.3,
+            "top_wallet_pct": 35,
+            "odds": -264
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Jaguars (-6.5)",
+        "condition_id": "0x18460af25c8fb4d28334bc2bc790e8ce7297f8b17887867b41762af950d627fe",
+        "volume": 5422.6,
+        "trades": 107,
+        "sides": [
+          {
+            "name": "Jaguars",
+            "cash": 3782.33,
+            "orders": 84,
+            "cash_pct": 69.8,
+            "orders_pct": 78.5,
+            "delta": -8.8,
+            "avg": 45.03,
+            "top_wallet_pct": 49,
+            "odds": -102
+          },
+          {
+            "name": "Steelers",
+            "cash": 1640.27,
+            "orders": 23,
+            "cash_pct": 30.2,
+            "orders_pct": 21.5,
+            "delta": 8.8,
+            "avg": 71.32,
+            "top_wallet_pct": 31,
+            "odds": 102
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Steelers vs. Jaguars: O/U 40.5",
+        "condition_id": "0x9a8334049d6ad8b243c54a396c3fbaa85cb4e45ea304c4c446333533b3ed3a22",
+        "volume": 9661.29,
+        "trades": 83,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 3146.3,
+            "orders": 72,
+            "cash_pct": 32.6,
+            "orders_pct": 86.7,
+            "delta": -54.2,
+            "avg": 43.7,
+            "top_wallet_pct": 66,
+            "odds": 147
+          },
+          {
+            "name": "Under",
+            "cash": 6514.99,
+            "orders": 11,
+            "cash_pct": 67.4,
+            "orders_pct": 13.3,
+            "delta": 54.2,
+            "avg": 592.27,
+            "top_wallet_pct": 86,
+            "odds": -147
           }
         ]
       }
     ]
   },
   "meta": {
-    "Buccaneers vs. Ravens": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-tb-bal-2026-12-13"
-    },
-    "Saints vs. Panthers": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-no-car-2026-12-13"
-    },
-    "Bears vs. Dolphins": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-chi-mia-2026-12-13"
-    },
-    "Broncos vs. Jets": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-den-nyj-2026-12-13"
-    },
-    "Texans vs. Commanders": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-hou-was-2026-12-13"
-    },
-    "Chiefs vs. Bengals": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-kc-cin-2026-12-13"
-    },
-    "Chiefs vs. Bengals - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-kc-cin-2026-12-13-player-props"
-    },
-    "Texans vs. Commanders - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-hou-was-2026-12-13-player-props"
-    },
-    "Colts vs. Eagles - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-ind-phi-2026-12-13-player-props"
-    },
-    "Broncos vs. Jets - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-den-nyj-2026-12-13-player-props"
-    },
-    "Bears vs. Dolphins - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-chi-mia-2026-12-13-player-props"
-    },
-    "Titans vs. Lions - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-ten-det-2026-12-13-player-props"
-    },
-    "Falcons vs. Browns - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-atl-cle-2026-12-13-player-props"
-    },
-    "Saints vs. Panthers - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-no-car-2026-12-13-player-props"
-    },
-    "Buccaneers vs. Ravens - Player Props": {
-      "start": "2026-12-13T18:00:00+00:00",
-      "slug": "nfl-tb-bal-2026-12-13-player-props"
-    },
     "Chargers vs. Raiders": {
       "start": "2026-12-13T21:05:00+00:00",
       "slug": "nfl-lac-lv-2026-12-13"
+    },
+    "Chargers vs. Raiders - Player Props": {
+      "start": "2026-12-13T21:05:00+00:00",
+      "slug": "nfl-lac-lv-2026-12-13-player-props"
+    },
+    "Giants vs. Seahawks": {
+      "start": "2026-12-13T21:25:00+00:00",
+      "slug": "nfl-nyg-sea-2026-12-13"
+    },
+    "Rams vs. 49ers": {
+      "start": "2026-12-13T21:25:00+00:00",
+      "slug": "nfl-la-sf-2026-12-13"
+    },
+    "Rams vs. 49ers - Player Props": {
+      "start": "2026-12-13T21:25:00+00:00",
+      "slug": "nfl-la-sf-2026-12-13-player-props"
+    },
+    "Giants vs. Seahawks - Player Props": {
+      "start": "2026-12-13T21:25:00+00:00",
+      "slug": "nfl-nyg-sea-2026-12-13-player-props"
+    },
+    "Bills vs. Packers": {
+      "start": "2026-12-14T01:20:00+00:00",
+      "slug": "nfl-buf-gb-2026-12-14"
+    },
+    "Bills vs. Packers - Player Props": {
+      "start": "2026-12-14T01:20:00+00:00",
+      "slug": "nfl-buf-gb-2026-12-14-player-props"
+    },
+    "Steelers vs. Jaguars": {
+      "start": "2026-12-15T01:15:00+00:00",
+      "slug": "nfl-pit-jax-2026-12-15"
     }
   }
 }
