@@ -20,14 +20,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-14T01:30:27.743192-05:00",
+      "t": "2026-12-14T03:00:29.869605-05:00",
       "line": 8.5,
-      "price": -118,
+      "price": -122,
       "book": "fanduel",
       "pin_line": 7.5,
-      "pin_over": -153,
-      "pin_under": 115,
-      "edge": 0.0104,
+      "pin_over": -147,
+      "pin_under": 111,
+      "edge": 0.0107,
       "stale": 5,
       "n_books": 5
     },
@@ -82,6 +82,15 @@
         "pin_line": 7.5,
         "pin_over": -153,
         "pin_under": 115,
+        "book_line": 8.5,
+        "book_over": -108,
+        "book_under": -122
+      },
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
+        "pin_line": 7.5,
+        "pin_over": -147,
+        "pin_under": 111,
         "book_line": 8.5,
         "book_over": -108,
         "book_under": -122
@@ -192,6 +201,15 @@
         "book_line": 5.5,
         "book_over": 102,
         "book_under": -137
+      },
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
+        "pin_line": 4.5,
+        "pin_over": -131,
+        "pin_under": -101,
+        "book_line": 5.5,
+        "book_over": 102,
+        "book_under": -137
       }
     ],
     "result": null,
@@ -236,7 +254,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-14T02:30:27.193900-05:00",
+      "t": "2026-12-14T03:00:29.869605-05:00",
       "line": 8.5,
       "price": -108,
       "book": "draftkings",
@@ -259,6 +277,15 @@
       },
       {
         "t": "2026-12-14T02:30:27.193900-05:00",
+        "pin_line": 7.5,
+        "pin_over": -130,
+        "pin_under": -102,
+        "book_line": 8.5,
+        "book_over": -118,
+        "book_under": -108
+      },
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
         "pin_line": 7.5,
         "pin_over": -130,
         "pin_under": -102,
@@ -307,7 +334,7 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2026-12-14T02:30:27.193900-05:00",
+      "t": "2026-12-14T03:00:29.869605-05:00",
       "line": 172.5,
       "price": -115,
       "book": "betrivers",
@@ -321,6 +348,15 @@
     "checks": [
       {
         "t": "2026-12-14T02:30:27.193900-05:00",
+        "pin_line": 182.5,
+        "pin_over": -105,
+        "pin_under": -115,
+        "book_line": 172.5,
+        "book_over": -115,
+        "book_under": -115
+      },
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
         "pin_line": 182.5,
         "pin_over": -105,
         "pin_under": -115,
@@ -392,6 +428,15 @@
         "book_line": 15.5,
         "book_over": -107,
         "book_under": -119
+      },
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
+        "pin_line": 14.5,
+        "pin_over": -129,
+        "pin_under": -103,
+        "book_line": 15.5,
+        "book_over": -107,
+        "book_under": -119
       }
     ],
     "result": null,
@@ -409,6 +454,68 @@
       "total": 213.5,
       "total_over": -113,
       "total_under": -101
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-14|NBA|prop|Philadelphia 76ers @ Orlando Magic|Goga Bitadze|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Philadelphia 76ers @ Orlando Magic",
+    "who": "Goga Bitadze",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-15T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-14T03:00:29.869605-05:00",
+      "line": 8.5,
+      "price": -128,
+      "book": "fanduel",
+      "pin_line": 7.5,
+      "pin_over": -126,
+      "pin_under": -105,
+      "edge": 0.0114,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-14T03:00:29.869605-05:00",
+      "line": 8.5,
+      "price": -128,
+      "book": "fanduel",
+      "pin_line": 7.5,
+      "pin_over": -126,
+      "pin_under": -105,
+      "edge": 0.0114,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-14T03:00:29.869605-05:00",
+        "pin_line": 7.5,
+        "pin_over": -126,
+        "pin_under": -105,
+        "book_line": 8.5,
+        "book_over": -104,
+        "book_under": -128
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Orlando Magic",
+      "opp": "Philadelphia 76ers",
+      "scope": "team",
+      "shift": 0.26,
+      "tag": "neutral",
+      "win_prob": 0.461,
+      "fav": "Philadelphia 76ers",
+      "fav_win_prob": 0.539,
+      "fav_spread": -2.0,
+      "blowout": false,
+      "total": 210.5,
+      "total_over": -107,
+      "total_under": -107
     },
     "tier": "A",
     "tier_why": []
