@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "snapshot_at": "2026-12-14T01:49:51.896345-05:00",
-  "n_picks": 3,
+  "snapshot_at": "2026-12-14T03:52:14.233305-05:00",
+  "n_picks": 4,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 3,
+    "n_total": 4,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -55,9 +55,9 @@
           -410
         ]
       ],
-      "n_appearances": 2,
+      "n_appearances": 3,
       "first_seen_at": "2026-12-14T00:59:06.171590-05:00",
-      "last_seen_at": "2026-12-14T01:49:51.896301-05:00",
+      "last_seen_at": "2026-12-14T03:52:14.233262-05:00",
       "scan_history": [
         {
           "t": "2026-12-14T00:59:06.171590-05:00",
@@ -67,6 +67,12 @@
         },
         {
           "t": "2026-12-14T01:49:51.896301-05:00",
+          "tp": 78.93,
+          "ev": 7.29,
+          "price": -340
+        },
+        {
+          "t": "2026-12-14T03:52:14.233262-05:00",
           "tp": 78.93,
           "ev": 7.29,
           "price": -340
@@ -88,27 +94,27 @@
       "side": "Away",
       "point": 1.5,
       "best_book": "draftkings",
-      "best_price": -340,
-      "true_prob_pct": 78.38,
-      "ev_per_100": 4.85,
+      "best_price": -330,
+      "true_prob_pct": 78.21,
+      "ev_per_100": 6.32,
       "n_books": 3,
       "all_prices": [
         [
           "draftkings",
-          -340
+          -330
         ],
         [
           "pinnacle",
-          -360
+          -361
         ],
         [
           "bovada",
           -390
         ]
       ],
-      "n_appearances": 2,
+      "n_appearances": 3,
       "first_seen_at": "2026-12-14T00:59:06.171590-05:00",
-      "last_seen_at": "2026-12-14T01:49:51.896301-05:00",
+      "last_seen_at": "2026-12-14T03:52:14.233262-05:00",
       "scan_history": [
         {
           "t": "2026-12-14T00:59:06.171590-05:00",
@@ -121,6 +127,12 @@
           "tp": 78.38,
           "ev": 4.85,
           "price": -340
+        },
+        {
+          "t": "2026-12-14T03:52:14.233262-05:00",
+          "tp": 78.21,
+          "ev": 6.32,
+          "price": -330
         }
       ]
     },
@@ -139,33 +151,84 @@
       "side": "Away",
       "point": 2.5,
       "best_book": "pinnacle",
-      "best_price": -312,
-      "true_prob_pct": 76.58,
-      "ev_per_100": 3.52,
+      "best_price": -310,
+      "true_prob_pct": 76.37,
+      "ev_per_100": 3.1,
       "n_books": 3,
       "all_prices": [
         [
           "pinnacle",
-          -312
+          -310
+        ],
+        [
+          "draftkings",
+          -330
         ],
         [
           "bovada",
           -330
-        ],
-        [
-          "draftkings",
-          -340
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-14T00:59:06.171590-05:00",
-      "last_seen_at": "2026-12-14T00:59:06.171590-05:00",
+      "last_seen_at": "2026-12-14T03:52:14.233262-05:00",
       "scan_history": [
         {
           "t": "2026-12-14T00:59:06.171590-05:00",
           "tp": 76.58,
           "ev": 3.52,
           "price": -312
+        },
+        {
+          "t": "2026-12-14T03:52:14.233262-05:00",
+          "tp": 76.37,
+          "ev": 3.1,
+          "price": -310
+        }
+      ]
+    },
+    {
+      "event_id": "c7ed911153c1c0493da9e34be3a3e19e",
+      "game": "Oilers @ Canadiens",
+      "away_team": "Edmonton Oilers",
+      "home_team": "Montr\u00e9al Canadiens",
+      "first_pitch": "2026-12-15T00:40:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Montr\u00e9al Canadiens +1.5",
+      "player": "Montr\u00e9al Canadiens",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -290,
+      "true_prob_pct": 75.2,
+      "ev_per_100": 3.3,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -290
+        ],
+        [
+          "pinnacle",
+          -301
+        ],
+        [
+          "bovada",
+          -320
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-14T03:52:14.233262-05:00",
+      "last_seen_at": "2026-12-14T03:52:14.233262-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-14T03:52:14.233262-05:00",
+          "tp": 75.2,
+          "ev": 3.3,
+          "price": -290
         }
       ]
     }
