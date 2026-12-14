@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-14T16:02:09.938005-05:00",
+  "captured_at": "2026-12-14T16:31:38.972745-05:00",
   "sport": "CFB",
   "games": {
     "Kennesaw State vs. Tulsa": [
@@ -7,28 +7,28 @@
         "kind": "Moneyline",
         "question": "Kennesaw State vs. Tulsa: 2Q Moneyline",
         "condition_id": "0x01847ba4c0785f4b8f686d53dae4d86dd5000000000000000000000000000000",
-        "volume": 582.6,
-        "trades": 6,
+        "volume": 816.6,
+        "trades": 8,
         "sides": [
           {
             "name": "Kennesaw State",
-            "cash": 291.6,
-            "orders": 3,
+            "cash": 409.2,
+            "orders": 4,
             "cash_pct": 50.1,
             "orders_pct": 50.0,
             "delta": 0.1,
-            "avg": 97.2,
+            "avg": 102.3,
             "top_wallet_pct": 100,
             "odds": -100
           },
           {
             "name": "Tulsa",
-            "cash": 291.0,
-            "orders": 3,
+            "cash": 407.4,
+            "orders": 4,
             "cash_pct": 49.9,
             "orders_pct": 50.0,
             "delta": -0.1,
-            "avg": 97.0,
+            "avg": 101.85,
             "top_wallet_pct": 100,
             "odds": -100
           }
@@ -36,32 +36,63 @@
       },
       {
         "kind": "Spread",
-        "question": "Spread: Tulsa (-7.5)",
-        "condition_id": "0x018e3e4469de742eb7020644f2c3e3f704000000000000000000000000000000",
-        "volume": 38.44,
-        "trades": 3,
+        "question": "Spread: Tulsa (-6.5)",
+        "condition_id": "0x01f525e9b17f36d756fb9445f1a61b6368000000000000000000000000000000",
+        "volume": 218.57,
+        "trades": 6,
         "sides": [
           {
             "name": "Tulsa",
-            "cash": 11.44,
+            "cash": 36.52,
             "orders": 2,
-            "cash_pct": 29.8,
-            "orders_pct": 66.7,
-            "delta": -36.9,
-            "avg": 5.72,
-            "top_wallet_pct": 83,
-            "odds": 144
+            "cash_pct": 16.7,
+            "orders_pct": 33.3,
+            "delta": -16.6,
+            "avg": 18.26,
+            "top_wallet_pct": 100,
+            "odds": 120
           },
           {
             "name": "Kennesaw State",
-            "cash": 27.0,
+            "cash": 182.05,
+            "orders": 4,
+            "cash_pct": 83.3,
+            "orders_pct": 66.7,
+            "delta": 16.6,
+            "avg": 45.51,
+            "top_wallet_pct": 82,
+            "odds": -120
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Kennesaw State vs. Tulsa: O/U 53.5",
+        "condition_id": "0x0174e444c324db061a7f1691f94516025b000000000000000000000000000000",
+        "volume": 53.33,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 104
+          },
+          {
+            "name": "Under",
+            "cash": 53.33,
             "orders": 1,
-            "cash_pct": 70.2,
-            "orders_pct": 33.3,
-            "delta": 36.9,
-            "avg": 27.0,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 53.33,
             "top_wallet_pct": 100,
-            "odds": -144
+            "odds": -104
           }
         ]
       }
