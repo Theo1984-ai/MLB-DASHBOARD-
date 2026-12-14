@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-14T09:01:20.467285-05:00",
+  "captured_at": "2026-12-14T09:31:39.877917-05:00",
   "sport": "NFL",
   "games": {
     "Steelers vs. Jaguars": [
@@ -7,30 +7,30 @@
         "kind": "Moneyline",
         "question": "Steelers vs. Jaguars",
         "condition_id": "0x49168bd0c3145638acec523f2c88d10e5ea64b6b07fcabb03ad75aa21da2632a",
-        "volume": 12112.21,
-        "trades": 292,
+        "volume": 12447.39,
+        "trades": 309,
         "sides": [
           {
             "name": "Steelers",
-            "cash": 5899.63,
-            "orders": 110,
-            "cash_pct": 48.7,
-            "orders_pct": 37.7,
-            "delta": 11.0,
-            "avg": 53.63,
+            "cash": 6110.11,
+            "orders": 123,
+            "cash_pct": 49.1,
+            "orders_pct": 39.8,
+            "delta": 9.3,
+            "avg": 49.68,
             "top_wallet_pct": 27,
-            "odds": 251
+            "odds": 239
           },
           {
             "name": "Jaguars",
-            "cash": 6212.58,
-            "orders": 182,
-            "cash_pct": 51.3,
-            "orders_pct": 62.3,
-            "delta": -11.0,
-            "avg": 34.14,
-            "top_wallet_pct": 35,
-            "odds": -251
+            "cash": 6337.28,
+            "orders": 186,
+            "cash_pct": 50.9,
+            "orders_pct": 60.2,
+            "delta": -9.3,
+            "avg": 34.07,
+            "top_wallet_pct": 34,
+            "odds": -239
           }
         ]
       },
@@ -38,29 +38,29 @@
         "kind": "Spread",
         "question": "Spread: Jaguars (-6.5)",
         "condition_id": "0x18460af25c8fb4d28334bc2bc790e8ce7297f8b17887867b41762af950d627fe",
-        "volume": 39535.68,
-        "trades": 196,
+        "volume": 39826.03,
+        "trades": 201,
         "sides": [
           {
             "name": "Jaguars",
             "cash": 8605.89,
             "orders": 133,
-            "cash_pct": 21.8,
-            "orders_pct": 67.9,
-            "delta": -46.1,
+            "cash_pct": 21.6,
+            "orders_pct": 66.2,
+            "delta": -44.6,
             "avg": 64.71,
             "top_wallet_pct": 75,
             "odds": 111
           },
           {
             "name": "Steelers",
-            "cash": 30929.79,
-            "orders": 63,
-            "cash_pct": 78.2,
-            "orders_pct": 32.1,
-            "delta": 46.1,
-            "avg": 490.95,
-            "top_wallet_pct": 55,
+            "cash": 31220.14,
+            "orders": 68,
+            "cash_pct": 78.4,
+            "orders_pct": 33.8,
+            "delta": 44.6,
+            "avg": 459.12,
+            "top_wallet_pct": 54,
             "odds": -111
           }
         ]
@@ -96,12 +96,49 @@
           }
         ]
       }
+    ],
+    "Steelers vs. Jaguars - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Pat Freiermuth: Receptions O/U 1.5",
+        "condition_id": "0x019a04c5b610330b4ef42cf989662ea743000000000000000000000000000000",
+        "volume": 1.48,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 1.48,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 1.48,
+            "top_wallet_pct": 100,
+            "odds": 163
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -163
+          }
+        ]
+      }
     ]
   },
   "meta": {
     "Steelers vs. Jaguars": {
       "start": "2026-12-15T01:15:00+00:00",
       "slug": "nfl-pit-jax-2026-12-15"
+    },
+    "Steelers vs. Jaguars - Player Props": {
+      "start": "2026-12-15T01:15:00+00:00",
+      "slug": "nfl-pit-jax-2026-12-15-player-props"
     }
   }
 }
