@@ -67,6 +67,15 @@
         "book_line": 8.5,
         "book_over": -112,
         "book_under": -118
+      },
+      {
+        "t": "2026-12-14T02:00:25.625808-05:00",
+        "pin_line": 7.5,
+        "pin_over": -153,
+        "pin_under": 115,
+        "book_line": 8.5,
+        "book_over": -110,
+        "book_under": -120
       }
     ],
     "result": null,
@@ -156,6 +165,15 @@
         "book_line": 5.5,
         "book_over": 102,
         "book_under": -137
+      },
+      {
+        "t": "2026-12-14T02:00:25.625808-05:00",
+        "pin_line": 4.5,
+        "pin_over": -131,
+        "pin_under": -101,
+        "book_line": 5.5,
+        "book_over": 102,
+        "book_under": -137
       }
     ],
     "result": null,
@@ -178,5 +196,67 @@
     "tier_why": [
       "Pinnacle's price leans against this side"
     ]
+  },
+  "2026-12-14|NBA|prop|Washington Wizards @ Boston Celtics|Alex Sarr|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Washington Wizards @ Boston Celtics",
+    "who": "Alex Sarr",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-15T00:40:00Z",
+    "first_seen": {
+      "t": "2026-12-14T02:00:25.625808-05:00",
+      "line": 8.5,
+      "price": -108,
+      "book": "draftkings",
+      "pin_line": 7.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0467,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-14T02:00:25.625808-05:00",
+      "line": 8.5,
+      "price": -108,
+      "book": "draftkings",
+      "pin_line": 7.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0467,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-14T02:00:25.625808-05:00",
+        "pin_line": 7.5,
+        "pin_over": -130,
+        "pin_under": -102,
+        "book_line": 8.5,
+        "book_over": -118,
+        "book_under": -108
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Washington Wizards",
+      "opp": "Boston Celtics",
+      "scope": "team",
+      "shift": null,
+      "tag": "n/a",
+      "win_prob": 0.216,
+      "fav": "Boston Celtics",
+      "fav_win_prob": 0.784,
+      "fav_spread": -10.5,
+      "blowout": true,
+      "total": 213.5,
+      "total_over": -113,
+      "total_under": -101
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
