@@ -7523,6 +7523,15 @@
         "book_line": 41.5,
         "book_over": -114,
         "book_under": -114
+      },
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
+        "pin_line": 41.5,
+        "pin_over": -110,
+        "pin_under": -110,
+        "book_line": 41.5,
+        "book_over": -114,
+        "book_under": -114
       }
     ],
     "result": null,
@@ -13012,6 +13021,15 @@
       },
       {
         "t": "2026-12-13T19:00:27.481406-05:00",
+        "pin_line": 15.5,
+        "pin_over": -110,
+        "pin_under": -110,
+        "book_line": 14.5,
+        "book_over": -115,
+        "book_under": -109
+      },
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
         "pin_line": 15.5,
         "pin_over": -110,
         "pin_under": -110,
@@ -27545,6 +27563,15 @@
         "book_line": 38.5,
         "book_over": -118,
         "book_under": -113
+      },
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
+        "pin_line": 35.5,
+        "pin_over": -106,
+        "pin_under": -114,
+        "book_line": 38.5,
+        "book_over": -118,
+        "book_under": -113
       }
     ],
     "result": null,
@@ -27655,6 +27682,15 @@
         "book_line": 268.5,
         "book_over": -115,
         "book_under": -115
+      },
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
+        "pin_line": 269.5,
+        "pin_over": -110,
+        "pin_under": -110,
+        "book_line": 268.5,
+        "book_over": -117,
+        "book_under": -114
       }
     ],
     "result": null,
@@ -27988,6 +28024,137 @@
     "tier": "B",
     "tier_why": [
       "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-13|NFL|prop|Buffalo Bills @ Green Bay Packers|Josh Jacobs|rush_yds|UNDER": {
+    "sport": "NFL",
+    "kind": "prop",
+    "game": "Buffalo Bills @ Green Bay Packers",
+    "who": "Josh Jacobs",
+    "market": "rush_yds",
+    "bet": "UNDER",
+    "commence_time": "2026-12-14T01:20:00Z",
+    "first_seen": {
+      "t": "2026-12-13T19:30:30.876889-05:00",
+      "line": 56.5,
+      "price": -113,
+      "book": "betrivers",
+      "pin_line": 52.5,
+      "pin_over": -110,
+      "pin_under": -110,
+      "edge": 0.0292,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-13T19:30:30.876889-05:00",
+      "line": 56.5,
+      "price": -113,
+      "book": "betrivers",
+      "pin_line": 52.5,
+      "pin_over": -110,
+      "pin_under": -110,
+      "edge": 0.0292,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
+        "pin_line": 52.5,
+        "pin_over": -110,
+        "pin_under": -110,
+        "book_line": 56.5,
+        "book_over": -118,
+        "book_under": -113
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Green Bay Packers",
+      "opp": "Buffalo Bills",
+      "scope": "team",
+      "shift": 0.56,
+      "tag": "neutral",
+      "win_prob": 0.417,
+      "fav": "Buffalo Bills",
+      "fav_win_prob": 0.583,
+      "fav_spread": -2.5,
+      "blowout": false,
+      "total": 51.5,
+      "total_over": -109,
+      "total_under": -103
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle",
+      "football yardage prop"
+    ]
+  },
+  "2026-12-13|NFL|prop|Buffalo Bills @ Green Bay Packers|Josh Allen|rush_yds|UNDER": {
+    "sport": "NFL",
+    "kind": "prop",
+    "game": "Buffalo Bills @ Green Bay Packers",
+    "who": "Josh Allen",
+    "market": "rush_yds",
+    "bet": "UNDER",
+    "commence_time": "2026-12-14T01:20:00Z",
+    "first_seen": {
+      "t": "2026-12-13T19:30:30.876889-05:00",
+      "line": 33.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 31.5,
+      "pin_over": -105,
+      "pin_under": -115,
+      "edge": 0.0288,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-13T19:30:30.876889-05:00",
+      "line": 33.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 31.5,
+      "pin_over": -105,
+      "pin_under": -115,
+      "edge": 0.0288,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-13T19:30:30.876889-05:00",
+        "pin_line": 31.5,
+        "pin_over": -105,
+        "pin_under": -115,
+        "book_line": 33.5,
+        "book_over": -112,
+        "book_under": -112
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Buffalo Bills",
+      "opp": "Green Bay Packers",
+      "scope": "team",
+      "shift": 0.75,
+      "tag": "conflicts",
+      "win_prob": 0.583,
+      "fav": "Buffalo Bills",
+      "fav_win_prob": 0.583,
+      "fav_spread": -2.5,
+      "blowout": false,
+      "total": 51.5,
+      "total_over": -109,
+      "total_under": -103
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "football yardage prop"
     ]
   }
 }
