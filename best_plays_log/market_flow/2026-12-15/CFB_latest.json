@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-15T00:02:17.989302-05:00",
+  "captured_at": "2026-12-15T00:31:25.597434-05:00",
   "sport": "CFB",
   "games": {
     "Kennesaw State vs. Tulsa": [
@@ -133,17 +133,17 @@
         "kind": "Spread",
         "question": "Spread: North Texas (-13.5)",
         "condition_id": "0x0176c74ad22270f2b832eb462cbe1ec551000000000000000000000000000000",
-        "volume": 1858.07,
-        "trades": 4,
+        "volume": 2193.57,
+        "trades": 8,
         "sides": [
           {
             "name": "North Texas",
-            "cash": 1842.5,
-            "orders": 2,
-            "cash_pct": 99.2,
-            "orders_pct": 50.0,
-            "delta": 49.2,
-            "avg": 921.25,
+            "cash": 2178.0,
+            "orders": 6,
+            "cash_pct": 99.3,
+            "orders_pct": 75.0,
+            "delta": 24.3,
+            "avg": 363.0,
             "top_wallet_pct": 100,
             "odds": 102
           },
@@ -151,12 +151,43 @@
             "name": "Buffalo",
             "cash": 15.57,
             "orders": 2,
-            "cash_pct": 0.8,
-            "orders_pct": 50.0,
-            "delta": -49.2,
+            "cash_pct": 0.7,
+            "orders_pct": 25.0,
+            "delta": -24.3,
             "avg": 7.78,
             "top_wallet_pct": 88,
             "odds": -102
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "North Texas vs. Buffalo: O/U 52.5",
+        "condition_id": "0x01041f9cb8a7613457c251abdc24be146f000000000000000000000000000000",
+        "volume": 257.33,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 109.31,
+            "orders": 1,
+            "cash_pct": 42.5,
+            "orders_pct": 25.0,
+            "delta": 17.5,
+            "avg": 109.31,
+            "top_wallet_pct": 100,
+            "odds": -170
+          },
+          {
+            "name": "Under",
+            "cash": 148.02,
+            "orders": 3,
+            "cash_pct": 57.5,
+            "orders_pct": 75.0,
+            "delta": -17.5,
+            "avg": 49.34,
+            "top_wallet_pct": 75,
+            "odds": 170
           }
         ]
       }
