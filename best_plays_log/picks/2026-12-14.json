@@ -2072,14 +2072,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-14T21:00:33.323653-05:00",
+      "t": "2026-12-14T21:30:29.031685-05:00",
       "line": 6.5,
-      "price": -108,
+      "price": -105,
       "book": "draftkings",
       "pin_line": 7.5,
       "pin_over": 104,
       "pin_under": -138,
-      "edge": 0.0331,
+      "edge": 0.0401,
       "stale": 4,
       "n_books": 5
     },
@@ -2254,6 +2254,15 @@
         "book_line": 6.5,
         "book_over": -108,
         "book_under": -118
+      },
+      {
+        "t": "2026-12-14T21:30:29.031685-05:00",
+        "pin_line": 7.5,
+        "pin_over": 104,
+        "pin_under": -138,
+        "book_line": 6.5,
+        "book_over": -105,
+        "book_under": -122
       }
     ],
     "result": null,
@@ -8300,6 +8309,15 @@
         "book_line": 78.5,
         "book_over": -115,
         "book_under": -105
+      },
+      {
+        "t": "2026-12-14T21:30:29.031685-05:00",
+        "pin_line": 77.5,
+        "pin_over": -126,
+        "pin_under": 100,
+        "book_line": 78.5,
+        "book_over": -115,
+        "book_under": -105
       }
     ],
     "result": null,
@@ -8735,6 +8753,68 @@
     "tier_why": [
       "every book is off Pinnacle",
       "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-14|NCAAB|team total|N Colorado Bears @ Stanford Cardinal|N Colorado Bears|team total|OVER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "N Colorado Bears @ Stanford Cardinal",
+    "who": "N Colorado Bears",
+    "market": "team total",
+    "bet": "OVER",
+    "commence_time": "2026-12-15T03:00:00Z",
+    "first_seen": {
+      "t": "2026-12-14T21:30:29.031685-05:00",
+      "line": 61.5,
+      "price": 100,
+      "book": "williamhill_us",
+      "pin_line": 62.5,
+      "pin_over": -102,
+      "pin_under": -124,
+      "edge": 0.0169,
+      "stale": 4,
+      "n_books": 4
+    },
+    "last_seen": {
+      "t": "2026-12-14T21:30:29.031685-05:00",
+      "line": 61.5,
+      "price": 100,
+      "book": "williamhill_us",
+      "pin_line": 62.5,
+      "pin_over": -102,
+      "pin_under": -124,
+      "edge": 0.0169,
+      "stale": 4,
+      "n_books": 4
+    },
+    "checks": [
+      {
+        "t": "2026-12-14T21:30:29.031685-05:00",
+        "pin_line": 62.5,
+        "pin_over": -102,
+        "pin_under": -124,
+        "book_line": 61.5,
+        "book_over": 100,
+        "book_under": -120
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "N Colorado Bears",
+      "opp": "Stanford Cardinal",
+      "scope": "team",
+      "shift": null,
+      "tag": "n/a",
+      "fav": "Stanford Cardinal",
+      "fav_spread": -22.0,
+      "blowout": true,
+      "total": 144.5,
+      "total_over": -116,
+      "total_under": -104
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
     ]
   }
 }
