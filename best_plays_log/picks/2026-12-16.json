@@ -20,14 +20,14 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-16T02:00:28.357687-05:00",
+      "t": "2026-12-16T02:30:24.277178-05:00",
       "line": 26.5,
       "price": -120,
       "book": "draftkings",
       "pin_line": 24.5,
-      "pin_over": -113,
-      "pin_under": -103,
-      "edge": 0.0191,
+      "pin_over": -114,
+      "pin_under": -102,
+      "edge": 0.0169,
       "stale": 3,
       "n_books": 3
     },
@@ -76,6 +76,15 @@
         "book_line": 26.5,
         "book_over": -110,
         "book_under": -120
+      },
+      {
+        "t": "2026-12-16T02:30:24.277178-05:00",
+        "pin_line": 24.5,
+        "pin_over": -114,
+        "pin_under": -102,
+        "book_line": 26.5,
+        "book_over": -110,
+        "book_under": -120
       }
     ],
     "result": null,
@@ -121,7 +130,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-16T02:00:28.357687-05:00",
+      "t": "2026-12-16T02:30:24.277178-05:00",
       "line": 9.5,
       "price": -116,
       "book": "draftkings",
@@ -150,6 +159,15 @@
         "book_line": 9.5,
         "book_over": -116,
         "book_under": -110
+      },
+      {
+        "t": "2026-12-16T02:30:24.277178-05:00",
+        "pin_line": 10.5,
+        "pin_over": -106,
+        "pin_under": -125,
+        "book_line": 9.5,
+        "book_over": -116,
+        "book_under": -110
       }
     ],
     "result": null,
@@ -167,6 +185,68 @@
       "total": 228.5,
       "total_over": -108,
       "total_under": -106
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-16|NBA|prop|Miami Heat @ Memphis Grizzlies|Zach Edey|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Miami Heat @ Memphis Grizzlies",
+    "who": "Zach Edey",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-17T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-16T02:30:24.277178-05:00",
+      "line": 10.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 9.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0271,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-16T02:30:24.277178-05:00",
+      "line": 10.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 9.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0271,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-16T02:30:24.277178-05:00",
+        "pin_line": 9.5,
+        "pin_over": -130,
+        "pin_under": -102,
+        "book_line": 10.5,
+        "book_over": -114,
+        "book_under": -112
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Memphis Grizzlies",
+      "opp": "Miami Heat",
+      "scope": "team",
+      "shift": 0.32,
+      "tag": "neutral",
+      "win_prob": 0.46,
+      "fav": "Miami Heat",
+      "fav_win_prob": 0.54,
+      "fav_spread": -2.5,
+      "blowout": false,
+      "total": 228.5,
+      "total_over": -112,
+      "total_under": -102
     },
     "tier": "A",
     "tier_why": []
