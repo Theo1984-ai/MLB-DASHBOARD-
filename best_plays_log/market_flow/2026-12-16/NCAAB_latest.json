@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T00:02:15.490360-05:00",
+  "captured_at": "2026-12-16T00:31:25.964549-05:00",
   "sport": "NCAAB",
   "games": {
     "Sam Houston Bearkats vs. Omaha Mavericks": [
@@ -7,28 +7,28 @@
         "kind": "Moneyline",
         "question": "Sam Houston Bearkats vs. Omaha Mavericks",
         "condition_id": "0xff095b1002c1679cea4b76f7eced7a2bf474c566ff02db40d12bbf04331e87da",
-        "volume": 2292.17,
-        "trades": 98,
+        "volume": 2292.18,
+        "trades": 99,
         "sides": [
           {
             "name": "Sam Houston Bearkats",
             "cash": 1068.08,
             "orders": 50,
             "cash_pct": 46.6,
-            "orders_pct": 51.0,
-            "delta": -4.4,
+            "orders_pct": 50.5,
+            "delta": -3.9,
             "avg": 21.36,
             "top_wallet_pct": 31,
             "odds": -199900
           },
           {
             "name": "Omaha Mavericks",
-            "cash": 1224.09,
-            "orders": 48,
+            "cash": 1224.1,
+            "orders": 49,
             "cash_pct": 53.4,
-            "orders_pct": 49.0,
-            "delta": 4.4,
-            "avg": 25.5,
+            "orders_pct": 49.5,
+            "delta": 3.9,
+            "avg": 24.98,
             "top_wallet_pct": 22,
             "odds": 199900
           }
@@ -672,30 +672,30 @@
         "kind": "Moneyline",
         "question": "Austin Peay Governors vs. Seattle Redhawks",
         "condition_id": "0xfae80517365806c01519161c3f570cc30c7459c8f3d66c64e0ab291db75bb81c",
-        "volume": 5172.68,
-        "trades": 97,
+        "volume": 5659.14,
+        "trades": 101,
         "sides": [
           {
             "name": "Austin Peay Governors",
-            "cash": 272.06,
-            "orders": 25,
-            "cash_pct": 5.3,
-            "orders_pct": 25.8,
-            "delta": -20.5,
-            "avg": 10.88,
+            "cash": 272.47,
+            "orders": 28,
+            "cash_pct": 4.8,
+            "orders_pct": 27.7,
+            "delta": -22.9,
+            "avg": 9.73,
             "top_wallet_pct": 24,
-            "odds": 49900
+            "odds": 199900
           },
           {
             "name": "Seattle Redhawks",
-            "cash": 4900.62,
-            "orders": 72,
-            "cash_pct": 94.7,
-            "orders_pct": 74.2,
-            "delta": 20.5,
-            "avg": 68.06,
-            "top_wallet_pct": 46,
-            "odds": -49900
+            "cash": 5386.67,
+            "orders": 73,
+            "cash_pct": 95.2,
+            "orders_pct": 72.3,
+            "delta": 22.9,
+            "avg": 73.79,
+            "top_wallet_pct": 42,
+            "odds": -199900
           }
         ]
       },
@@ -715,7 +715,7 @@
             "delta": -51.6,
             "avg": 48.47,
             "top_wallet_pct": 38,
-            "odds": -111
+            "odds": -199900
           },
           {
             "name": "Austin Peay Governors",
@@ -726,7 +726,7 @@
             "delta": 51.6,
             "avg": 547.02,
             "top_wallet_pct": 95,
-            "odds": 111
+            "odds": 199900
           }
         ]
       },
@@ -746,7 +746,7 @@
             "delta": -31.4,
             "avg": 47.55,
             "top_wallet_pct": 78,
-            "odds": 113
+            "odds": 199900
           },
           {
             "name": "Under",
@@ -757,7 +757,7 @@
             "delta": 31.4,
             "avg": 175.35,
             "top_wallet_pct": 59,
-            "odds": -113
+            "odds": -199900
           }
         ]
       }
@@ -796,24 +796,44 @@
       },
       {
         "kind": "Spread",
-        "question": "Spread: Georgia Bulldogs (-31.5)",
-        "condition_id": "0x2ab0931f335c67ed784cbde9ea59d3e2295b4e1e77affd827432d79bab11b3c1",
-        "volume": 2.3,
-        "trades": 1,
+        "question": "Spread: Georgia Bulldogs (-30.5)",
+        "condition_id": "0x46b092d5dd5b8c1ac2864054be9f705a8eee663494d8b813a214ebcc56574c46",
+        "volume": 394.19,
+        "trades": 10,
         "sides": [
           {
             "name": "Georgia Bulldogs",
-            "cash": 2.3,
-            "orders": 1,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 2.3,
-            "top_wallet_pct": 100,
-            "odds": 127
+            "cash": 65.75,
+            "orders": 7,
+            "cash_pct": 16.7,
+            "orders_pct": 70.0,
+            "delta": -53.3,
+            "avg": 9.39,
+            "top_wallet_pct": 77,
+            "odds": 108
           },
           {
             "name": "West Georgia Wolves",
+            "cash": 328.44,
+            "orders": 3,
+            "cash_pct": 83.3,
+            "orders_pct": 30.0,
+            "delta": 53.3,
+            "avg": 109.48,
+            "top_wallet_pct": 63,
+            "odds": -108
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "West Georgia Wolves vs. Georgia Bulldogs: O/U 160.5",
+        "condition_id": "0x43b1fe4db36390d2207ec6e45998a8dff0cd2c9e4c63ac0fa62a49ab089dbc86",
+        "volume": 2.4,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
             "cash": 0.0,
             "orders": 0,
             "cash_pct": 0.0,
@@ -821,7 +841,18 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -127
+            "odds": -111
+          },
+          {
+            "name": "Under",
+            "cash": 2.4,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.4,
+            "top_wallet_pct": 100,
+            "odds": 111
           }
         ]
       }
@@ -843,7 +874,7 @@
             "delta": 0.0,
             "avg": 2.52,
             "top_wallet_pct": 47,
-            "odds": 174
+            "odds": 170
           },
           {
             "name": "West Florida Argonauts",
@@ -854,7 +885,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -174
+            "odds": -170
           }
         ]
       },
@@ -874,7 +905,7 @@
             "delta": 0.0,
             "avg": 4.59,
             "top_wallet_pct": 100,
-            "odds": 111
+            "odds": 102
           },
           {
             "name": "Under",
@@ -885,7 +916,40 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -111
+            "odds": -102
+          }
+        ]
+      }
+    ],
+    "Fisher College Falcons vs. Massachusetts-Lowell River Hawks": [
+      {
+        "kind": "Moneyline",
+        "question": "Fisher College Falcons vs. Massachusetts-Lowell River Hawks",
+        "condition_id": "0x237eec77b1a0dcc6abae7bf76019d653128e17999675756dbd77d0d1ec5a2fc1",
+        "volume": 27.6,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Fisher College Falcons",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -100
+          },
+          {
+            "name": "Massachusetts-Lowell River Hawks",
+            "cash": 27.6,
+            "orders": 4,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 6.9,
+            "top_wallet_pct": 84,
+            "odds": -100
           }
         ]
       }
@@ -971,7 +1035,7 @@
             "delta": 0.0,
             "avg": 82.94,
             "top_wallet_pct": 99,
-            "odds": -111
+            "odds": -117
           },
           {
             "name": "UT Martin Skyhawks",
@@ -982,7 +1046,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 111
+            "odds": 117
           }
         ]
       }
@@ -1037,7 +1101,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 3290
+            "odds": 3674
           },
           {
             "name": "Georgetown Hoyas",
@@ -1048,7 +1112,7 @@
             "delta": 0.0,
             "avg": 126.67,
             "top_wallet_pct": 93,
-            "odds": -3290
+            "odds": -3674
           }
         ]
       },
@@ -1196,7 +1260,7 @@
             "delta": 0.0,
             "avg": 2.3,
             "top_wallet_pct": 100,
-            "odds": 120
+            "odds": 125
           },
           {
             "name": "Saint Peter's Peacocks",
@@ -1207,7 +1271,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -120
+            "odds": -125
           }
         ]
       }
@@ -1229,7 +1293,7 @@
             "delta": -10.3,
             "avg": 35.14,
             "top_wallet_pct": 51,
-            "odds": -100
+            "odds": 102
           },
           {
             "name": "Old Dominion Monarchs",
@@ -1240,7 +1304,7 @@
             "delta": 10.3,
             "avg": 57.5,
             "top_wallet_pct": 100,
-            "odds": -100
+            "odds": -102
           }
         ]
       }
@@ -1385,6 +1449,10 @@
     "Alabama State Hornets vs. West Florida Argonauts": {
       "start": "2026-12-16T23:00:00+00:00",
       "slug": "cbb-alast-uwf-2026-12-16"
+    },
+    "Fisher College Falcons vs. Massachusetts-Lowell River Hawks": {
+      "start": "2026-12-16T23:00:00+00:00",
+      "slug": "cbb-fisf-maslow-2026-12-16"
     },
     "Norfolk State Spartans vs. Columbia Lions": {
       "start": "2026-12-16T23:00:00+00:00",
