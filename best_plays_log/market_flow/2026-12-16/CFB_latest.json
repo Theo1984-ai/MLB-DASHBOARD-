@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T10:32:04.824941-05:00",
+  "captured_at": "2026-12-16T11:02:05.352650-05:00",
   "sport": "CFB",
   "games": {
     "South Alabama vs. Fresno State": [
@@ -69,30 +69,125 @@
         "kind": "Total",
         "question": "South Alabama vs. Fresno State: O/U 55.5",
         "condition_id": "0x01b8a63977dfe0601216afb3b75637a76d000000000000000000000000000000",
-        "volume": 4345.66,
-        "trades": 44,
+        "volume": 4355.58,
+        "trades": 45,
         "sides": [
           {
             "name": "Over",
             "cash": 859.93,
             "orders": 33,
-            "cash_pct": 19.8,
-            "orders_pct": 75.0,
-            "delta": -55.2,
+            "cash_pct": 19.7,
+            "orders_pct": 73.3,
+            "delta": -53.6,
             "avg": 26.06,
             "top_wallet_pct": 26,
             "odds": 120
           },
           {
             "name": "Under",
-            "cash": 3485.73,
-            "orders": 11,
-            "cash_pct": 80.2,
-            "orders_pct": 25.0,
-            "delta": 55.2,
-            "avg": 316.88,
+            "cash": 3495.65,
+            "orders": 12,
+            "cash_pct": 80.3,
+            "orders_pct": 26.7,
+            "delta": 53.6,
+            "avg": 291.3,
             "top_wallet_pct": 85,
             "odds": -120
+          }
+        ]
+      }
+    ],
+    "UConn vs. Florida Atlantic": [
+      {
+        "kind": "Moneyline",
+        "question": "UConn vs. Florida Atlantic",
+        "condition_id": "0x01bc0132bd8ac4a2a9fa91080a067b644a000000000000000000000000000000",
+        "volume": 192.19,
+        "trades": 9,
+        "sides": [
+          {
+            "name": "UConn",
+            "cash": 140.58,
+            "orders": 7,
+            "cash_pct": 73.1,
+            "orders_pct": 77.8,
+            "delta": -4.6,
+            "avg": 20.08,
+            "top_wallet_pct": 57,
+            "odds": -115
+          },
+          {
+            "name": "Florida Atlantic",
+            "cash": 51.61,
+            "orders": 2,
+            "cash_pct": 26.9,
+            "orders_pct": 22.2,
+            "delta": 4.6,
+            "avg": 25.8,
+            "top_wallet_pct": 50,
+            "odds": 115
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Florida Atlantic (-1.5)",
+        "condition_id": "0x018b24b436d393be026caa037baac715e2000000000000000000000000000000",
+        "volume": 4324.53,
+        "trades": 33,
+        "sides": [
+          {
+            "name": "Florida Atlantic",
+            "cash": 3660.33,
+            "orders": 17,
+            "cash_pct": 84.6,
+            "orders_pct": 51.5,
+            "delta": 33.1,
+            "avg": 215.31,
+            "top_wallet_pct": 89,
+            "odds": 138
+          },
+          {
+            "name": "UConn",
+            "cash": 664.2,
+            "orders": 16,
+            "cash_pct": 15.4,
+            "orders_pct": 48.5,
+            "delta": -33.1,
+            "avg": 41.51,
+            "top_wallet_pct": 24,
+            "odds": -138
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "UConn vs. Florida Atlantic: O/U 65.5",
+        "condition_id": "0x01a43f1341fae0d2e69e1bc20cce910bc4000000000000000000000000000000",
+        "volume": 4592.23,
+        "trades": 19,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 4275.84,
+            "orders": 14,
+            "cash_pct": 93.1,
+            "orders_pct": 73.7,
+            "delta": 19.4,
+            "avg": 305.42,
+            "top_wallet_pct": 60,
+            "odds": -120
+          },
+          {
+            "name": "Under",
+            "cash": 316.39,
+            "orders": 5,
+            "cash_pct": 6.9,
+            "orders_pct": 26.3,
+            "delta": -19.4,
+            "avg": 63.28,
+            "top_wallet_pct": 91,
+            "odds": 120
           }
         ]
       }
@@ -102,6 +197,10 @@
     "South Alabama vs. Fresno State": {
       "start": "2026-12-17T00:30:00+00:00",
       "slug": "cfb-sala-frest-2026-12-16"
+    },
+    "UConn vs. Florida Atlantic": {
+      "start": "2026-12-18T16:00:00+00:00",
+      "slug": "cfb-uconn-flatl-2026-12-18"
     }
   }
 }
