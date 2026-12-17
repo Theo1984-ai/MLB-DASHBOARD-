@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T15:46:45.401802-05:00",
+  "captured_at": "2026-12-17T16:16:35.090610-05:00",
   "sport": "CFB",
   "games": {
     "UConn vs. Florida Atlantic": [
@@ -50,7 +50,7 @@
             "delta": 35.7,
             "avg": 186.18,
             "top_wallet_pct": 87,
-            "odds": 127
+            "odds": 122
           },
           {
             "name": "UConn",
@@ -61,7 +61,7 @@
             "delta": -35.7,
             "avg": 33.93,
             "top_wallet_pct": 21,
-            "odds": -127
+            "odds": -122
           }
         ]
       },
@@ -430,7 +430,7 @@
             "delta": -43.4,
             "avg": 1.06,
             "top_wallet_pct": 100,
-            "odds": 106
+            "odds": 104
           },
           {
             "name": "Under",
@@ -441,7 +441,40 @@
             "delta": 43.4,
             "avg": 15.0,
             "top_wallet_pct": 100,
-            "odds": -106
+            "odds": -104
+          }
+        ]
+      }
+    ],
+    "South Dakota vs. South Dakota State": [
+      {
+        "kind": "Moneyline",
+        "question": "South Dakota vs. South Dakota State",
+        "condition_id": "0x01f2ed735f795d50a8032c73cf6564c968000000000000000000000000000000",
+        "volume": 203.96,
+        "trades": 5,
+        "sides": [
+          {
+            "name": "South Dakota",
+            "cash": 1.3,
+            "orders": 1,
+            "cash_pct": 0.6,
+            "orders_pct": 20.0,
+            "delta": -19.4,
+            "avg": 1.3,
+            "top_wallet_pct": 100,
+            "odds": 376
+          },
+          {
+            "name": "South Dakota State",
+            "cash": 202.66,
+            "orders": 4,
+            "cash_pct": 99.4,
+            "orders_pct": 80.0,
+            "delta": 19.4,
+            "avg": 50.67,
+            "top_wallet_pct": 95,
+            "odds": -376
           }
         ]
       }
@@ -467,6 +500,10 @@
     "Boise State vs. Texas": {
       "start": "2026-12-19T20:30:00+00:00",
       "slug": "cfb-boise-tx-2026-12-19"
+    },
+    "South Dakota vs. South Dakota State": {
+      "start": "2026-12-19T21:00:00+00:00",
+      "slug": "cfb-sdak-sdkst-2026-12-19"
     }
   }
 }
