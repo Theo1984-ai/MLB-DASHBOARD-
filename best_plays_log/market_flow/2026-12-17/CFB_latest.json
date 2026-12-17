@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T11:46:51.068237-05:00",
+  "captured_at": "2026-12-17T12:16:48.112361-05:00",
   "sport": "CFB",
   "games": {
     "UConn vs. Florida Atlantic": [
@@ -102,30 +102,30 @@
         "kind": "Moneyline",
         "question": "Cincinnati vs. Alabama",
         "condition_id": "0x01b1fe1cec580cf85a335d2768de542b48000000000000000000000000000000",
-        "volume": 35005.16,
-        "trades": 71,
+        "volume": 35017.89,
+        "trades": 73,
         "sides": [
           {
             "name": "Cincinnati",
-            "cash": 602.99,
-            "orders": 16,
-            "cash_pct": 1.7,
-            "orders_pct": 22.5,
-            "delta": -20.8,
-            "avg": 37.69,
-            "top_wallet_pct": 83,
-            "odds": 590
+            "cash": 614.24,
+            "orders": 17,
+            "cash_pct": 1.8,
+            "orders_pct": 23.3,
+            "delta": -21.5,
+            "avg": 36.13,
+            "top_wallet_pct": 81,
+            "odds": 567
           },
           {
             "name": "Alabama",
-            "cash": 34402.17,
-            "orders": 55,
-            "cash_pct": 98.3,
-            "orders_pct": 77.5,
-            "delta": 20.8,
-            "avg": 625.49,
+            "cash": 34403.65,
+            "orders": 56,
+            "cash_pct": 98.2,
+            "orders_pct": 76.7,
+            "delta": 21.5,
+            "avg": 614.35,
             "top_wallet_pct": 79,
-            "odds": -590
+            "odds": -567
           }
         ]
       },
@@ -166,27 +166,27 @@
         "kind": "Moneyline",
         "question": "Indiana vs. BYU",
         "condition_id": "0x01c2debad03c18abf832d00db8115f3d2c000000000000000000000000000000",
-        "volume": 10233.74,
-        "trades": 116,
+        "volume": 10288.34,
+        "trades": 118,
         "sides": [
           {
             "name": "Indiana",
-            "cash": 3082.69,
-            "orders": 61,
-            "cash_pct": 30.1,
-            "orders_pct": 52.6,
-            "delta": -22.5,
-            "avg": 50.54,
-            "top_wallet_pct": 44,
+            "cash": 3137.29,
+            "orders": 63,
+            "cash_pct": 30.5,
+            "orders_pct": 53.4,
+            "delta": -22.9,
+            "avg": 49.8,
+            "top_wallet_pct": 43,
             "odds": -106
           },
           {
             "name": "BYU",
             "cash": 7151.05,
             "orders": 55,
-            "cash_pct": 69.9,
-            "orders_pct": 47.4,
-            "delta": 22.5,
+            "cash_pct": 69.5,
+            "orders_pct": 46.6,
+            "delta": 22.9,
             "avg": 130.02,
             "top_wallet_pct": 27,
             "odds": 106
@@ -209,7 +209,7 @@
             "delta": 6.8,
             "avg": 500.44,
             "top_wallet_pct": 50,
-            "odds": 122
+            "odds": 120
           },
           {
             "name": "BYU",
@@ -220,7 +220,7 @@
             "delta": -6.8,
             "avg": 380.61,
             "top_wallet_pct": 69,
-            "odds": -122
+            "odds": -120
           }
         ]
       },
@@ -255,6 +255,101 @@
           }
         ]
       }
+    ],
+    "Iowa vs. Tennessee": [
+      {
+        "kind": "Moneyline",
+        "question": "Iowa vs. Tennessee",
+        "condition_id": "0x01c983e5215233544f645886a03ab94ea1000000000000000000000000000000",
+        "volume": 3466.24,
+        "trades": 58,
+        "sides": [
+          {
+            "name": "Iowa",
+            "cash": 2379.74,
+            "orders": 26,
+            "cash_pct": 68.7,
+            "orders_pct": 44.8,
+            "delta": 23.8,
+            "avg": 91.53,
+            "top_wallet_pct": 71,
+            "odds": 174
+          },
+          {
+            "name": "Tennessee",
+            "cash": 1086.5,
+            "orders": 32,
+            "cash_pct": 31.3,
+            "orders_pct": 55.2,
+            "delta": -23.8,
+            "avg": 33.95,
+            "top_wallet_pct": 30,
+            "odds": -174
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Tennessee (-4.5)",
+        "condition_id": "0x01d3f6c003791c9de7dbb824141750f765000000000000000000000000000000",
+        "volume": 5322.46,
+        "trades": 27,
+        "sides": [
+          {
+            "name": "Tennessee",
+            "cash": 950.1,
+            "orders": 8,
+            "cash_pct": 17.9,
+            "orders_pct": 29.6,
+            "delta": -11.8,
+            "avg": 118.76,
+            "top_wallet_pct": 38,
+            "odds": 111
+          },
+          {
+            "name": "Iowa",
+            "cash": 4372.36,
+            "orders": 19,
+            "cash_pct": 82.1,
+            "orders_pct": 70.4,
+            "delta": 11.8,
+            "avg": 230.12,
+            "top_wallet_pct": 84,
+            "odds": -111
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Iowa vs. Tennessee: O/U 36.5",
+        "condition_id": "0x01fed8428ee7c6402799b932f63302422c000000000000000000000000000000",
+        "volume": 6171.38,
+        "trades": 20,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 300.69,
+            "orders": 11,
+            "cash_pct": 4.9,
+            "orders_pct": 55.0,
+            "delta": -50.1,
+            "avg": 27.34,
+            "top_wallet_pct": 31,
+            "odds": -106
+          },
+          {
+            "name": "Under",
+            "cash": 5870.69,
+            "orders": 9,
+            "cash_pct": 95.1,
+            "orders_pct": 45.0,
+            "delta": 50.1,
+            "avg": 652.3,
+            "top_wallet_pct": 37,
+            "odds": 106
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -269,6 +364,10 @@
     "Indiana vs. BYU": {
       "start": "2026-12-19T01:00:00+00:00",
       "slug": "cfb-ind-byu-2026-12-18"
+    },
+    "Iowa vs. Tennessee": {
+      "start": "2026-12-19T17:00:00+00:00",
+      "slug": "cfb-iowa-tenn-2026-12-19"
     }
   }
 }
