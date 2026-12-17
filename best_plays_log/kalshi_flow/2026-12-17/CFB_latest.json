@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T02:01:59.183445-05:00",
+  "captured_at": "2026-12-17T02:32:18.035484-05:00",
   "sport": "CFB",
   "games": {
     "UConn vs Florida Atlantic": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 23675.39,
-        "trades": 974,
+        "volume": 23720.83,
+        "trades": 979,
         "sides": [
           {
             "name": "Florida Atlantic",
             "ticker": "KXNCAAFGAME-26DEC18CONNFAU-FAU",
-            "cash": 17385.09,
-            "orders": 591,
+            "cash": 17401.91,
+            "orders": 593,
             "cash_pct": 73.4,
-            "orders_pct": 60.7,
+            "orders_pct": 60.6,
             "delta": 12.8,
-            "avg": 29.42,
+            "avg": 29.35,
             "top_wallet_pct": null,
             "odds": 113
           },
           {
             "name": "UConn",
             "ticker": "KXNCAAFGAME-26DEC18CONNFAU-CONN",
-            "cash": 6290.3,
-            "orders": 383,
+            "cash": 6318.92,
+            "orders": 386,
             "cash_pct": 26.6,
-            "orders_pct": 39.3,
+            "orders_pct": 39.4,
             "delta": -12.8,
-            "avg": 16.42,
+            "avg": 16.37,
             "top_wallet_pct": null,
-            "odds": -117
+            "odds": -113
+          }
+        ]
+      }
+    ],
+    "Cincinnati vs Alabama": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 64729.62,
+        "trades": 2359,
+        "sides": [
+          {
+            "name": "Alabama",
+            "ticker": "KXNCAAFGAME-26DEC18CINALA-ALA",
+            "cash": 55046.23,
+            "orders": 1390,
+            "cash_pct": 85.0,
+            "orders_pct": 58.9,
+            "delta": 26.1,
+            "avg": 39.6,
+            "top_wallet_pct": null,
+            "odds": -614
+          },
+          {
+            "name": "Cincinnati",
+            "ticker": "KXNCAAFGAME-26DEC18CINALA-CIN",
+            "cash": 9683.39,
+            "orders": 969,
+            "cash_pct": 15.0,
+            "orders_pct": 41.1,
+            "delta": -26.1,
+            "avg": 9.99,
+            "top_wallet_pct": null,
+            "odds": 567
           }
         ]
       }
@@ -42,6 +77,10 @@
     "UConn vs Florida Atlantic": {
       "start": "2026-12-18T16:00:00+00:00",
       "slug": "KXNCAAFGAME-26DEC18CONNFAU"
+    },
+    "Cincinnati vs Alabama": {
+      "start": "2026-12-18T19:30:00+00:00",
+      "slug": "KXNCAAFGAME-26DEC18CINALA"
     }
   }
 }
