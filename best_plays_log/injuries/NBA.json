@@ -230,15 +230,6 @@
         "return": "2027-01-02"
       }
     ],
-    "Houston Rockets": [
-      {
-        "name": "Alperen Sengun",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-        "return": "2026-12-16"
-      }
-    ],
     "Indiana Pacers": [
       {
         "name": "Johnny Furphy",
@@ -287,18 +278,18 @@
     ],
     "Los Angeles Lakers": [
       {
+        "name": "Cameron Carr",
+        "status": "Out",
+        "pos": "G",
+        "note": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
+        "return": "2026-12-18"
+      },
+      {
         "name": "Bronny James",
         "status": "Out",
         "pos": "G",
         "note": "James (illness) is out for Wednesday's game in Minnesota.",
         "return": "2026-12-18"
-      },
-      {
-        "name": "Luka Doncic",
-        "status": "Day-To-Day",
-        "pos": "G",
-        "note": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-        "return": "2026-12-16"
       }
     ],
     "Memphis Grizzlies": [
@@ -354,6 +345,13 @@
     ],
     "Milwaukee Bucks": [
       {
+        "name": "Kyle Kuzma",
+        "status": "Out",
+        "pos": "F",
+        "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+        "return": "2026-12-18"
+      },
+      {
         "name": "Nate Ament",
         "status": "Out",
         "pos": "F",
@@ -380,13 +378,6 @@
         "pos": "C",
         "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei",
         "return": "2027-01-12"
-      },
-      {
-        "name": "Kyle Kuzma",
-        "status": "Day-To-Day",
-        "pos": "F",
-        "note": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
-        "return": "2026-12-18"
       }
     ],
     "Minnesota Timberwolves": [
@@ -403,13 +394,6 @@
         "pos": "F",
         "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
         "return": "2026-12-25"
-      },
-      {
-        "name": "Jaylen Clark",
-        "status": "Out",
-        "pos": "G",
-        "note": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
-        "return": "2026-12-16"
       },
       {
         "name": "Donte DiVincenzo",
@@ -481,6 +465,13 @@
     ],
     "Oklahoma City Thunder": [
       {
+        "name": "Isaiah Hartenstein",
+        "status": "Out",
+        "pos": "C",
+        "note": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+        "return": "2026-12-18"
+      },
+      {
         "name": "Jalen Williams",
         "status": "Out",
         "pos": "G",
@@ -507,13 +498,6 @@
         "pos": "C",
         "note": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
         "return": "2027-01-02"
-      },
-      {
-        "name": "Isaiah Hartenstein",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-        "return": "2026-12-18"
       }
     ],
     "Orlando Magic": [
@@ -890,8 +874,23 @@
     {
       "id": "401910122",
       "start": "2026-12-17T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Dallas Mavericks": [
+          "Caleb Martin",
+          "Daniel Gafford",
+          "Morez Johnson Jr.",
+          "Cooper Flagg",
+          "Kyrie Irving"
+        ],
+        "Brooklyn Nets": [
+          "Julius Randle",
+          "Trey Murphy III",
+          "Danny Wolf",
+          "Day'Ron Sharpe",
+          "Mikel Brown Jr."
+        ]
+      },
       "probables": {},
       "home": "Brooklyn Nets",
       "away": "Dallas Mavericks"
@@ -899,8 +898,23 @@
     {
       "id": "401910123",
       "start": "2026-12-17T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "San Antonio Spurs": [
+          "Julian Champagnie",
+          "Victor Wembanyama",
+          "Devin Vassell",
+          "Stephon Castle",
+          "Dylan Harper"
+        ],
+        "Toronto Raptors": [
+          "RJ Barrett",
+          "Scottie Barnes",
+          "Allen Graves",
+          "Jakob Poeltl",
+          "Immanuel Quickley"
+        ]
+      },
       "probables": {},
       "home": "Toronto Raptors",
       "away": "San Antonio Spurs"
@@ -961,5 +975,5 @@
     }
   ],
   "date": "2026-12-16",
-  "fetched": "2026-12-16T19:30:40.916505-05:00"
+  "fetched": "2026-12-16T20:00:40.368833-05:00"
 }
