@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-18T08:01:49.952202-05:00",
+  "captured_at": "2026-12-18T08:32:44.832862-05:00",
   "sport": "NFL",
   "games": {
     "Seattle vs Philadelphia": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 251603.5,
-        "trades": 7575,
+        "volume": 252344.67,
+        "trades": 7651,
         "sides": [
           {
             "name": "Philadelphia",
             "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
-            "cash": 28119.01,
-            "orders": 3081,
+            "cash": 28352.57,
+            "orders": 3112,
             "cash_pct": 11.2,
             "orders_pct": 40.7,
-            "delta": -29.5,
-            "avg": 9.13,
+            "delta": -29.4,
+            "avg": 9.11,
             "top_wallet_pct": null,
             "odds": 525
           },
           {
             "name": "Seattle",
             "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
-            "cash": 223484.49,
-            "orders": 4494,
+            "cash": 223992.1,
+            "orders": 4539,
             "cash_pct": 88.8,
             "orders_pct": 59.3,
-            "delta": 29.5,
-            "avg": 49.73,
+            "delta": 29.4,
+            "avg": 49.35,
             "top_wallet_pct": null,
             "odds": -567
+          }
+        ]
+      }
+    ],
+    "Chicago vs Buffalo": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 474855.49,
+        "trades": 10000,
+        "sides": [
+          {
+            "name": "Buffalo",
+            "ticker": "KXNFLGAME-26DEC19CHIBUF-BUF",
+            "cash": 338816.71,
+            "orders": 4764,
+            "cash_pct": 71.4,
+            "orders_pct": 47.6,
+            "delta": 23.7,
+            "avg": 71.12,
+            "top_wallet_pct": null,
+            "odds": -150
+          },
+          {
+            "name": "Chicago",
+            "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
+            "cash": 136038.78,
+            "orders": 5236,
+            "cash_pct": 28.6,
+            "orders_pct": 52.4,
+            "delta": -23.7,
+            "avg": 25.98,
+            "top_wallet_pct": null,
+            "odds": 150
           }
         ]
       }
@@ -42,6 +77,10 @@
     "Seattle vs Philadelphia": {
       "start": "2026-12-19T22:00:00+00:00",
       "slug": "KXNFLGAME-26DEC19SEAPHI"
+    },
+    "Chicago vs Buffalo": {
+      "start": "2026-12-20T01:20:00+00:00",
+      "slug": "KXNFLGAME-26DEC19CHIBUF"
     }
   }
 }
