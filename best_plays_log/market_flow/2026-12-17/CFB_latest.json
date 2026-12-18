@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T19:32:35.640874-05:00",
+  "captured_at": "2026-12-17T20:02:15.004025-05:00",
   "sport": "CFB",
   "games": {
     "UConn vs. Florida Atlantic": [
@@ -228,17 +228,17 @@
         "kind": "Spread",
         "question": "Spread: Indiana (-2.5)",
         "condition_id": "0x011cb2d63d187a1171f4e1ec7236f2bdd0000000000000000000000000000000",
-        "volume": 20846.42,
-        "trades": 47,
+        "volume": 20867.57,
+        "trades": 48,
         "sides": [
           {
             "name": "Indiana",
-            "cash": 11710.8,
-            "orders": 22,
+            "cash": 11731.95,
+            "orders": 23,
             "cash_pct": 56.2,
-            "orders_pct": 46.8,
-            "delta": 9.4,
-            "avg": 532.31,
+            "orders_pct": 47.9,
+            "delta": 8.3,
+            "avg": 510.08,
             "top_wallet_pct": 55,
             "odds": 115
           },
@@ -247,8 +247,8 @@
             "cash": 9135.62,
             "orders": 25,
             "cash_pct": 43.8,
-            "orders_pct": 53.2,
-            "delta": -9.4,
+            "orders_pct": 52.1,
+            "delta": -8.3,
             "avg": 365.42,
             "top_wallet_pct": 69,
             "odds": -115
@@ -354,29 +354,29 @@
         "kind": "Total",
         "question": "Iowa vs. Tennessee: O/U 36.5",
         "condition_id": "0x01fed8428ee7c6402799b932f63302422c000000000000000000000000000000",
-        "volume": 6175.79,
-        "trades": 21,
+        "volume": 6212.05,
+        "trades": 23,
         "sides": [
           {
             "name": "Over",
             "cash": 300.69,
             "orders": 11,
-            "cash_pct": 4.9,
-            "orders_pct": 52.4,
-            "delta": -47.5,
+            "cash_pct": 4.8,
+            "orders_pct": 47.8,
+            "delta": -43.0,
             "avg": 27.34,
             "top_wallet_pct": 31,
             "odds": -106
           },
           {
             "name": "Under",
-            "cash": 5875.1,
-            "orders": 10,
-            "cash_pct": 95.1,
-            "orders_pct": 47.6,
-            "delta": 47.5,
-            "avg": 587.51,
-            "top_wallet_pct": 37,
+            "cash": 5911.36,
+            "orders": 12,
+            "cash_pct": 95.2,
+            "orders_pct": 52.2,
+            "delta": 43.0,
+            "avg": 492.61,
+            "top_wallet_pct": 38,
             "odds": 106
           }
         ]
@@ -573,6 +573,39 @@
           }
         ]
       }
+    ],
+    "Stephen F. Austin vs. Montana State": [
+      {
+        "kind": "Moneyline",
+        "question": "Stephen F. Austin vs. Montana State",
+        "condition_id": "0x01c50063eaec34b405b1971da27bd7ff19000000000000000000000000000000",
+        "volume": 11.05,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Stephen F. Austin",
+            "cash": 11.05,
+            "orders": 2,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 5.52,
+            "top_wallet_pct": 100,
+            "odds": 264
+          },
+          {
+            "name": "Montana State",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -264
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -603,6 +636,10 @@
     "Texas Tech vs. Miami (FL)": {
       "start": "2026-12-20T00:30:00+00:00",
       "slug": "cfb-txtech-mia-2026-12-19"
+    },
+    "Stephen F. Austin vs. Montana State": {
+      "start": "2026-12-20T01:00:00+00:00",
+      "slug": "cfb-sfaus-monst-2026-12-19"
     }
   }
 }
