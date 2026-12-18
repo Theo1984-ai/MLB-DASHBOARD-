@@ -40,6 +40,15 @@
         "book_line": 13.5,
         "book_over": -125,
         "book_under": -106
+      },
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
+        "pin_line": 12.5,
+        "pin_over": -144,
+        "pin_under": 108,
+        "book_line": 13.5,
+        "book_over": -125,
+        "book_under": -106
       }
     ],
     "result": null,
@@ -82,22 +91,31 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-18T00:00:28.797677-05:00",
+      "t": "2026-12-18T00:30:26.622649-05:00",
       "line": 8.5,
       "price": -112,
       "book": "draftkings",
       "pin_line": 9.5,
-      "pin_over": 100,
+      "pin_over": -101,
       "pin_under": -132,
-      "edge": 0.023,
-      "stale": 4,
-      "n_books": 5
+      "edge": 0.0242,
+      "stale": 3,
+      "n_books": 6
     },
     "checks": [
       {
         "t": "2026-12-18T00:00:28.797677-05:00",
         "pin_line": 9.5,
         "pin_over": 100,
+        "pin_under": -132,
+        "book_line": 8.5,
+        "book_over": -112,
+        "book_under": -113
+      },
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
+        "pin_line": 9.5,
+        "pin_over": -101,
         "pin_under": -132,
         "book_line": 8.5,
         "book_over": -112,
@@ -144,7 +162,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-18T00:00:28.797677-05:00",
+      "t": "2026-12-18T00:30:26.622649-05:00",
       "line": 17.5,
       "price": -108,
       "book": "draftkings",
@@ -158,6 +176,15 @@
     "checks": [
       {
         "t": "2026-12-18T00:00:28.797677-05:00",
+        "pin_line": 18.5,
+        "pin_over": -106,
+        "pin_under": -122,
+        "book_line": 17.5,
+        "book_over": -108,
+        "book_under": -118
+      },
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
         "pin_line": 18.5,
         "pin_over": -106,
         "pin_under": -122,
@@ -206,16 +233,16 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-18T00:00:28.797677-05:00",
+      "t": "2026-12-18T00:30:26.622649-05:00",
       "line": 11.5,
-      "price": -114,
+      "price": -115,
       "book": "draftkings",
       "pin_line": 10.5,
       "pin_over": -132,
       "pin_under": 100,
-      "edge": 0.0141,
-      "stale": 3,
-      "n_books": 5
+      "edge": 0.0119,
+      "stale": 4,
+      "n_books": 6
     },
     "checks": [
       {
@@ -226,6 +253,15 @@
         "book_line": 11.5,
         "book_over": -112,
         "book_under": -114
+      },
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
+        "pin_line": 10.5,
+        "pin_over": -132,
+        "pin_under": 100,
+        "book_line": 11.5,
+        "book_over": -110,
+        "book_under": -115
       }
     ],
     "result": null,
@@ -243,6 +279,130 @@
       "total": 234.0,
       "total_over": -103,
       "total_under": -111
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-18|NBA|prop|Orlando Magic @ Brooklyn Nets|Wendell Carter Jr|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Orlando Magic @ Brooklyn Nets",
+    "who": "Wendell Carter Jr",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-19T00:40:00Z",
+    "first_seen": {
+      "t": "2026-12-18T00:30:26.622649-05:00",
+      "line": 11.5,
+      "price": -125,
+      "book": "fanatics",
+      "pin_line": 12.5,
+      "pin_over": -114,
+      "pin_under": -114,
+      "edge": 0.0156,
+      "stale": 4,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-18T00:30:26.622649-05:00",
+      "line": 11.5,
+      "price": -125,
+      "book": "fanatics",
+      "pin_line": 12.5,
+      "pin_over": -114,
+      "pin_under": -114,
+      "edge": 0.0156,
+      "stale": 4,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
+        "pin_line": 12.5,
+        "pin_over": -114,
+        "pin_under": -114,
+        "book_line": 11.5,
+        "book_over": -125,
+        "book_under": -105
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Orlando Magic",
+      "opp": "Brooklyn Nets",
+      "scope": "team",
+      "shift": 0.0,
+      "tag": "neutral",
+      "win_prob": 0.572,
+      "fav": "Orlando Magic",
+      "fav_win_prob": 0.572,
+      "fav_spread": -2.5,
+      "blowout": false,
+      "total": 215.0,
+      "total_over": -107,
+      "total_under": -107
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-18|NBA|prop|Los Angeles Lakers @ Minnesota Timberwolves|Rudy Gobert|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+    "who": "Rudy Gobert",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-19T01:10:00Z",
+    "first_seen": {
+      "t": "2026-12-18T00:30:26.622649-05:00",
+      "line": 9.5,
+      "price": -121,
+      "book": "draftkings",
+      "pin_line": 8.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0128,
+      "stale": 4,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-18T00:30:26.622649-05:00",
+      "line": 9.5,
+      "price": -121,
+      "book": "draftkings",
+      "pin_line": 8.5,
+      "pin_over": -130,
+      "pin_under": -102,
+      "edge": 0.0128,
+      "stale": 4,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-18T00:30:26.622649-05:00",
+        "pin_line": 8.5,
+        "pin_over": -130,
+        "pin_under": -102,
+        "book_line": 9.5,
+        "book_over": -106,
+        "book_under": -121
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Minnesota Timberwolves",
+      "opp": "Los Angeles Lakers",
+      "scope": "team",
+      "shift": 0.0,
+      "tag": "neutral",
+      "win_prob": 0.551,
+      "fav": "Minnesota Timberwolves",
+      "fav_win_prob": 0.551,
+      "fav_spread": -2.0,
+      "blowout": false,
+      "total": 225.5,
+      "total_over": -105,
+      "total_under": -109
     },
     "tier": "A",
     "tier_why": []
