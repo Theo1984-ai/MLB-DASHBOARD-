@@ -1,130 +1,35 @@
 {
-  "captured_at": "2026-12-18T01:02:06.624203-05:00",
+  "captured_at": "2026-12-18T01:32:19.549789-05:00",
   "sport": "NCAAB",
   "games": {
-    "Cleveland State Vikings vs. Oregon State Beavers": [
-      {
-        "kind": "Moneyline",
-        "question": "Cleveland State Vikings vs. Oregon State Beavers",
-        "condition_id": "0x012105efb5d29cc55b1ac0b662e8496027000000000000000000000000000000",
-        "volume": 9060.83,
-        "trades": 104,
-        "sides": [
-          {
-            "name": "Cleveland State Vikings",
-            "cash": 226.83,
-            "orders": 33,
-            "cash_pct": 2.5,
-            "orders_pct": 31.7,
-            "delta": -29.2,
-            "avg": 6.87,
-            "top_wallet_pct": 20,
-            "odds": 199900
-          },
-          {
-            "name": "Oregon State Beavers",
-            "cash": 8834.0,
-            "orders": 71,
-            "cash_pct": 97.5,
-            "orders_pct": 68.3,
-            "delta": 29.2,
-            "avg": 124.42,
-            "top_wallet_pct": 23,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Oregon State Beavers (-39.5)",
-        "condition_id": "0x017f518fbdd5958c6d320214237ecab8f7000000000000000000000000000000",
-        "volume": 363.75,
-        "trades": 23,
-        "sides": [
-          {
-            "name": "Oregon State Beavers",
-            "cash": 285.32,
-            "orders": 14,
-            "cash_pct": 78.4,
-            "orders_pct": 60.9,
-            "delta": 17.6,
-            "avg": 20.38,
-            "top_wallet_pct": 98,
-            "odds": 199900
-          },
-          {
-            "name": "Cleveland State Vikings",
-            "cash": 78.43,
-            "orders": 9,
-            "cash_pct": 21.6,
-            "orders_pct": 39.1,
-            "delta": -17.6,
-            "avg": 8.71,
-            "top_wallet_pct": 71,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Cleveland State Vikings vs. Oregon State Beavers: O/U 157.5",
-        "condition_id": "0x01025d80ad027c3bf66379c9177c2ba171000000000000000000000000000000",
-        "volume": 4195.04,
-        "trades": 104,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 175.73,
-            "orders": 18,
-            "cash_pct": 4.2,
-            "orders_pct": 17.3,
-            "delta": -13.1,
-            "avg": 9.76,
-            "top_wallet_pct": 28,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 4019.31,
-            "orders": 86,
-            "cash_pct": 95.8,
-            "orders_pct": 82.7,
-            "delta": 13.1,
-            "avg": 46.74,
-            "top_wallet_pct": 60,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
     "Charlotte 49ers vs. UIC Flames": [
       {
         "kind": "Moneyline",
         "question": "Charlotte 49ers vs. UIC Flames",
         "condition_id": "0x013a3a50165b11d8dfeb7de7ac08370a3d000000000000000000000000000000",
-        "volume": 955.28,
-        "trades": 7,
+        "volume": 961.08,
+        "trades": 8,
         "sides": [
           {
             "name": "Charlotte 49ers",
             "cash": 941.97,
             "orders": 5,
-            "cash_pct": 98.6,
-            "orders_pct": 71.4,
-            "delta": 27.2,
+            "cash_pct": 98.0,
+            "orders_pct": 62.5,
+            "delta": 35.5,
             "avg": 188.39,
             "top_wallet_pct": 99,
             "odds": 120
           },
           {
             "name": "UIC Flames",
-            "cash": 13.31,
-            "orders": 2,
-            "cash_pct": 1.4,
-            "orders_pct": 28.6,
-            "delta": -27.2,
-            "avg": 6.66,
-            "top_wallet_pct": 79,
+            "cash": 19.11,
+            "orders": 3,
+            "cash_pct": 2.0,
+            "orders_pct": 37.5,
+            "delta": -35.5,
+            "avg": 6.37,
+            "top_wallet_pct": 55,
             "odds": -120
           }
         ]
@@ -145,7 +50,7 @@
             "delta": 0.0,
             "avg": 121.1,
             "top_wallet_pct": 100,
-            "odds": -100
+            "odds": -102
           },
           {
             "name": "Charlotte 49ers",
@@ -156,7 +61,38 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -100
+            "odds": 102
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Charlotte 49ers vs. UIC Flames: O/U 141.5",
+        "condition_id": "0x019df9376af097a5f243b1ae160e34bc55000000000000000000000000000000",
+        "volume": 367.37,
+        "trades": 6,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -113
+          },
+          {
+            "name": "Under",
+            "cash": 367.37,
+            "orders": 6,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 61.23,
+            "top_wallet_pct": 98,
+            "odds": 113
           }
         ]
       }
@@ -242,7 +178,7 @@
             "delta": 0.0,
             "avg": 1.69,
             "top_wallet_pct": 30,
-            "odds": -100
+            "odds": 102
           },
           {
             "name": "Under",
@@ -253,7 +189,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -100
+            "odds": -102
           }
         ]
       }
@@ -275,7 +211,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -144
+            "odds": -150
           },
           {
             "name": "Southern Indiana Screaming Eagles",
@@ -286,7 +222,7 @@
             "delta": 0.0,
             "avg": 13.12,
             "top_wallet_pct": 96,
-            "odds": 144
+            "odds": 150
           }
         ]
       },
@@ -327,28 +263,28 @@
         "kind": "Moneyline",
         "question": "Missouri Tigers vs. Indiana Hoosiers",
         "condition_id": "0x01370483238676944e3c59f01fea463f6c000000000000000000000000000000",
-        "volume": 1876.37,
-        "trades": 74,
+        "volume": 1881.37,
+        "trades": 76,
         "sides": [
           {
             "name": "Missouri Tigers",
             "cash": 1280.2,
             "orders": 25,
-            "cash_pct": 68.2,
-            "orders_pct": 33.8,
-            "delta": 34.4,
+            "cash_pct": 68.0,
+            "orders_pct": 32.9,
+            "delta": 35.2,
             "avg": 51.21,
             "top_wallet_pct": 82,
             "odds": 388
           },
           {
             "name": "Indiana Hoosiers",
-            "cash": 596.17,
-            "orders": 49,
-            "cash_pct": 31.8,
-            "orders_pct": 66.2,
-            "delta": -34.4,
-            "avg": 12.17,
+            "cash": 601.17,
+            "orders": 51,
+            "cash_pct": 32.0,
+            "orders_pct": 67.1,
+            "delta": -35.2,
+            "avg": 11.79,
             "top_wallet_pct": 92,
             "odds": -388
           }
@@ -370,7 +306,7 @@
             "delta": 26.2,
             "avg": 32.0,
             "top_wallet_pct": 100,
-            "odds": 104
+            "odds": 102
           },
           {
             "name": "Missouri Tigers",
@@ -381,7 +317,7 @@
             "delta": -26.2,
             "avg": 9.99,
             "top_wallet_pct": 100,
-            "odds": -104
+            "odds": -102
           }
         ]
       }
@@ -483,6 +419,39 @@
         ]
       }
     ],
+    "New Haven Chargers vs. Stony Brook Seawolves": [
+      {
+        "kind": "Moneyline",
+        "question": "New Haven Chargers vs. Stony Brook Seawolves",
+        "condition_id": "0x01f46b1b6b94a024ed3317c9af5a759980000000000000000000000000000000",
+        "volume": 9.3,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "New Haven Chargers",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 1233
+          },
+          {
+            "name": "Stony Brook Seawolves",
+            "cash": 9.3,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 9.3,
+            "top_wallet_pct": 100,
+            "odds": -1233
+          }
+        ]
+      }
+    ],
     "William & Mary Tribe vs. Richmond Spiders": [
       {
         "kind": "Moneyline",
@@ -500,7 +469,7 @@
             "delta": 0.0,
             "avg": 1.93,
             "top_wallet_pct": 100,
-            "odds": 257
+            "odds": 251
           },
           {
             "name": "Richmond Spiders",
@@ -511,7 +480,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -257
+            "odds": -251
           }
         ]
       },
@@ -673,6 +642,37 @@
             "odds": -100
           }
         ]
+      },
+      {
+        "kind": "Total",
+        "question": "Campbell Fighting Camels vs. East Carolina Pirates: O/U 146.5",
+        "condition_id": "0x0185d71953bc553a4ca1a864cfe64ad97f000000000000000000000000000000",
+        "volume": 2.8,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 2.8,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 2.8,
+            "top_wallet_pct": 100,
+            "odds": -133
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 133
+          }
+        ]
       }
     ],
     "Fairleigh Dickinson Knights vs. Loyola Maryland Greyhounds": [
@@ -680,30 +680,30 @@
         "kind": "Moneyline",
         "question": "Fairleigh Dickinson Knights vs. Loyola Maryland Greyhounds",
         "condition_id": "0x01c997585c5bb37de3ebc69bea4c14f46d000000000000000000000000000000",
-        "volume": 266.91,
-        "trades": 5,
+        "volume": 1491.87,
+        "trades": 9,
         "sides": [
           {
             "name": "Fairleigh Dickinson Knights",
-            "cash": 265.44,
-            "orders": 4,
-            "cash_pct": 99.4,
-            "orders_pct": 80.0,
-            "delta": 19.4,
-            "avg": 66.36,
+            "cash": 1490.4,
+            "orders": 8,
+            "cash_pct": 99.9,
+            "orders_pct": 88.9,
+            "delta": 11.0,
+            "avg": 186.3,
             "top_wallet_pct": 100,
-            "odds": -130
+            "odds": -135
           },
           {
             "name": "Loyola Maryland Greyhounds",
             "cash": 1.47,
             "orders": 1,
-            "cash_pct": 0.6,
-            "orders_pct": 20.0,
-            "delta": -19.4,
+            "cash_pct": 0.1,
+            "orders_pct": 11.1,
+            "delta": -11.0,
             "avg": 1.47,
             "top_wallet_pct": 100,
-            "odds": 130
+            "odds": 135
           }
         ]
       }
@@ -756,7 +756,7 @@
             "delta": 12.3,
             "avg": 3.16,
             "top_wallet_pct": 40,
-            "odds": -102
+            "odds": 102
           },
           {
             "name": "Under",
@@ -767,7 +767,7 @@
             "delta": -12.3,
             "avg": 1.06,
             "top_wallet_pct": 100,
-            "odds": 102
+            "odds": -102
           }
         ]
       }
@@ -804,13 +804,42 @@
           }
         ]
       }
+    ],
+    "South Carolina State Bulldogs vs. Wichita State Shockers": [
+      {
+        "kind": "Moneyline",
+        "question": "South Carolina State Bulldogs vs. Wichita State Shockers",
+        "condition_id": "0x01cf63d93ae020153d6cdcf14bb9314e9f000000000000000000000000000000",
+        "volume": 3692.59,
+        "trades": 14,
+        "sides": [
+          {
+            "name": "South Carolina State Bulldogs",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 9424
+          },
+          {
+            "name": "Wichita State Shockers",
+            "cash": 3692.59,
+            "orders": 14,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 263.76,
+            "top_wallet_pct": 61,
+            "odds": -9424
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "Cleveland State Vikings vs. Oregon State Beavers": {
-      "start": "2026-12-18T02:30:00+00:00",
-      "slug": "cbb-clvst-oregst-2026-12-17"
-    },
     "Charlotte 49ers vs. UIC Flames": {
       "start": "2026-12-18T17:00:00+00:00",
       "slug": "cbb-charlt-illchi-2026-12-18"
@@ -839,6 +868,10 @@
       "start": "2026-12-18T23:30:00+00:00",
       "slug": "cbb-bing-niagra-2026-12-18"
     },
+    "New Haven Chargers vs. Stony Brook Seawolves": {
+      "start": "2026-12-18T23:30:00+00:00",
+      "slug": "cbb-nhvn-stbr-2026-12-18"
+    },
     "William & Mary Tribe vs. Richmond Spiders": {
       "start": "2026-12-19T00:00:00+00:00",
       "slug": "cbb-wm-rich-2026-12-18"
@@ -862,6 +895,10 @@
     "South Dakota State Jackrabbits vs. Eastern Kentucky Colonels": {
       "start": "2026-12-19T00:00:00+00:00",
       "slug": "cbb-sdkst-ekent-2026-12-18"
+    },
+    "South Carolina State Bulldogs vs. Wichita State Shockers": {
+      "start": "2026-12-19T00:30:00+00:00",
+      "slug": "cbb-scarst-wichst-2026-12-18"
     }
   }
 }
