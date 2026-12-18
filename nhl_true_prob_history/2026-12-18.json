@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "snapshot_at": "2026-12-18T15:14:28.585995-05:00",
-  "n_picks": 6,
+  "snapshot_at": "2026-12-18T15:52:34.853239-05:00",
+  "n_picks": 8,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 6,
+    "n_total": 8,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -128,8 +128,8 @@
       "point": 7.5,
       "best_book": "draftkings",
       "best_price": -380,
-      "true_prob_pct": 79.98,
-      "ev_per_100": 3.92,
+      "true_prob_pct": 80.23,
+      "ev_per_100": 5.11,
       "n_books": 3,
       "all_prices": [
         [
@@ -137,22 +137,28 @@
           -380
         ],
         [
-          "fanduel",
+          "bovada",
           -410
         ],
         [
-          "bovada",
-          -410
+          "fanduel",
+          -430
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-18T15:14:28.585958-05:00",
-      "last_seen_at": "2026-12-18T15:14:28.585958-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
       "scan_history": [
         {
           "t": "2026-12-18T15:14:28.585958-05:00",
           "tp": 79.98,
           "ev": 3.92,
+          "price": -380
+        },
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
+          "tp": 80.23,
+          "ev": 5.11,
           "price": -380
         }
       ]
@@ -172,14 +178,14 @@
       "side": "Away",
       "point": 2.5,
       "best_book": "pinnacle",
-      "best_price": -328,
-      "true_prob_pct": 78.17,
-      "ev_per_100": 6.56,
+      "best_price": -329,
+      "true_prob_pct": 78.3,
+      "ev_per_100": 6.9,
       "n_books": 4,
       "all_prices": [
         [
           "pinnacle",
-          -328
+          -329
         ],
         [
           "bovada",
@@ -187,22 +193,28 @@
         ],
         [
           "draftkings",
-          -360
+          -370
         ],
         [
           "fanduel",
           -400
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-18T15:14:28.585958-05:00",
-      "last_seen_at": "2026-12-18T15:14:28.585958-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
       "scan_history": [
         {
           "t": "2026-12-18T15:14:28.585958-05:00",
           "tp": 78.17,
           "ev": 6.56,
           "price": -328
+        },
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
+          "tp": 78.3,
+          "ev": 6.9,
+          "price": -329
         }
       ]
     },
@@ -243,12 +255,18 @@
           -340
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-18T15:14:28.585958-05:00",
-      "last_seen_at": "2026-12-18T15:14:28.585958-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
       "scan_history": [
         {
           "t": "2026-12-18T15:14:28.585958-05:00",
+          "tp": 76.64,
+          "ev": 3.51,
+          "price": -313
+        },
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
           "tp": 76.64,
           "ev": 3.51,
           "price": -313
@@ -270,37 +288,137 @@
       "side": "Away",
       "point": 1.5,
       "best_book": "draftkings",
-      "best_price": -280,
-      "true_prob_pct": 75.8,
-      "ev_per_100": 8.03,
+      "best_price": -285,
+      "true_prob_pct": 75.68,
+      "ev_per_100": 6.38,
       "n_books": 4,
       "all_prices": [
         [
           "draftkings",
-          -280
+          -285
         ],
         [
           "pinnacle",
-          -308
+          -304
         ],
         [
           "bovada",
-          -330
+          -320
         ],
         [
           "fanduel",
           -340
         ]
       ],
-      "n_appearances": 1,
+      "n_appearances": 2,
       "first_seen_at": "2026-12-18T15:14:28.585958-05:00",
-      "last_seen_at": "2026-12-18T15:14:28.585958-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
       "scan_history": [
         {
           "t": "2026-12-18T15:14:28.585958-05:00",
           "tp": 75.8,
           "ev": 8.03,
           "price": -280
+        },
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
+          "tp": 75.68,
+          "ev": 6.38,
+          "price": -285
+        }
+      ]
+    },
+    {
+      "event_id": "1c55164f2393b8fafa0c786b7a6065c6",
+      "game": "Wings @ Flyers",
+      "away_team": "Detroit Red Wings",
+      "home_team": "Philadelphia Flyers",
+      "first_pitch": "2026-12-19T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Philadelphia Flyers +1.5",
+      "player": "Philadelphia Flyers",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -390,
+      "true_prob_pct": 81.63,
+      "ev_per_100": 9.97,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -390
+        ],
+        [
+          "pinnacle",
+          -442
+        ],
+        [
+          "bovada",
+          -475
+        ],
+        [
+          "fanduel",
+          -480
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-18T15:52:34.853188-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
+          "tp": 81.63,
+          "ev": 9.97,
+          "price": -390
+        }
+      ]
+    },
+    {
+      "event_id": "2e9eff2d6cc2822eb69babaccee844b7",
+      "game": "Kraken @ Penguins",
+      "away_team": "Seattle Kraken",
+      "home_team": "Pittsburgh Penguins",
+      "first_pitch": "2026-12-19T00:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 8.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 8.5,
+      "best_book": "draftkings",
+      "best_price": -360,
+      "true_prob_pct": 78.97,
+      "ev_per_100": 3.27,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -360
+        ],
+        [
+          "bovada",
+          -360
+        ],
+        [
+          "fanduel",
+          -410
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-18T15:52:34.853188-05:00",
+      "last_seen_at": "2026-12-18T15:52:34.853188-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-18T15:52:34.853188-05:00",
+          "tp": 78.97,
+          "ev": 3.27,
+          "price": -360
         }
       ]
     }
