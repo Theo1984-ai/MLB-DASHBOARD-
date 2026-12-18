@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "snapshot_at": "2026-12-17T19:19:39.186009-05:00",
-  "n_picks": 19,
+  "snapshot_at": "2026-12-17T20:07:56.202023-05:00",
+  "n_picks": 21,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 19,
+    "n_total": 21,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -244,9 +244,9 @@
           -360
         ]
       ],
-      "n_appearances": 4,
+      "n_appearances": 5,
       "first_seen_at": "2026-12-17T15:09:34.644369-05:00",
-      "last_seen_at": "2026-12-17T19:19:39.185925-05:00",
+      "last_seen_at": "2026-12-17T20:07:56.201973-05:00",
       "scan_history": [
         {
           "t": "2026-12-17T15:09:34.644369-05:00",
@@ -268,6 +268,12 @@
         },
         {
           "t": "2026-12-17T19:19:39.185925-05:00",
+          "tp": 77.39,
+          "ev": 6.16,
+          "price": -315
+        },
+        {
+          "t": "2026-12-17T20:07:56.201973-05:00",
           "tp": 77.39,
           "ev": 6.16,
           "price": -315
@@ -730,9 +736,9 @@
           -330
         ]
       ],
-      "n_appearances": 3,
+      "n_appearances": 4,
       "first_seen_at": "2026-12-17T15:51:26.348107-05:00",
-      "last_seen_at": "2026-12-17T19:19:39.185925-05:00",
+      "last_seen_at": "2026-12-17T20:07:56.201973-05:00",
       "scan_history": [
         {
           "t": "2026-12-17T15:51:26.348107-05:00",
@@ -748,6 +754,12 @@
         },
         {
           "t": "2026-12-17T19:19:39.185925-05:00",
+          "tp": 75.92,
+          "ev": 3.68,
+          "price": -300
+        },
+        {
+          "t": "2026-12-17T20:07:56.201973-05:00",
           "tp": 75.92,
           "ev": 3.68,
           "price": -300
@@ -1078,6 +1090,104 @@
           "tp": 75.41,
           "ev": 3.85,
           "price": -291
+        }
+      ]
+    },
+    {
+      "event_id": "c6153628c4406ad7018a23bf1708dc15",
+      "game": "Leafs @ Devils",
+      "away_team": "Toronto Maple Leafs",
+      "home_team": "New Jersey Devils",
+      "first_pitch": "2026-12-18T00:38:36Z",
+      "market": "Moneyline",
+      "market_key": "h2h",
+      "stat_key": "h2h",
+      "settle_type": "Team",
+      "selection": "New Jersey Devils",
+      "player": "New Jersey Devils",
+      "side": "Home",
+      "point": null,
+      "best_book": "pinnacle",
+      "best_price": -356,
+      "true_prob_pct": 80.08,
+      "ev_per_100": 9.15,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -356
+        ],
+        [
+          "draftkings",
+          -395
+        ],
+        [
+          "fanduel",
+          -430
+        ],
+        [
+          "bovada",
+          -435
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-17T20:07:56.201973-05:00",
+      "last_seen_at": "2026-12-17T20:07:56.201973-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-17T20:07:56.201973-05:00",
+          "tp": 80.08,
+          "ev": 9.15,
+          "price": -356
+        }
+      ]
+    },
+    {
+      "event_id": "c6153628c4406ad7018a23bf1708dc15",
+      "game": "Leafs @ Devils",
+      "away_team": "Toronto Maple Leafs",
+      "home_team": "New Jersey Devils",
+      "first_pitch": "2026-12-18T00:38:36Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Over 4.5",
+      "player": "Game Total",
+      "side": "Over",
+      "point": 4.5,
+      "best_book": "draftkings",
+      "best_price": -360,
+      "true_prob_pct": 79.48,
+      "ev_per_100": 5.63,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -360
+        ],
+        [
+          "pinnacle",
+          -392
+        ],
+        [
+          "fanduel",
+          -400
+        ],
+        [
+          "bovada",
+          -400
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-17T20:07:56.201973-05:00",
+      "last_seen_at": "2026-12-17T20:07:56.201973-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-17T20:07:56.201973-05:00",
+          "tp": 79.48,
+          "ev": 5.63,
+          "price": -360
         }
       ]
     }
