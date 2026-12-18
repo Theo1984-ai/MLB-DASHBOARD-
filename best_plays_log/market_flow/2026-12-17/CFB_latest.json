@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-17T19:02:01.551609-05:00",
+  "captured_at": "2026-12-17T19:32:35.640874-05:00",
   "sport": "CFB",
   "games": {
     "UConn vs. Florida Atlantic": [
@@ -102,28 +102,28 @@
         "kind": "Moneyline",
         "question": "Cincinnati vs. Alabama",
         "condition_id": "0x01b1fe1cec580cf85a335d2768de542b48000000000000000000000000000000",
-        "volume": 35068.57,
-        "trades": 78,
+        "volume": 35069.57,
+        "trades": 79,
         "sides": [
           {
             "name": "Cincinnati",
             "cash": 643.88,
             "orders": 20,
             "cash_pct": 1.8,
-            "orders_pct": 25.6,
-            "delta": -23.8,
+            "orders_pct": 25.3,
+            "delta": -23.5,
             "avg": 32.19,
             "top_wallet_pct": 78,
             "odds": 545
           },
           {
             "name": "Alabama",
-            "cash": 34424.69,
-            "orders": 58,
+            "cash": 34425.69,
+            "orders": 59,
             "cash_pct": 98.2,
-            "orders_pct": 74.4,
-            "delta": 23.8,
-            "avg": 593.53,
+            "orders_pct": 74.7,
+            "delta": 23.5,
+            "avg": 583.49,
             "top_wallet_pct": 79,
             "odds": -545
           }
@@ -197,17 +197,17 @@
         "kind": "Moneyline",
         "question": "Indiana vs. BYU",
         "condition_id": "0x01c2debad03c18abf832d00db8115f3d2c000000000000000000000000000000",
-        "volume": 24479.36,
-        "trades": 138,
+        "volume": 24570.86,
+        "trades": 140,
         "sides": [
           {
             "name": "Indiana",
-            "cash": 17256.89,
-            "orders": 76,
-            "cash_pct": 70.5,
-            "orders_pct": 55.1,
-            "delta": 15.4,
-            "avg": 227.06,
+            "cash": 17348.39,
+            "orders": 78,
+            "cash_pct": 70.6,
+            "orders_pct": 55.7,
+            "delta": 14.9,
+            "avg": 222.42,
             "top_wallet_pct": 80,
             "odds": -111
           },
@@ -215,9 +215,9 @@
             "name": "BYU",
             "cash": 7222.47,
             "orders": 62,
-            "cash_pct": 29.5,
-            "orders_pct": 44.9,
-            "delta": -15.4,
+            "cash_pct": 29.4,
+            "orders_pct": 44.3,
+            "delta": -14.9,
             "avg": 116.49,
             "top_wallet_pct": 27,
             "odds": 111
@@ -335,7 +335,7 @@
             "delta": -13.9,
             "avg": 108.98,
             "top_wallet_pct": 50,
-            "odds": 113
+            "odds": 115
           },
           {
             "name": "Iowa",
@@ -346,7 +346,7 @@
             "delta": 13.9,
             "avg": 225.56,
             "top_wallet_pct": 85,
-            "odds": -113
+            "odds": -115
           }
         ]
       },
@@ -509,6 +509,70 @@
           }
         ]
       }
+    ],
+    "Texas Tech vs. Miami (FL)": [
+      {
+        "kind": "Moneyline",
+        "question": "Texas Tech vs. Miami (FL)",
+        "condition_id": "0x019234eda71b24718c0eab93f45fdbfae7000000000000000000000000000000",
+        "volume": 9799.92,
+        "trades": 25,
+        "sides": [
+          {
+            "name": "Texas Tech",
+            "cash": 9637.65,
+            "orders": 18,
+            "cash_pct": 98.3,
+            "orders_pct": 72.0,
+            "delta": 26.3,
+            "avg": 535.43,
+            "top_wallet_pct": 100,
+            "odds": 277
+          },
+          {
+            "name": "Miami (FL)",
+            "cash": 162.27,
+            "orders": 7,
+            "cash_pct": 1.7,
+            "orders_pct": 28.0,
+            "delta": -26.3,
+            "avg": 23.18,
+            "top_wallet_pct": 79,
+            "odds": -277
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Miami (FL) (-9.5)",
+        "condition_id": "0x01ebfdbcbf224a0a34cd4617e81cfa9fad000000000000000000000000000000",
+        "volume": 4415.71,
+        "trades": 8,
+        "sides": [
+          {
+            "name": "Miami (FL)",
+            "cash": 4045.44,
+            "orders": 3,
+            "cash_pct": 91.6,
+            "orders_pct": 37.5,
+            "delta": 54.1,
+            "avg": 1348.48,
+            "top_wallet_pct": 100,
+            "odds": 106
+          },
+          {
+            "name": "Texas Tech",
+            "cash": 370.27,
+            "orders": 5,
+            "cash_pct": 8.4,
+            "orders_pct": 62.5,
+            "delta": -54.1,
+            "avg": 74.05,
+            "top_wallet_pct": 96,
+            "odds": -106
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -535,6 +599,10 @@
     "South Dakota vs. South Dakota State": {
       "start": "2026-12-19T21:00:00+00:00",
       "slug": "cfb-sdak-sdkst-2026-12-19"
+    },
+    "Texas Tech vs. Miami (FL)": {
+      "start": "2026-12-20T00:30:00+00:00",
+      "slug": "cfb-txtech-mia-2026-12-19"
     }
   }
 }
