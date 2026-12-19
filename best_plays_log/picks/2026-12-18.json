@@ -7505,14 +7505,14 @@
       "n_books": 4
     },
     "last_seen": {
-      "t": "2026-12-18T20:15:29.880769-05:00",
+      "t": "2026-12-18T20:45:26.814846-05:00",
       "line": 77.5,
       "price": -112,
       "book": "fanduel",
       "pin_line": 75.5,
-      "pin_over": -127,
-      "pin_under": 101,
-      "edge": 0.022,
+      "pin_over": -129,
+      "pin_under": 102,
+      "edge": 0.0191,
       "stale": 4,
       "n_books": 4
     },
@@ -7711,6 +7711,15 @@
         "pin_line": 75.5,
         "pin_over": -127,
         "pin_under": 101,
+        "book_line": 77.5,
+        "book_over": -105,
+        "book_under": -115
+      },
+      {
+        "t": "2026-12-18T20:45:26.814846-05:00",
+        "pin_line": 75.5,
+        "pin_over": -129,
+        "pin_under": 102,
         "book_line": 77.5,
         "book_over": -105,
         "book_under": -115
@@ -8206,6 +8215,15 @@
       },
       {
         "t": "2026-12-18T20:15:29.880769-05:00",
+        "pin_line": 71.5,
+        "pin_over": -122,
+        "pin_under": -103,
+        "book_line": 72.5,
+        "book_over": -112,
+        "book_under": -112
+      },
+      {
+        "t": "2026-12-18T20:45:26.814846-05:00",
         "pin_line": 71.5,
         "pin_over": -122,
         "pin_under": -103,
@@ -15524,6 +15542,69 @@
     "tier": "B",
     "tier_why": [
       "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-18|NCAAB|team total|Weber State Wildcats @ UC Santa Barbara Gauchos|UC Santa Barbara Gauchos|team total|UNDER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "Weber State Wildcats @ UC Santa Barbara Gauchos",
+    "who": "UC Santa Barbara Gauchos",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-19T02:00:00Z",
+    "first_seen": {
+      "t": "2026-12-18T20:45:26.814846-05:00",
+      "line": 85.5,
+      "price": -115,
+      "book": "williamhill_us",
+      "pin_line": 83.5,
+      "pin_over": -122,
+      "pin_under": -103,
+      "edge": 0.0247,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-18T20:45:26.814846-05:00",
+      "line": 85.5,
+      "price": -115,
+      "book": "williamhill_us",
+      "pin_line": 83.5,
+      "pin_over": -122,
+      "pin_under": -103,
+      "edge": 0.0247,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-18T20:45:26.814846-05:00",
+        "pin_line": 83.5,
+        "pin_over": -122,
+        "pin_under": -103,
+        "book_line": 85.5,
+        "book_over": -105,
+        "book_under": -115
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "UC Santa Barbara Gauchos",
+      "opp": "Weber State Wildcats",
+      "scope": "team",
+      "shift": null,
+      "tag": "n/a",
+      "fav": "UC Santa Barbara Gauchos",
+      "fav_spread": -19.5,
+      "blowout": true,
+      "total": 150.0,
+      "total_over": -110,
+      "total_under": -110
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle"
     ]
   }
 }
