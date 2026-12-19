@@ -156,6 +156,13 @@
     ],
     "Denver Nuggets": [
       {
+        "name": "Trevon Brazile",
+        "status": "Out",
+        "pos": "F",
+        "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+        "return": "2026-12-21"
+      },
+      {
         "name": "Spencer Jones",
         "status": "Out",
         "pos": "F",
@@ -163,24 +170,24 @@
         "return": "2026-12-23"
       },
       {
-        "name": "Derrick Jones Jr.",
-        "status": "Day-To-Day",
-        "pos": "F",
-        "note": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-        "return": "2026-12-19"
-      },
-      {
         "name": "Rui Hachimura",
         "status": "Day-To-Day",
         "pos": "F",
-        "note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+        "note": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
         "return": "2026-12-19"
       },
       {
         "name": "Kris Dunn",
         "status": "Day-To-Day",
         "pos": "G",
-        "note": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+        "note": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
+        "return": "2026-12-19"
+      },
+      {
+        "name": "Derrick Jones Jr.",
+        "status": "Day-To-Day",
+        "pos": "F",
+        "note": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
         "return": "2026-12-19"
       }
     ],
@@ -265,8 +272,8 @@
         "name": "Tyrese Haliburton",
         "status": "Out",
         "pos": "G",
-        "note": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
-        "return": "2027-01-02"
+        "note": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
+        "return": "2027-01-09"
       },
       {
         "name": "Johnny Furphy",
@@ -327,16 +334,16 @@
         "pos": "G",
         "note": "James (illness) is listed as out for Friday's game in Minnesota.",
         "return": "2026-12-19"
-      },
-      {
-        "name": "Luka Doncic",
-        "status": "Day-To-Day",
-        "pos": "G",
-        "note": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
-        "return": "2026-12-18"
       }
     ],
     "Memphis Grizzlies": [
+      {
+        "name": "Quinten Post",
+        "status": "Out",
+        "pos": "C",
+        "note": "Post (ankle) is doubtful for Friday's game against Houston.",
+        "return": "2026-12-20"
+      },
       {
         "name": "Karim Lopez",
         "status": "Out",
@@ -373,13 +380,6 @@
         "return": "2027-01-18"
       },
       {
-        "name": "Quinten Post",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Post (ankle) is doubtful for Friday's game against Houston.",
-        "return": "2026-12-18"
-      },
-      {
         "name": "Lawson Lovering",
         "status": "Day-To-Day",
         "pos": "C",
@@ -409,7 +409,7 @@
         "status": "Out",
         "pos": "G",
         "note": "LeVert (knee) won't play Friday against the Suns.",
-        "return": "2026-12-18"
+        "return": "2026-12-20"
       },
       {
         "name": "Tyler Herro",
@@ -893,8 +893,23 @@
     {
       "id": "401910136",
       "start": "2026-12-19T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Utah Jazz": [
+          "Lauri Markkanen",
+          "Jaxson Hayes",
+          "Keyonte George",
+          "Isaiah Collier",
+          "Ace Bailey"
+        ],
+        "Boston Celtics": [
+          "Paul George",
+          "Jayson Tatum",
+          "Neemias Queta",
+          "Derrick White",
+          "Jordan Walsh"
+        ]
+      },
       "probables": {},
       "home": "Boston Celtics",
       "away": "Utah Jazz"
@@ -902,8 +917,23 @@
     {
       "id": "401910137",
       "start": "2026-12-19T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Orlando Magic": [
+          "Tristan da Silva",
+          "Nikola Vucevic",
+          "Goga Bitadze",
+          "Desmond Bane",
+          "Jalen Suggs"
+        ],
+        "Brooklyn Nets": [
+          "Julius Randle",
+          "Trey Murphy III",
+          "Danny Wolf",
+          "Day'Ron Sharpe",
+          "Mikel Brown Jr."
+        ]
+      },
       "probables": {},
       "home": "Brooklyn Nets",
       "away": "Orlando Magic"
@@ -911,8 +941,23 @@
     {
       "id": "401910138",
       "start": "2026-12-19T00:30Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Cleveland Cavaliers": [
+          "Jarrett Allen",
+          "Evan Mobley",
+          "James Harden",
+          "Donovan Mitchell",
+          "Sam Merrill"
+        ],
+        "Detroit Pistons": [
+          "Duncan Robinson",
+          "John Collins",
+          "Isaiah Joe",
+          "Ausar Thompson",
+          "Daniss Jenkins"
+        ]
+      },
       "probables": {},
       "home": "Detroit Pistons",
       "away": "Cleveland Cavaliers"
@@ -973,5 +1018,5 @@
     }
   ],
   "date": "2026-12-18",
-  "fetched": "2026-12-18T19:15:46.863636-05:00"
+  "fetched": "2026-12-18T19:45:43.559813-05:00"
 }
