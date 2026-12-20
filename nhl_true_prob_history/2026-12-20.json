@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-20",
+  "snapshot_at": "2026-12-20T14:42:28.033465-05:00",
+  "n_picks": 13,
+  "filter": {
+    "min_true_prob": 0.75,
+    "min_books": 3,
+    "min_price": -400,
+    "max_price": null,
+    "min_ev_per_100": 3.0
+  },
+  "summary": {
+    "n_total": 13,
+    "n_settled": 0,
+    "n_void": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "hit_rate": 0,
+    "risk_total": 0.0,
+    "profit_total": 0.0,
+    "roi_pct": 0
+  },
+  "picks": [
+    {
+      "event_id": "e96c4d5944e90114f3106aeea7eb74db",
+      "game": "Kings @ Sabres",
+      "away_team": "Los Angeles Kings",
+      "home_team": "Buffalo Sabres",
+      "first_pitch": "2026-12-20T23:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Buffalo Sabres +1.5",
+      "player": "Buffalo Sabres",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -370,
+      "true_prob_pct": 80.98,
+      "ev_per_100": 10.61,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -370
+        ],
+        [
+          "pinnacle",
+          -424
+        ],
+        [
+          "fanduel",
+          -460
+        ],
+        [
+          "bovada",
+          -460
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 80.98,
+          "ev": 10.61,
+          "price": -370
+        }
+      ]
+    },
+    {
+      "event_id": "124c32e5f826762c85287a696d138fc0",
+      "game": "Predators @ Devils",
+      "away_team": "Nashville Predators",
+      "home_team": "New Jersey Devils",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "New Jersey Devils +1.5",
+      "player": "New Jersey Devils",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -390,
+      "true_prob_pct": 80.85,
+      "ev_per_100": 6.18,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -390
+        ],
+        [
+          "pinnacle",
+          -405
+        ],
+        [
+          "bovada",
+          -440
+        ],
+        [
+          "fanduel",
+          -460
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 80.85,
+          "ev": 6.18,
+          "price": -390
+        }
+      ]
+    },
+    {
+      "event_id": "06068cec02adbdc76deb0ffdaf3ed39c",
+      "game": "Ducks @ Oilers",
+      "away_team": "Anaheim Ducks",
+      "home_team": "Edmonton Oilers",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Anaheim Ducks +2.5",
+      "player": "Anaheim Ducks",
+      "side": "Away",
+      "point": 2.5,
+      "best_book": "pinnacle",
+      "best_price": -366,
+      "true_prob_pct": 79.63,
+      "ev_per_100": 5.08,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -366
+        ],
+        [
+          "bovada",
+          -390
+        ],
+        [
+          "draftkings",
+          -400
+        ],
+        [
+          "fanduel",
+          -410
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 79.63,
+          "ev": 5.08,
+          "price": -366
+        }
+      ]
+    },
+    {
+      "event_id": "27a2d6685eb0375f9360e0172336885a",
+      "game": "Rangers @ Islanders",
+      "away_team": "New York Rangers",
+      "home_team": "New York Islanders",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 7.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 7.5,
+      "best_book": "draftkings",
+      "best_price": -350,
+      "true_prob_pct": 79.05,
+      "ev_per_100": 5.74,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -350
+        ],
+        [
+          "bovada",
+          -385
+        ],
+        [
+          "fanduel",
+          -400
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 79.05,
+          "ev": 5.74,
+          "price": -350
+        }
+      ]
+    },
+    {
+      "event_id": "06068cec02adbdc76deb0ffdaf3ed39c",
+      "game": "Ducks @ Oilers",
+      "away_team": "Anaheim Ducks",
+      "home_team": "Edmonton Oilers",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Edmonton Oilers +1.5",
+      "player": "Edmonton Oilers",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -350,
+      "true_prob_pct": 78.81,
+      "ev_per_100": 4.66,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -350
+        ],
+        [
+          "pinnacle",
+          -361
+        ],
+        [
+          "bovada",
+          -380
+        ],
+        [
+          "fanduel",
+          -400
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 78.81,
+          "ev": 4.66,
+          "price": -350
+        }
+      ]
+    },
+    {
+      "event_id": "637f2797c6ca6469791faa1ab511cbee",
+      "game": "Stars @ Jets",
+      "away_team": "Dallas Stars",
+      "home_team": "Winnipeg Jets",
+      "first_pitch": "2026-12-20T22:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Over 4.5",
+      "player": "Game Total",
+      "side": "Over",
+      "point": 4.5,
+      "best_book": "draftkings",
+      "best_price": -350,
+      "true_prob_pct": 78.63,
+      "ev_per_100": 3.84,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -350
+        ],
+        [
+          "bovada",
+          -375
+        ],
+        [
+          "fanduel",
+          -380
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 78.63,
+          "ev": 3.84,
+          "price": -350
+        }
+      ]
+    },
+    {
+      "event_id": "7aa1b5aba0bb154f10d794755bfea518",
+      "game": "Kraken @ Avalanche",
+      "away_team": "Seattle Kraken",
+      "home_team": "Colorado Avalanche",
+      "first_pitch": "2026-12-21T01:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 8.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 8.5,
+      "best_book": "draftkings",
+      "best_price": -340,
+      "true_prob_pct": 78.23,
+      "ev_per_100": 4.23,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -340
+        ],
+        [
+          "bovada",
+          -360
+        ],
+        [
+          "fanduel",
+          -380
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 78.23,
+          "ev": 4.23,
+          "price": -340
+        }
+      ]
+    },
+    {
+      "event_id": "e96c4d5944e90114f3106aeea7eb74db",
+      "game": "Kings @ Sabres",
+      "away_team": "Los Angeles Kings",
+      "home_team": "Buffalo Sabres",
+      "first_pitch": "2026-12-20T23:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Los Angeles Kings +2.5",
+      "player": "Los Angeles Kings",
+      "side": "Away",
+      "point": 2.5,
+      "best_book": "pinnacle",
+      "best_price": -331,
+      "true_prob_pct": 77.65,
+      "ev_per_100": 3.69,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -331
+        ],
+        [
+          "fanduel",
+          -350
+        ],
+        [
+          "bovada",
+          -350
+        ],
+        [
+          "draftkings",
+          -360
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 77.65,
+          "ev": 3.69,
+          "price": -331
+        }
+      ]
+    },
+    {
+      "event_id": "27a2d6685eb0375f9360e0172336885a",
+      "game": "Rangers @ Islanders",
+      "away_team": "New York Rangers",
+      "home_team": "New York Islanders",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "New York Islanders +1.5",
+      "player": "New York Islanders",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -295,
+      "true_prob_pct": 76.78,
+      "ev_per_100": 8.28,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -295
+        ],
+        [
+          "pinnacle",
+          -333
+        ],
+        [
+          "fanduel",
+          -340
+        ],
+        [
+          "bovada",
+          -360
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 76.78,
+          "ev": 8.28,
+          "price": -295
+        }
+      ]
+    },
+    {
+      "event_id": "637f2797c6ca6469791faa1ab511cbee",
+      "game": "Stars @ Jets",
+      "away_team": "Dallas Stars",
+      "home_team": "Winnipeg Jets",
+      "first_pitch": "2026-12-20T22:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Dallas Stars +1.5",
+      "player": "Dallas Stars",
+      "side": "Away",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -295,
+      "true_prob_pct": 76.42,
+      "ev_per_100": 6.87,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -295
+        ],
+        [
+          "pinnacle",
+          -316
+        ],
+        [
+          "bovada",
+          -340
+        ],
+        [
+          "fanduel",
+          -350
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 76.42,
+          "ev": 6.87,
+          "price": -295
+        }
+      ]
+    },
+    {
+      "event_id": "124c32e5f826762c85287a696d138fc0",
+      "game": "Predators @ Devils",
+      "away_team": "Nashville Predators",
+      "home_team": "New Jersey Devils",
+      "first_pitch": "2026-12-21T00:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 7.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 7.5,
+      "best_book": "draftkings",
+      "best_price": -295,
+      "true_prob_pct": 75.54,
+      "ev_per_100": 3.38,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -295
+        ],
+        [
+          "pinnacle",
+          -302
+        ],
+        [
+          "bovada",
+          -310
+        ],
+        [
+          "fanduel",
+          -330
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 75.54,
+          "ev": 3.38,
+          "price": -295
+        }
+      ]
+    },
+    {
+      "event_id": "e96c4d5944e90114f3106aeea7eb74db",
+      "game": "Kings @ Sabres",
+      "away_team": "Los Angeles Kings",
+      "home_team": "Buffalo Sabres",
+      "first_pitch": "2026-12-20T23:10:00Z",
+      "market": "Total alt",
+      "market_key": "alternate_totals",
+      "stat_key": "total",
+      "settle_type": "Over/Under",
+      "selection": "Under 7.5",
+      "player": "Game Total",
+      "side": "Under",
+      "point": 7.5,
+      "best_book": "pinnacle",
+      "best_price": -290,
+      "true_prob_pct": 75.21,
+      "ev_per_100": 3.32,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -290
+        ],
+        [
+          "draftkings",
+          -295
+        ],
+        [
+          "bovada",
+          -310
+        ],
+        [
+          "fanduel",
+          -320
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 75.21,
+          "ev": 3.32,
+          "price": -290
+        }
+      ]
+    },
+    {
+      "event_id": "8656fcbe77822d6ef8d0f33ed0424fda",
+      "game": "Lightning @ Wings",
+      "away_team": "Tampa Bay Lightning",
+      "home_team": "Detroit Red Wings",
+      "first_pitch": "2026-12-20T22:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Tampa Bay Lightning +1.5",
+      "player": "Tampa Bay Lightning",
+      "side": "Away",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -280,
+      "true_prob_pct": 75.06,
+      "ev_per_100": 5.22,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -280
+        ],
+        [
+          "pinnacle",
+          -296
+        ],
+        [
+          "bovada",
+          -310
+        ],
+        [
+          "fanduel",
+          -320
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "last_seen_at": "2026-12-20T14:42:28.033413-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T14:42:28.033413-05:00",
+          "tp": 75.06,
+          "ev": 5.22,
+          "price": -280
+        }
+      ]
+    }
+  ]
+}
