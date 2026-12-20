@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-20T13:17:39.797995-05:00",
+  "captured_at": "2026-12-20T13:41:32.754790-05:00",
   "sport": "CFB",
   "games": {
     "Appalachian State vs. Middle Tennessee": [
@@ -81,7 +81,7 @@
             "delta": -0.8,
             "avg": 527.25,
             "top_wallet_pct": 100,
-            "odds": -488
+            "odds": -567
           },
           {
             "name": "Under",
@@ -92,7 +92,7 @@
             "delta": 0.8,
             "avg": 543.9,
             "top_wallet_pct": 100,
-            "odds": 488
+            "odds": 567
           }
         ]
       }
@@ -102,29 +102,29 @@
         "kind": "Moneyline",
         "question": "Western Michigan vs. Texas State",
         "condition_id": "0x0123e469f1b64015e8e3da746022779c74000000000000000000000000000000",
-        "volume": 1139.3,
-        "trades": 28,
+        "volume": 1180.3,
+        "trades": 29,
         "sides": [
           {
             "name": "Western Michigan",
             "cash": 786.84,
             "orders": 25,
-            "cash_pct": 69.1,
-            "orders_pct": 89.3,
-            "delta": -20.2,
+            "cash_pct": 66.7,
+            "orders_pct": 86.2,
+            "delta": -19.5,
             "avg": 31.47,
             "top_wallet_pct": 92,
             "odds": 441
           },
           {
             "name": "Texas State",
-            "cash": 352.46,
-            "orders": 3,
-            "cash_pct": 30.9,
-            "orders_pct": 10.7,
-            "delta": 20.2,
-            "avg": 117.49,
-            "top_wallet_pct": 51,
+            "cash": 393.46,
+            "orders": 4,
+            "cash_pct": 33.3,
+            "orders_pct": 13.8,
+            "delta": 19.5,
+            "avg": 98.37,
+            "top_wallet_pct": 45,
             "odds": -441
           }
         ]
@@ -191,6 +191,101 @@
           }
         ]
       }
+    ],
+    "Delaware vs. Miami (OH)": [
+      {
+        "kind": "Moneyline",
+        "question": "Delaware vs. Miami (OH)",
+        "condition_id": "0x01e7b08ad519b5e5560847cb75d865b615000000000000000000000000000000",
+        "volume": 596.43,
+        "trades": 23,
+        "sides": [
+          {
+            "name": "Delaware",
+            "cash": 46.86,
+            "orders": 3,
+            "cash_pct": 7.9,
+            "orders_pct": 13.0,
+            "delta": -5.2,
+            "avg": 15.62,
+            "top_wallet_pct": 79,
+            "odds": -127
+          },
+          {
+            "name": "Miami (OH)",
+            "cash": 549.57,
+            "orders": 20,
+            "cash_pct": 92.1,
+            "orders_pct": 87.0,
+            "delta": 5.2,
+            "avg": 27.48,
+            "top_wallet_pct": 99,
+            "odds": 127
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Delaware (-3.5)",
+        "condition_id": "0x0126b97ffdf6fc48c38c70ad18a8d75cc9000000000000000000000000000000",
+        "volume": 146.72,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Delaware",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 125
+          },
+          {
+            "name": "Miami (OH)",
+            "cash": 146.72,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 146.72,
+            "top_wallet_pct": 100,
+            "odds": -125
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Delaware vs. Miami (OH): O/U 57.5",
+        "condition_id": "0x01dc7d4ca6c8feaf85fdf94f1dc27e9325000000000000000000000000000000",
+        "volume": 251.44,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 117
+          },
+          {
+            "name": "Under",
+            "cash": 251.44,
+            "orders": 4,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 62.86,
+            "top_wallet_pct": 100,
+            "odds": -117
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -201,6 +296,10 @@
     "Western Michigan vs. Texas State": {
       "start": "2026-12-21T19:30:00+00:00",
       "slug": "cfb-wmich-txst-2026-12-21"
+    },
+    "Delaware vs. Miami (OH)": {
+      "start": "2026-12-22T18:30:00+00:00",
+      "slug": "cfb-del-miaoh-2026-12-22"
     }
   }
 }
