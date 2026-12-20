@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-20T02:17:12.147848-05:00",
+  "captured_at": "2026-12-20T02:47:14.194149-05:00",
   "sport": "CFB",
   "games": {
     "Appalachian St. vs Middle Tennessee": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 6077.66,
-        "trades": 692,
+        "volume": 6080.59,
+        "trades": 694,
         "sides": [
           {
             "name": "Middle Tennessee",
             "ticker": "KXNCAAFGAME-26DEC21APPMTU-MTU",
-            "cash": 2265.45,
-            "orders": 330,
+            "cash": 2265.93,
+            "orders": 331,
             "cash_pct": 37.3,
             "orders_pct": 47.7,
             "delta": -10.4,
-            "avg": 6.87,
+            "avg": 6.85,
             "top_wallet_pct": null,
             "odds": 245
           },
           {
             "name": "Appalachian St.",
             "ticker": "KXNCAAFGAME-26DEC21APPMTU-APP",
-            "cash": 3812.21,
-            "orders": 362,
+            "cash": 3814.66,
+            "orders": 363,
             "cash_pct": 62.7,
             "orders_pct": 52.3,
             "delta": 10.4,
-            "avg": 10.53,
+            "avg": 10.51,
             "top_wallet_pct": null,
-            "odds": -245
+            "odds": -257
+          }
+        ]
+      }
+    ],
+    "Western Michigan vs Texas St.": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 12648.22,
+        "trades": 1220,
+        "sides": [
+          {
+            "name": "Texas St.",
+            "ticker": "KXNCAAFGAME-26DEC21WMUTXST-TXST",
+            "cash": 7270.96,
+            "orders": 339,
+            "cash_pct": 57.5,
+            "orders_pct": 27.8,
+            "delta": 29.7,
+            "avg": 21.45,
+            "top_wallet_pct": null,
+            "odds": -426
+          },
+          {
+            "name": "Western Michigan",
+            "ticker": "KXNCAAFGAME-26DEC21WMUTXST-WMU",
+            "cash": 5377.26,
+            "orders": 881,
+            "cash_pct": 42.5,
+            "orders_pct": 72.2,
+            "delta": -29.7,
+            "avg": 6.1,
+            "top_wallet_pct": null,
+            "odds": 426
           }
         ]
       }
@@ -42,6 +77,10 @@
     "Appalachian St. vs Middle Tennessee": {
       "start": "2026-12-21T16:00:00+00:00",
       "slug": "KXNCAAFGAME-26DEC21APPMTU"
+    },
+    "Western Michigan vs Texas St.": {
+      "start": "2026-12-21T19:30:00+00:00",
+      "slug": "KXNCAAFGAME-26DEC21WMUTXST"
     }
   }
 }
