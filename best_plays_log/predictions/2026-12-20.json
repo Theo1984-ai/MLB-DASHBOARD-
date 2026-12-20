@@ -285,12 +285,12 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
-      "winner": "Boston Bruins",
-      "win_prob": 0.502,
+      "t": "2026-12-20T11:45:25.739530-05:00",
+      "winner": "Philadelphia Flyers",
+      "win_prob": 0.501,
       "win_conf": "Low",
       "alert_pick": null,
-      "model_winner": "Boston Bruins",
+      "model_winner": "Philadelphia Flyers",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
@@ -305,24 +305,25 @@
       "ou_pick": "Under",
       "ou_gap": 0.1,
       "ou_conf": "Low",
-      "ou_prob": 0.516,
+      "ou_prob": 0.509,
       "pin_favorite": "Boston Bruins",
-      "pin_win_prob": 0.5,
-      "market_win_prob_home": 0.507,
+      "pin_win_prob": 0.51,
+      "market_win_prob_home": 0.493,
       "adj_away": 0.01,
       "adj_home": -0.01,
       "reasons": [
-        "Pinnacle team totals imply Philadelphia Flyers 3.3, Boston Bruins 3.3.",
+        "Pinnacle team totals imply Philadelphia Flyers 3.3, Boston Bruins 3.4.",
         "Philadelphia Flyers: 1 Over / 0 Under prop plays (+0.01 to its score).",
         "Boston Bruins: 1 Over / 1 Under prop plays (-0.01 to its score).",
-        "Pinnacle moneyline gives Boston Bruins 51% to win.",
-        "Spread: Boston Bruins -1.5.",
-        "Pinnacle's game total is 6.5 (48% Over after removing the vig).",
+        "Boston Bruins's expected score moved +0.1 since the day's first snapshot.",
+        "Pinnacle moneyline gives Boston Bruins 49% to win.",
+        "Spread: Philadelphia Flyers -1.5.",
+        "Pinnacle's game total is 6.5 (49% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 6.6.",
-        "Over/Under: Under 6.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
+        "Over/Under: Under 6.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -576,6 +577,17 @@
         "ou_pick": "Under",
         "ou_ref": 6.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Philadelphia Flyers",
+        "win_prob": 0.501,
+        "pred_away": 3.3,
+        "pred_home": 3.3,
+        "pred_total": 6.6,
+        "ou_pick": "Under",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -615,45 +627,43 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Dallas Stars",
-      "win_prob": 0.526,
+      "win_prob": 0.522,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Dallas Stars",
-      "alert_ou": "Under",
+      "alert_ou": null,
       "model_ou_pick": "Over",
-      "alert_applied": true,
+      "alert_applied": false,
       "pred_away": 3.0,
       "pred_home": 2.8,
-      "pred_margin": 0.2,
+      "pred_margin": 0.1,
       "pred_total": 5.8,
       "pin_total": 5.5,
       "soft_total": null,
       "ou_ref": 5.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Under",
+      "ou_pick": "Over",
       "ou_gap": 0.3,
       "ou_conf": "Low",
-      "ou_prob": 0.48,
+      "ou_prob": 0.522,
       "pin_favorite": "Dallas Stars",
-      "pin_win_prob": 0.526,
-      "market_win_prob_home": 0.474,
+      "pin_win_prob": 0.524,
+      "market_win_prob_home": 0.478,
       "adj_away": -0.01,
-      "adj_home": -0.01,
+      "adj_home": 0.0,
       "reasons": [
-        "Line alert: both team totals flagged Under, so we lean Under 5.5 (the model alone had Over at 52%).",
         "Pinnacle team totals imply Dallas Stars 3.1, Winnipeg Jets 2.9.",
         "Dallas Stars: 0 Over / 1 Under prop plays (-0.01 to its score).",
-        "Winnipeg Jets: 0 Over / 1 Under prop plays (-0.01 to its score).",
-        "Pinnacle moneyline gives Winnipeg Jets 47% to win.",
+        "Pinnacle moneyline gives Winnipeg Jets 48% to win.",
         "Spread: Dallas Stars -1.5.",
         "Pinnacle's game total is 5.5 (52% Over after removing the vig).",
-        "Props lean adds -0.03 to the total, so we expect 5.8.",
-        "Over/Under: Under 5.5 (48% chance, Low confidence)."
+        "Props lean adds -0.01 to the total, so we expect 5.8.",
+        "Over/Under: Over 5.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -907,6 +917,17 @@
         "ou_pick": "Under",
         "ou_ref": 5.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Dallas Stars",
+        "win_prob": 0.522,
+        "pred_away": 3.0,
+        "pred_home": 2.8,
+        "pred_total": 5.8,
+        "ou_pick": "Over",
+        "ou_ref": 5.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -946,7 +967,7 @@
       "adj_home": -0.03
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Tampa Bay Lightning",
       "win_prob": 0.523,
       "win_conf": "Low",
@@ -983,7 +1004,7 @@
         "Over/Under: Over 6.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -1237,6 +1258,17 @@
         "ou_pick": "Over",
         "ou_ref": 6.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Tampa Bay Lightning",
+        "win_prob": 0.523,
+        "pred_away": 3.2,
+        "pred_home": 3.0,
+        "pred_total": 6.2,
+        "ou_pick": "Over",
+        "ou_ref": 6.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -1276,7 +1308,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Buffalo Sabres",
       "win_prob": 0.597,
       "win_conf": "Low",
@@ -1312,7 +1344,7 @@
         "Over/Under: Under 6.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -1566,6 +1598,17 @@
         "ou_pick": "Under",
         "ou_ref": 6.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Buffalo Sabres",
+        "win_prob": 0.597,
+        "pred_away": 2.9,
+        "pred_home": 3.6,
+        "pred_total": 6.5,
+        "ou_pick": "Under",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -1605,9 +1648,9 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Edmonton Oilers",
-      "win_prob": 0.578,
+      "win_prob": 0.576,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Edmonton Oilers",
@@ -1616,7 +1659,7 @@
       "alert_applied": false,
       "pred_away": 3.0,
       "pred_home": 3.6,
-      "pred_margin": 0.6,
+      "pred_margin": 0.5,
       "pred_total": 6.6,
       "pin_total": 6.5,
       "soft_total": null,
@@ -1625,10 +1668,10 @@
       "ou_pick": "Under",
       "ou_gap": 0.1,
       "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_prob": 0.511,
       "pin_favorite": "Edmonton Oilers",
-      "pin_win_prob": 0.584,
-      "market_win_prob_home": 0.569,
+      "pin_win_prob": 0.582,
+      "market_win_prob_home": 0.566,
       "adj_away": -0.01,
       "adj_home": 0.01,
       "reasons": [
@@ -1642,7 +1685,7 @@
         "Over/Under: Under 6.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -1896,6 +1939,17 @@
         "ou_pick": "Under",
         "ou_ref": 6.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Edmonton Oilers",
+        "win_prob": 0.576,
+        "pred_away": 3.0,
+        "pred_home": 3.6,
+        "pred_total": 6.6,
+        "ou_pick": "Under",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -1935,43 +1989,43 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "New Jersey Devils",
-      "win_prob": 0.597,
-      "win_conf": "Low",
+      "win_prob": 0.602,
+      "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "New Jersey Devils",
       "alert_ou": null,
-      "model_ou_pick": "Over",
+      "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 2.8,
-      "pred_home": 3.4,
+      "pred_away": 2.9,
+      "pred_home": 3.6,
       "pred_margin": 0.7,
-      "pred_total": 6.2,
-      "pin_total": 6.0,
+      "pred_total": 6.5,
+      "pin_total": 6.5,
       "soft_total": null,
-      "ou_ref": 6.0,
+      "ou_ref": 6.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Over",
-      "ou_gap": 0.2,
+      "ou_pick": "Under",
+      "ou_gap": 0.0,
       "ou_conf": "Low",
-      "ou_prob": 0.508,
+      "ou_prob": 0.526,
       "pin_favorite": "New Jersey Devils",
-      "pin_win_prob": 0.603,
-      "market_win_prob_home": 0.59,
+      "pin_win_prob": 0.609,
+      "market_win_prob_home": 0.593,
       "adj_away": 0.0,
       "adj_home": 0.01,
       "reasons": [
-        "Pinnacle team totals imply Nashville Predators 2.8, New Jersey Devils 3.5.",
+        "Pinnacle team totals imply Nashville Predators 2.9, New Jersey Devils 3.5.",
         "New Jersey Devils: 1 Over / 0 Under prop plays (+0.01 to its score).",
         "Pinnacle moneyline gives New Jersey Devils 59% to win.",
         "Spread: New Jersey Devils -1.5.",
-        "Pinnacle's game total is 6.0 (51% Over after removing the vig).",
-        "Props lean adds +0.01 to the total, so we expect 6.2.",
-        "Over/Under: Over 6.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 6.5 (47% Over after removing the vig).",
+        "Props lean adds +0.01 to the total, so we expect 6.5.",
+        "Over/Under: Under 6.5 (53% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -2225,6 +2279,17 @@
         "ou_pick": "Over",
         "ou_ref": 6.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "New Jersey Devils",
+        "win_prob": 0.602,
+        "pred_away": 2.9,
+        "pred_home": 3.6,
+        "pred_total": 6.5,
+        "ou_pick": "Under",
+        "ou_ref": 6.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -2264,7 +2329,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Colorado Avalanche",
       "win_prob": 0.749,
       "win_conf": "High",
@@ -2299,7 +2364,7 @@
         "Over/Under: Over 6.5 (55% chance, Medium confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -2553,6 +2618,17 @@
         "ou_pick": "Over",
         "ou_ref": 6.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Colorado Avalanche",
+        "win_prob": 0.749,
+        "pred_away": 2.7,
+        "pred_home": 4.4,
+        "pred_total": 7.0,
+        "ou_pick": "Over",
+        "ou_ref": 6.5,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -2592,45 +2668,45 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Houston Rockets",
-      "win_prob": 0.738,
+      "win_prob": 0.739,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Houston Rockets",
       "alert_ou": null,
-      "model_ou_pick": "Over",
+      "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 116.0,
-      "pred_home": 107.8,
+      "pred_away": 115.5,
+      "pred_home": 107.4,
       "pred_margin": 8.2,
-      "pred_total": 223.8,
+      "pred_total": 222.9,
       "pin_total": 223.5,
       "soft_total": null,
       "ou_ref": 223.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Over",
-      "ou_gap": 0.2,
+      "ou_pick": "Under",
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.506,
+      "ou_prob": 0.513,
       "pin_favorite": "Houston Rockets",
-      "pin_win_prob": 0.752,
-      "market_win_prob_home": 0.276,
-      "adj_away": 0.12,
+      "pin_win_prob": 0.753,
+      "market_win_prob_home": 0.274,
+      "adj_away": 0.06,
       "adj_home": 0.12,
       "reasons": [
-        "Pinnacle team totals imply Houston Rockets 115.8, Toronto Raptors 107.7.",
-        "Houston Rockets: 6 Over / 3 Under prop plays (+0.12 to its score).",
+        "Pinnacle team totals imply Houston Rockets 115.5, Toronto Raptors 107.3.",
+        "Houston Rockets: 6 Over / 4 Under prop plays (+0.06 to its score).",
         "Toronto Raptors: 3 Over / 1 Under prop plays (+0.12 to its score).",
-        "Houston Rockets's expected score moved +0.5 since the day's first snapshot.",
-        "Pinnacle moneyline gives Toronto Raptors 28% to win.",
+        "Toronto Raptors's expected score moved -0.7 since the day's first snapshot.",
+        "Pinnacle moneyline gives Toronto Raptors 27% to win.",
         "Spread: Houston Rockets -8.0.",
-        "Pinnacle's game total is 223.5 (50% Over after removing the vig).",
-        "Props lean adds +0.25 to the total, so we expect 223.8.",
-        "Over/Under: Over 223.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 223.5 (48% Over after removing the vig).",
+        "Props lean adds +0.19 to the total, so we expect 222.9.",
+        "Over/Under: Under 223.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -2884,6 +2960,17 @@
         "ou_pick": "Over",
         "ou_ref": 223.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Houston Rockets",
+        "win_prob": 0.739,
+        "pred_away": 115.5,
+        "pred_home": 107.4,
+        "pred_total": 222.9,
+        "ou_pick": "Under",
+        "ou_ref": 223.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -2923,46 +3010,46 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Memphis Grizzlies",
-      "win_prob": 0.646,
+      "win_prob": 0.647,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Memphis Grizzlies",
       "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 108.1,
-      "pred_home": 113.0,
-      "pred_margin": 4.8,
-      "pred_total": 221.1,
+      "pred_away": 107.9,
+      "pred_home": 112.8,
+      "pred_margin": 4.9,
+      "pred_total": 220.7,
       "pin_total": 220.0,
       "soft_total": null,
       "ou_ref": 220.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 1.1,
+      "ou_gap": 0.7,
       "ou_conf": "Low",
-      "ou_prob": 0.525,
+      "ou_prob": 0.516,
       "pin_favorite": "Memphis Grizzlies",
-      "pin_win_prob": 0.648,
+      "pin_win_prob": 0.647,
       "market_win_prob_home": 0.635,
-      "adj_away": -0.02,
+      "adj_away": -0.1,
       "adj_home": 0.26,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Phoenix Suns 108.2, Memphis Grizzlies 112.8.",
-        "Phoenix Suns: 4 Over / 4 Under prop plays (-0.02 to its score).",
+        "Pinnacle team totals imply Phoenix Suns 108.1, Memphis Grizzlies 112.6.",
+        "Phoenix Suns: 3 Over / 4 Under prop plays (-0.10 to its score).",
         "Memphis Grizzlies: 3 Over / 0 Under prop plays (+0.26 to its score).",
-        "Phoenix Suns's expected score moved -0.5 since the day's first snapshot.",
+        "Phoenix Suns's expected score moved -0.7 since the day's first snapshot.",
         "Pinnacle moneyline gives Memphis Grizzlies 64% to win.",
         "Spread: Memphis Grizzlies -5.5.",
-        "Pinnacle's game total is 220.0 (52% Over after removing the vig).",
-        "Props lean adds +0.24 to the total, so we expect 221.1.",
+        "Pinnacle's game total is 220.0 (51% Over after removing the vig).",
+        "Props lean adds +0.15 to the total, so we expect 220.7.",
         "Over/Under: Over 220.0 (52% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -3216,6 +3303,17 @@
         "ou_pick": "Over",
         "ou_ref": 220.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Memphis Grizzlies",
+        "win_prob": 0.647,
+        "pred_away": 107.9,
+        "pred_home": 112.8,
+        "pred_total": 220.7,
+        "ou_pick": "Over",
+        "ou_ref": 220.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -3255,45 +3353,45 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Miami Heat",
-      "win_prob": 0.86,
+      "win_prob": 0.862,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Miami Heat",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 109.3,
-      "pred_home": 123.5,
-      "pred_margin": 14.3,
-      "pred_total": 232.8,
+      "pred_away": 109.2,
+      "pred_home": 123.6,
+      "pred_margin": 14.4,
+      "pred_total": 232.9,
       "pin_total": 233.5,
       "soft_total": null,
       "ou_ref": 233.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.7,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_prob": 0.514,
       "pin_favorite": "Miami Heat",
-      "pin_win_prob": 0.877,
-      "market_win_prob_home": 0.837,
-      "adj_away": -0.12,
-      "adj_home": 0.21,
+      "pin_win_prob": 0.881,
+      "market_win_prob_home": 0.84,
+      "adj_away": -0.02,
+      "adj_home": 0.25,
       "reasons": [
-        "Pinnacle team totals imply Sacramento Kings 109.5, Miami Heat 123.4.",
-        "Sacramento Kings: 0 Over / 2 Under prop plays (-0.12 to its score).",
-        "Miami Heat: 4 Over / 3 Under prop plays (+0.21 to its score).",
+        "Pinnacle team totals imply Sacramento Kings 109.4, Miami Heat 123.5.",
+        "Sacramento Kings: 1 Over / 1 Under prop plays (-0.02 to its score).",
+        "Miami Heat: 3 Over / 3 Under prop plays (+0.25 to its score).",
         "Pinnacle moneyline gives Miami Heat 84% to win.",
         "Spread: Miami Heat -13.5.",
         "Blowout risk: starters may sit, which hurts the Over.",
         "Pinnacle's game total is 233.5 (48% Over after removing the vig).",
-        "Props lean adds +0.08 to the total, so we expect 232.8.",
-        "Over/Under: Under 233.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
+        "Props lean adds +0.23 to the total, so we expect 232.9.",
+        "Over/Under: Under 233.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -3547,6 +3645,17 @@
         "ou_pick": "Under",
         "ou_ref": 233.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Miami Heat",
+        "win_prob": 0.862,
+        "pred_away": 109.2,
+        "pred_home": 123.6,
+        "pred_total": 232.9,
+        "ou_pick": "Under",
+        "ou_ref": 233.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -3586,46 +3695,46 @@
       "adj_home": 0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Cleveland Cavaliers",
       "win_prob": 0.737,
       "win_conf": "High",
-      "alert_pick": "Utah Jazz",
+      "alert_pick": null,
       "model_winner": "Cleveland Cavaliers",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 114.6,
-      "pred_home": 122.7,
+      "pred_home": 122.6,
       "pred_margin": 8.1,
-      "pred_total": 237.3,
+      "pred_total": 237.2,
       "pin_total": 237.0,
       "soft_total": null,
       "ou_ref": 237.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.3,
+      "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.507,
+      "ou_prob": 0.504,
       "pin_favorite": "Cleveland Cavaliers",
       "pin_win_prob": 0.742,
       "market_win_prob_home": 0.725,
-      "adj_away": -0.27,
-      "adj_home": -0.02,
+      "adj_away": -0.35,
+      "adj_home": -0.08,
       "reasons": [
-        "Line alert (info only, not used for NBA picks yet): Utah Jazz team total flagged Over and Cleveland Cavaliers Under, which points to Utah Jazz, but the model has Cleveland Cavaliers.",
+        "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
         "Pinnacle team totals imply Utah Jazz 115.0, Cleveland Cavaliers 122.8.",
-        "Utah Jazz: 2 Over / 3 Under prop plays (-0.27 to its score).",
-        "Cleveland Cavaliers: 4 Over / 3 Under prop plays (-0.02 to its score).",
+        "Utah Jazz: 1 Over / 3 Under prop plays (-0.35 to its score).",
+        "Cleveland Cavaliers: 4 Over / 3 Under prop plays (-0.08 to its score).",
         "Utah Jazz's expected score moved -0.7 since the day's first snapshot.",
         "Pinnacle moneyline gives Cleveland Cavaliers 72% to win.",
         "Spread: Cleveland Cavaliers -7.5.",
         "Pinnacle's game total is 237.0 (51% Over after removing the vig).",
-        "Props lean adds -0.29 to the total, so we expect 237.3.",
-        "Over/Under: Over 237.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Props lean adds -0.44 to the total, so we expect 237.2.",
+        "Over/Under: Over 237.0 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -3879,6 +3988,17 @@
         "ou_pick": "Over",
         "ou_ref": 237.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Cleveland Cavaliers",
+        "win_prob": 0.737,
+        "pred_away": 114.6,
+        "pred_home": 122.6,
+        "pred_total": 237.2,
+        "ou_pick": "Over",
+        "ou_ref": 237.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -3918,13 +4038,13 @@
       "adj_home": 0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "San Antonio Spurs",
       "win_prob": 0.786,
       "win_conf": "High",
-      "alert_pick": null,
+      "alert_pick": "San Antonio Spurs",
       "model_winner": "San Antonio Spurs",
-      "alert_ou": "Over",
+      "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
       "pred_away": 117.8,
@@ -3938,26 +4058,26 @@
       "ou_pick": "Under",
       "ou_gap": 0.2,
       "ou_conf": "Low",
-      "ou_prob": 0.504,
+      "ou_prob": 0.505,
       "pin_favorite": "San Antonio Spurs",
       "pin_win_prob": 0.807,
       "market_win_prob_home": 0.223,
-      "adj_away": -0.06,
-      "adj_home": 0.5,
+      "adj_away": -0.08,
+      "adj_home": 0.48,
       "reasons": [
-        "Line alert (info only, not used for NBA picks yet): both team totals flagged Over, but the model has Under.",
+        "Line alert (info only, not used for NBA picks yet): San Antonio Spurs team total flagged Over and New Orleans Pelicans Under, which points to San Antonio Spurs, the same as the model.",
         "Pinnacle team totals imply San Antonio Spurs 118.0, New Orleans Pelicans 107.5.",
-        "San Antonio Spurs: 5 Over / 3 Under prop plays (-0.06 to its score).",
-        "New Orleans Pelicans: 4 Over / 3 Under prop plays (+0.50 to its score).",
+        "San Antonio Spurs: 4 Over / 3 Under prop plays (-0.08 to its score).",
+        "New Orleans Pelicans: 4 Over / 1 Under prop plays (+0.48 to its score).",
         "Pinnacle moneyline gives New Orleans Pelicans 22% to win.",
         "Spread: San Antonio Spurs -10.0.",
         "Blowout risk: starters may sit, which hurts the Over.",
         "Pinnacle's game total is 226.0 (49% Over after removing the vig).",
-        "Props lean adds +0.44 to the total, so we expect 225.8.",
-        "Over/Under: Under 226.0 (50% chance, Low confidence)."
+        "Props lean adds +0.40 to the total, so we expect 225.8.",
+        "Over/Under: Under 226.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -4211,6 +4331,17 @@
         "ou_pick": "Under",
         "ou_ref": 226.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "San Antonio Spurs",
+        "win_prob": 0.786,
+        "pred_away": 117.8,
+        "pred_home": 108.0,
+        "pred_total": 225.8,
+        "ou_pick": "Under",
+        "ou_ref": 226.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4250,7 +4381,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Houston Cougars",
       "win_prob": 0.878,
       "win_conf": "High",
@@ -4289,7 +4420,7 @@
         "Over/Under: Over 148.5 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -4543,6 +4674,17 @@
         "ou_pick": "Over",
         "ou_ref": 148.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Houston Cougars",
+        "win_prob": 0.878,
+        "pred_away": 80.8,
+        "pred_home": 67.7,
+        "pred_total": 148.5,
+        "ou_pick": "Over",
+        "ou_ref": 148.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4582,7 +4724,7 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Oklahoma St Cowboys",
       "win_prob": 0.91,
       "win_conf": "High",
@@ -4621,7 +4763,7 @@
         "Over/Under: Under 148.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -4875,6 +5017,17 @@
         "ou_pick": "Under",
         "ou_ref": 148.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Oklahoma St Cowboys",
+        "win_prob": 0.91,
+        "pred_away": 66.6,
+        "pred_home": 81.6,
+        "pred_total": 148.2,
+        "ou_pick": "Under",
+        "ou_ref": 148.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -4914,7 +5067,7 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "North Dakota St Bison",
       "win_prob": 0.732,
       "win_conf": "High",
@@ -4955,7 +5108,7 @@
         "Team-total value: Idaho State Bengals OVER 73.5 @ Caesars -105 (edge +1.6%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -5209,6 +5362,17 @@
         "ou_pick": "Under",
         "ou_ref": 155.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "North Dakota St Bison",
+        "win_prob": 0.732,
+        "pred_away": 74.3,
+        "pred_home": 81.1,
+        "pred_total": 155.4,
+        "ou_pick": "Under",
+        "ou_ref": 155.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -5248,7 +5412,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Duquesne Dukes",
       "win_prob": 0.934,
       "win_conf": "High",
@@ -5286,7 +5450,7 @@
         "Over/Under: Under 141.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -5540,6 +5704,17 @@
         "ou_pick": "Under",
         "ou_ref": 141.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Duquesne Dukes",
+        "win_prob": 0.934,
+        "pred_away": 62.4,
+        "pred_home": 79.0,
+        "pred_total": 141.3,
+        "ou_pick": "Under",
+        "ou_ref": 141.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -5579,7 +5754,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Dartmouth Big Green",
       "win_prob": 0.61,
       "win_conf": "Medium",
@@ -5617,7 +5792,7 @@
         "Over/Under: Over 154.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -5871,6 +6046,17 @@
         "ou_pick": "Over",
         "ou_ref": 154.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Dartmouth Big Green",
+        "win_prob": 0.61,
+        "pred_away": 75.8,
+        "pred_home": 79.3,
+        "pred_total": 155.1,
+        "ou_pick": "Over",
+        "ou_ref": 154.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -5910,7 +6096,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Tennessee Volunteers",
       "win_prob": 0.996,
       "win_conf": "High",
@@ -5946,7 +6132,7 @@
         "Over/Under: Over 131.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -6200,6 +6386,17 @@
         "ou_pick": "Over",
         "ou_ref": 131.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Tennessee Volunteers",
+        "win_prob": 0.996,
+        "pred_away": 51.2,
+        "pred_home": 80.4,
+        "pred_total": 131.6,
+        "ou_pick": "Over",
+        "ou_ref": 131.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -6239,45 +6436,46 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Harvard Crimson",
-      "win_prob": 0.729,
+      "win_prob": 0.73,
       "win_conf": "High",
-      "alert_pick": "Northern Kentucky Norse",
+      "alert_pick": null,
       "model_winner": "Harvard Crimson",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 65.9,
-      "pred_home": 72.7,
+      "pred_away": 66.1,
+      "pred_home": 72.9,
       "pred_margin": 6.8,
-      "pred_total": 138.6,
+      "pred_total": 139.0,
       "pin_total": 138.5,
       "soft_total": null,
       "ou_ref": 138.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.1,
+      "ou_gap": 0.5,
       "ou_conf": "Low",
-      "ou_prob": 0.503,
+      "ou_prob": 0.512,
       "pin_favorite": "Harvard Crimson",
-      "pin_win_prob": 0.736,
+      "pin_win_prob": 0.735,
       "market_win_prob_home": 0.728,
-      "adj_away": 0.06,
-      "adj_home": -0.12,
+      "adj_away": -0.06,
+      "adj_home": -0.19,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): Northern Kentucky Norse team total flagged Over and Harvard Crimson Under, which points to Northern Kentucky Norse, but the model has Harvard Crimson.",
-        "Pinnacle team totals imply Northern Kentucky Norse 65.5, Harvard Crimson 72.5.",
-        "Northern Kentucky Norse: 1 Over / 0 Under prop plays (+0.06 to its score).",
-        "Harvard Crimson: 0 Over / 1 Under prop plays (-0.12 to its score).",
+        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
+        "Pinnacle team totals imply Northern Kentucky Norse 65.8, Harvard Crimson 72.7.",
+        "Northern Kentucky Norse: 0 Over / 1 Under prop plays (-0.06 to its score).",
+        "Harvard Crimson: 0 Over / 1 Under prop plays (-0.19 to its score).",
+        "Harvard Crimson's expected score moved +0.8 since the day's first snapshot.",
         "Pinnacle moneyline gives Harvard Crimson 73% to win.",
         "Spread: Harvard Crimson -7.5.",
-        "Pinnacle's game total is 138.5 (50% Over after removing the vig).",
-        "Props lean adds -0.06 to the total, so we expect 138.6.",
-        "Over/Under: Over 138.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 138.5 (52% Over after removing the vig).",
+        "Props lean adds -0.25 to the total, so we expect 139.0.",
+        "Over/Under: Over 138.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -6531,6 +6729,17 @@
         "ou_pick": "Over",
         "ou_ref": 138.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Harvard Crimson",
+        "win_prob": 0.73,
+        "pred_away": 66.1,
+        "pred_home": 72.9,
+        "pred_total": 139.0,
+        "ou_pick": "Over",
+        "ou_ref": 138.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -6570,7 +6779,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Oregon Ducks",
       "win_prob": 0.894,
       "win_conf": "High",
@@ -6580,8 +6789,8 @@
       "model_ou_pick": "Under",
       "alert_applied": false,
       "pred_away": 70.8,
-      "pred_home": 84.7,
-      "pred_margin": 13.9,
+      "pred_home": 84.8,
+      "pred_margin": 14.0,
       "pred_total": 155.6,
       "pin_total": 156.0,
       "soft_total": null,
@@ -6592,13 +6801,13 @@
       "ou_conf": "Low",
       "ou_prob": 0.511,
       "pin_favorite": "Oregon Ducks",
-      "pin_win_prob": 0.895,
+      "pin_win_prob": 0.896,
       "market_win_prob_home": 0.89,
       "adj_away": -0.06,
       "adj_home": 0.06,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): Oregon Ducks team total flagged Over and Portland St Vikings Under, which points to Oregon Ducks, the same as the model.",
-        "Pinnacle team totals imply Portland St Vikings 70.5, Oregon Ducks 84.3.",
+        "Pinnacle team totals imply Portland St Vikings 70.6, Oregon Ducks 84.5.",
         "Portland St Vikings: 0 Over / 1 Under prop plays (-0.06 to its score).",
         "Oregon Ducks: 1 Over / 0 Under prop plays (+0.06 to its score).",
         "Pinnacle moneyline gives Oregon Ducks 89% to win.",
@@ -6608,7 +6817,7 @@
         "Over/Under: Under 156.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -6862,6 +7071,17 @@
         "ou_pick": "Under",
         "ou_ref": 156.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Oregon Ducks",
+        "win_prob": 0.894,
+        "pred_away": 70.8,
+        "pred_home": 84.8,
+        "pred_total": 155.6,
+        "ou_pick": "Under",
+        "ou_ref": 156.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -6901,46 +7121,46 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "CSU Fullerton Titans",
       "win_prob": 0.796,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "CSU Fullerton Titans",
       "alert_ou": "Under",
-      "model_ou_pick": "Over",
+      "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 79.1,
-      "pred_home": 88.5,
+      "pred_away": 79.3,
+      "pred_home": 88.8,
       "pred_margin": 9.5,
-      "pred_total": 167.6,
-      "pin_total": 167.0,
+      "pred_total": 168.1,
+      "pin_total": 168.5,
       "soft_total": null,
-      "ou_ref": 167.0,
+      "ou_ref": 168.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Over",
-      "ou_gap": 0.6,
+      "ou_pick": "Under",
+      "ou_gap": 0.4,
       "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_prob": 0.511,
       "pin_favorite": "CSU Fullerton Titans",
       "pin_win_prob": 0.805,
-      "market_win_prob_home": 0.786,
-      "adj_away": -0.06,
-      "adj_home": -0.06,
+      "market_win_prob_home": 0.787,
+      "adj_away": -0.12,
+      "adj_home": -0.12,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Utah Tech Trailblazers 78.9, CSU Fullerton Titans 88.4.",
-        "Utah Tech Trailblazers: 0 Over / 1 Under prop plays (-0.06 to its score).",
-        "CSU Fullerton Titans: 0 Over / 1 Under prop plays (-0.06 to its score).",
-        "CSU Fullerton Titans's expected score moved +0.8 since the day's first snapshot.",
+        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
+        "Pinnacle team totals imply Utah Tech Trailblazers 79.2, CSU Fullerton Titans 88.7.",
+        "Utah Tech Trailblazers: 0 Over / 1 Under prop plays (-0.12 to its score).",
+        "CSU Fullerton Titans: 0 Over / 1 Under prop plays (-0.12 to its score).",
+        "CSU Fullerton Titans's expected score moved +1.1 since the day's first snapshot.",
         "Pinnacle moneyline gives CSU Fullerton Titans 79% to win.",
         "Spread: CSU Fullerton Titans -10.0.",
-        "Pinnacle's game total is 167.0 (52% Over after removing the vig).",
-        "Props lean adds -0.12 to the total, so we expect 167.6.",
-        "Over/Under: Over 167.0 (52% chance, Low confidence)."
+        "Pinnacle's game total is 168.5 (50% Over after removing the vig).",
+        "Props lean adds -0.25 to the total, so we expect 168.1.",
+        "Over/Under: Under 168.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -7194,6 +7414,17 @@
         "ou_pick": "Over",
         "ou_ref": 167.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "CSU Fullerton Titans",
+        "win_prob": 0.796,
+        "pred_away": 79.3,
+        "pred_home": 88.8,
+        "pred_total": 168.1,
+        "ou_pick": "Under",
+        "ou_ref": 168.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -7233,45 +7464,45 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Colorado St Rams",
-      "win_prob": 0.662,
+      "win_prob": 0.661,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Colorado St Rams",
       "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 76.1,
-      "pred_home": 80.7,
-      "pred_margin": 4.6,
-      "pred_total": 156.8,
+      "pred_away": 75.9,
+      "pred_home": 80.5,
+      "pred_margin": 4.5,
+      "pred_total": 156.4,
       "pin_total": 157.0,
       "soft_total": null,
       "ou_ref": 157.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.2,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
+      "ou_prob": 0.515,
       "pin_favorite": "Colorado St Rams",
-      "pin_win_prob": 0.667,
+      "pin_win_prob": 0.666,
       "market_win_prob_home": 0.661,
-      "adj_away": -0.12,
+      "adj_away": -0.06,
       "adj_home": -0.25,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Florida Atlantic Owls 75.9, Colorado St Rams 80.6.",
-        "Florida Atlantic Owls: 0 Over / 1 Under prop plays (-0.12 to its score).",
+        "Pinnacle team totals imply Florida Atlantic Owls 75.7, Colorado St Rams 80.4.",
+        "Florida Atlantic Owls: 0 Over / 1 Under prop plays (-0.06 to its score).",
         "Colorado St Rams: 0 Over / 1 Under prop plays (-0.25 to its score).",
         "Pinnacle moneyline gives Colorado St Rams 66% to win.",
         "Spread: Colorado St Rams -5.0.",
-        "Pinnacle's game total is 157.0 (50% Over after removing the vig).",
-        "Props lean adds -0.38 to the total, so we expect 156.8.",
-        "Over/Under: Under 157.0 (51% chance, Low confidence)."
+        "Pinnacle's game total is 157.0 (49% Over after removing the vig).",
+        "Props lean adds -0.31 to the total, so we expect 156.4.",
+        "Over/Under: Under 157.0 (52% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -7525,6 +7756,17 @@
         "ou_pick": "Under",
         "ou_ref": 157.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Colorado St Rams",
+        "win_prob": 0.661,
+        "pred_away": 75.9,
+        "pred_home": 80.5,
+        "pred_total": 156.4,
+        "ou_pick": "Under",
+        "ou_ref": 157.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -7564,7 +7806,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Montana St Bobcats",
       "win_prob": 0.826,
       "win_conf": "High",
@@ -7602,7 +7844,7 @@
         "Over/Under: Over 149.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -7856,6 +8098,17 @@
         "ou_pick": "Over",
         "ou_ref": 149.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Montana St Bobcats",
+        "win_prob": 0.826,
+        "pred_away": 69.8,
+        "pred_home": 80.0,
+        "pred_total": 149.8,
+        "ou_pick": "Over",
+        "ou_ref": 149.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -7895,7 +8148,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Kent State Golden Flashes",
       "win_prob": 0.814,
       "win_conf": "High",
@@ -7933,7 +8186,7 @@
         "Over/Under: Under 145.0 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -8187,6 +8440,17 @@
         "ou_pick": "Under",
         "ou_ref": 145.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Kent State Golden Flashes",
+        "win_prob": 0.814,
+        "pred_away": 77.0,
+        "pred_home": 67.3,
+        "pred_total": 144.3,
+        "ou_pick": "Under",
+        "ou_ref": 145.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -8226,7 +8490,7 @@
       "adj_home": -0.25
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Arizona St Sun Devils",
       "win_prob": 0.88,
       "win_conf": "High",
@@ -8264,7 +8528,7 @@
         "Over/Under: Under 141.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -8518,6 +8782,17 @@
         "ou_pick": "Under",
         "ou_ref": 141.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Arizona St Sun Devils",
+        "win_prob": 0.88,
+        "pred_away": 63.9,
+        "pred_home": 77.0,
+        "pred_total": 140.9,
+        "ou_pick": "Under",
+        "ou_ref": 141.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -8557,7 +8832,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Illinois Fighting Illini",
       "win_prob": 0.961,
       "win_conf": "High",
@@ -8596,7 +8871,7 @@
         "Over/Under: Over 170.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -8850,6 +9125,17 @@
         "ou_pick": "Over",
         "ou_ref": 170.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Illinois Fighting Illini",
+        "win_prob": 0.961,
+        "pred_away": 94.8,
+        "pred_home": 75.4,
+        "pred_total": 170.2,
+        "ou_pick": "Over",
+        "ou_ref": 170.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -8889,45 +9175,45 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Nevada Wolf Pack",
-      "win_prob": 0.744,
+      "win_prob": 0.734,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Nevada Wolf Pack",
       "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 74.6,
-      "pred_home": 67.3,
-      "pred_margin": 7.3,
-      "pred_total": 141.9,
+      "pred_away": 74.5,
+      "pred_home": 67.4,
+      "pred_margin": 7.1,
+      "pred_total": 141.8,
       "pin_total": 142.5,
       "soft_total": null,
       "ou_ref": 142.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.6,
+      "ou_gap": 0.7,
       "ou_conf": "Low",
-      "ou_prob": 0.515,
+      "ou_prob": 0.517,
       "pin_favorite": "Nevada Wolf Pack",
-      "pin_win_prob": 0.748,
-      "market_win_prob_home": 0.26,
-      "adj_away": -0.17,
-      "adj_home": -0.17,
+      "pin_win_prob": 0.736,
+      "market_win_prob_home": 0.273,
+      "adj_away": -0.08,
+      "adj_home": -0.25,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Nevada Wolf Pack 74.5, Loyola (Chi) Ramblers 67.1.",
-        "Nevada Wolf Pack: 0 Over / 1 Under prop plays (-0.17 to its score).",
-        "Loyola (Chi) Ramblers: 0 Over / 1 Under prop plays (-0.17 to its score).",
-        "Pinnacle moneyline gives Loyola (Chi) Ramblers 26% to win.",
-        "Spread: Nevada Wolf Pack -7.5.",
+        "Pinnacle team totals imply Nevada Wolf Pack 74.2, Loyola (Chi) Ramblers 67.3.",
+        "Nevada Wolf Pack: 0 Over / 1 Under prop plays (-0.08 to its score).",
+        "Loyola (Chi) Ramblers: 0 Over / 1 Under prop plays (-0.25 to its score).",
+        "Pinnacle moneyline gives Loyola (Chi) Ramblers 27% to win.",
+        "Spread: Nevada Wolf Pack -6.5.",
         "Pinnacle's game total is 142.5 (49% Over after removing the vig).",
-        "Props lean adds -0.33 to the total, so we expect 141.9.",
-        "Over/Under: Under 142.5 (51% chance, Low confidence)."
+        "Props lean adds -0.33 to the total, so we expect 141.8.",
+        "Over/Under: Under 142.5 (52% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -9181,6 +9467,17 @@
         "ou_pick": "Under",
         "ou_ref": 142.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Nevada Wolf Pack",
+        "win_prob": 0.734,
+        "pred_away": 74.5,
+        "pred_home": 67.4,
+        "pred_total": 141.8,
+        "ou_pick": "Under",
+        "ou_ref": 142.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -9220,7 +9517,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Hawai'i Rainbow Warriors",
       "win_prob": 0.508,
       "win_conf": "Low",
@@ -9258,7 +9555,7 @@
         "Over/Under: Under 142.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -9512,6 +9809,17 @@
         "ou_pick": "Under",
         "ou_ref": 142.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Hawai'i Rainbow Warriors",
+        "win_prob": 0.508,
+        "pred_away": 71.1,
+        "pred_home": 71.0,
+        "pred_total": 142.0,
+        "ou_pick": "Under",
+        "ou_ref": 142.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -9551,46 +9859,46 @@
       "adj_home": 0.27
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Washington Commanders",
-      "win_prob": 0.718,
+      "win_prob": 0.724,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Washington Commanders",
       "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 16.7,
-      "pred_home": 24.9,
-      "pred_margin": 8.2,
-      "pred_total": 41.7,
+      "pred_away": 16.9,
+      "pred_home": 25.4,
+      "pred_margin": 8.5,
+      "pred_total": 42.2,
       "pin_total": 43.5,
       "soft_total": null,
       "ou_ref": 43.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 1.8,
+      "ou_gap": 1.3,
       "ou_conf": "Medium",
-      "ou_prob": 0.554,
+      "ou_prob": 0.537,
       "pin_favorite": "Washington Commanders",
-      "pin_win_prob": 0.686,
-      "market_win_prob_home": 0.7,
-      "adj_away": -1.7,
-      "adj_home": 0.17,
+      "pin_win_prob": 0.69,
+      "market_win_prob_home": 0.705,
+      "adj_away": -1.5,
+      "adj_home": 0.55,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Atlanta Falcons 18.0, Washington Commanders 24.3.",
-        "Atlanta Falcons: 1 Over / 10 Under prop plays (-1.70 to its score).",
-        "Washington Commanders: 6 Over / 7 Under prop plays (+0.17 to its score).",
+        "Pinnacle team totals imply Atlanta Falcons 17.9, Washington Commanders 24.4.",
+        "Atlanta Falcons: 2 Over / 9 Under prop plays (-1.50 to its score).",
+        "Washington Commanders: 8 Over / 6 Under prop plays (+0.55 to its score).",
         "Pinnacle moneyline gives Washington Commanders 70% to win.",
         "Spread: Washington Commanders -5.5.",
         "Pinnacle's game total is 43.5 (49% Over after removing the vig).",
-        "Props lean adds -1.52 to the total, so we expect 41.7.",
-        "Over/Under: Under 43.5 (55% chance, Medium confidence).",
-        "Team-total value: Atlanta Falcons UNDER 19.5 @ DraftKings -125 (edge +2.3%)."
+        "Props lean adds -0.95 to the total, so we expect 42.2.",
+        "Over/Under: Under 43.5 (54% chance, Medium confidence).",
+        "Team-total value: Atlanta Falcons UNDER 18.5 @ FanDuel -108 (edge +1.0%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -9844,6 +10152,17 @@
         "ou_pick": "Under",
         "ou_ref": 43.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Washington Commanders",
+        "win_prob": 0.724,
+        "pred_away": 16.9,
+        "pred_home": 25.4,
+        "pred_total": 42.2,
+        "ou_pick": "Under",
+        "ou_ref": 43.5,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -9883,44 +10202,45 @@
       "adj_home": -0.04
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Pittsburgh Steelers",
-      "win_prob": 0.575,
+      "win_prob": 0.567,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Pittsburgh Steelers",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 18.7,
-      "pred_home": 21.3,
-      "pred_margin": 2.6,
-      "pred_total": 40.0,
+      "pred_away": 18.9,
+      "pred_home": 21.0,
+      "pred_margin": 2.1,
+      "pred_total": 39.9,
       "pin_total": 39.5,
       "soft_total": null,
       "ou_ref": 39.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.5,
+      "ou_gap": 0.4,
       "ou_conf": "Low",
-      "ou_prob": 0.514,
+      "ou_prob": 0.512,
       "pin_favorite": "Pittsburgh Steelers",
-      "pin_win_prob": 0.567,
+      "pin_win_prob": 0.568,
       "market_win_prob_home": 0.57,
-      "adj_away": -0.03,
-      "adj_home": 0.36,
+      "adj_away": 0.05,
+      "adj_home": -0.09,
       "reasons": [
-        "Pinnacle team totals imply Baltimore Ravens 18.4, Pittsburgh Steelers 20.6.",
-        "Baltimore Ravens: 6 Over / 6 Under prop plays (-0.03 to its score).",
-        "Pittsburgh Steelers: 7 Over / 6 Under prop plays (+0.36 to its score).",
+        "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, but the model has Over.",
+        "Pinnacle team totals imply Baltimore Ravens 18.5, Pittsburgh Steelers 20.7.",
+        "Baltimore Ravens: 6 Over / 5 Under prop plays (+0.05 to its score).",
+        "Pittsburgh Steelers: 5 Over / 8 Under prop plays (-0.09 to its score).",
         "Pinnacle moneyline gives Pittsburgh Steelers 57% to win.",
         "Spread: Pittsburgh Steelers -2.5.",
-        "Pinnacle's game total is 39.5 (50% Over after removing the vig).",
-        "Props lean adds +0.33 to the total, so we expect 40.0.",
-        "Over/Under: Over 39.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 39.5 (51% Over after removing the vig).",
+        "Props lean adds -0.05 to the total, so we expect 39.9.",
+        "Over/Under: Over 39.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -10174,6 +10494,17 @@
         "ou_pick": "Over",
         "ou_ref": 39.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Pittsburgh Steelers",
+        "win_prob": 0.567,
+        "pred_away": 18.9,
+        "pred_home": 21.0,
+        "pred_total": 39.9,
+        "ou_pick": "Over",
+        "ou_ref": 39.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -10213,47 +10544,47 @@
       "adj_home": -1.55
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Cincinnati Bengals",
-      "win_prob": 0.623,
+      "win_prob": 0.617,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Cincinnati Bengals",
       "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 28.9,
-      "pred_home": 24.7,
-      "pred_margin": 4.1,
-      "pred_total": 53.6,
+      "pred_away": 29.2,
+      "pred_home": 25.2,
+      "pred_margin": 4.0,
+      "pred_total": 54.3,
       "pin_total": 56.0,
       "soft_total": null,
       "ou_ref": 56.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 2.4,
-      "ou_conf": "High",
-      "ou_prob": 0.57,
+      "ou_gap": 1.7,
+      "ou_conf": "Medium",
+      "ou_prob": 0.549,
       "pin_favorite": "Cincinnati Bengals",
-      "pin_win_prob": 0.619,
-      "market_win_prob_home": 0.379,
-      "adj_away": -1.1,
-      "adj_home": -1.3,
+      "pin_win_prob": 0.62,
+      "market_win_prob_home": 0.386,
+      "adj_away": -1.01,
+      "adj_home": -1.04,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Cincinnati Bengals 29.3, Carolina Panthers 25.4.",
-        "Cincinnati Bengals: 3 Over / 9 Under prop plays (-1.10 to its score).",
-        "Carolina Panthers: 4 Over / 8 Under prop plays (-1.30 to its score).",
-        "Pinnacle moneyline gives Carolina Panthers 38% to win.",
+        "Pinnacle team totals imply Cincinnati Bengals 29.5, Carolina Panthers 25.5.",
+        "Cincinnati Bengals: 4 Over / 8 Under prop plays (-1.01 to its score).",
+        "Carolina Panthers: 4 Over / 8 Under prop plays (-1.04 to its score).",
+        "Pinnacle moneyline gives Carolina Panthers 39% to win.",
         "Spread: Cincinnati Bengals -3.5.",
-        "Pinnacle's game total is 56.0 (50% Over after removing the vig).",
-        "Props lean adds -2.39 to the total, so we expect 53.6.",
-        "Over/Under: Under 56.0 (57% chance, High confidence).",
-        "Team-total value: Carolina Panthers UNDER 26.5 @ FanDuel -104 (edge +4.8%).",
-        "Team-total value: Cincinnati Bengals UNDER 29.5 @ BetOnline +109 (edge +3.0%)."
+        "Pinnacle's game total is 56.0 (51% Over after removing the vig).",
+        "Props lean adds -2.05 to the total, so we expect 54.3.",
+        "Over/Under: Under 56.0 (55% chance, Medium confidence).",
+        "Team-total value: Carolina Panthers UNDER 26.5 @ FanDuel -104 (edge +4.4%).",
+        "Team-total value: Cincinnati Bengals UNDER 29.5 @ BetOnline +117 (edge +4.1%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -10507,6 +10838,17 @@
         "ou_pick": "Under",
         "ou_ref": 56.0,
         "ou_conf": "High"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Cincinnati Bengals",
+        "win_prob": 0.617,
+        "pred_away": 29.2,
+        "pred_home": 25.2,
+        "pred_total": 54.3,
+        "ou_pick": "Under",
+        "ou_ref": 56.0,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -10546,9 +10888,9 @@
       "adj_home": -0.31
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "New York Giants",
-      "win_prob": 0.582,
+      "win_prob": 0.589,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "New York Giants",
@@ -10556,36 +10898,36 @@
       "model_ou_pick": "Under",
       "alert_applied": false,
       "pred_away": 18.6,
-      "pred_home": 21.2,
-      "pred_margin": 2.7,
-      "pred_total": 39.8,
+      "pred_home": 21.8,
+      "pred_margin": 3.2,
+      "pred_total": 40.5,
       "pin_total": 40.5,
       "soft_total": null,
       "ou_ref": 40.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.7,
+      "ou_gap": 0.0,
       "ou_conf": "Low",
-      "ou_prob": 0.52,
+      "ou_prob": 0.501,
       "pin_favorite": "New York Giants",
       "pin_win_prob": 0.555,
       "market_win_prob_home": 0.582,
-      "adj_away": -0.96,
-      "adj_home": -0.11,
+      "adj_away": -0.9,
+      "adj_home": 0.47,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, the same as the model.",
         "Pinnacle team totals imply Cleveland Browns 19.0, New York Giants 20.9.",
-        "Cleveland Browns: 2 Over / 7 Under prop plays (-0.96 to its score).",
-        "New York Giants: 7 Over / 5 Under prop plays (-0.11 to its score).",
+        "Cleveland Browns: 2 Over / 7 Under prop plays (-0.90 to its score).",
+        "New York Giants: 10 Over / 4 Under prop plays (+0.47 to its score).",
         "Pinnacle moneyline gives New York Giants 58% to win.",
         "Spread: New York Giants -2.5.",
         "Pinnacle's game total is 40.5 (51% Over after removing the vig).",
-        "Props lean adds -1.07 to the total, so we expect 39.8.",
-        "Over/Under: Under 40.5 (52% chance, Low confidence).",
-        "Team-total value: New York Giants UNDER 22.5 @ BetOnline -115 (edge +5.2%)."
+        "Props lean adds -0.43 to the total, so we expect 40.5.",
+        "Over/Under: Under 40.5 (50% chance, Low confidence).",
+        "Team-total value: New York Giants UNDER 22.5 @ Caesars -124 (edge +3.3%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -10839,6 +11181,17 @@
         "ou_pick": "Under",
         "ou_ref": 40.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "New York Giants",
+        "win_prob": 0.589,
+        "pred_away": 18.6,
+        "pred_home": 21.8,
+        "pred_total": 40.5,
+        "ou_pick": "Under",
+        "ou_ref": 40.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -10878,9 +11231,9 @@
       "adj_home": -0.08
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Tennessee Titans",
-      "win_prob": 0.536,
+      "win_prob": 0.538,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Tennessee Titans",
@@ -10888,36 +11241,36 @@
       "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 22.6,
-      "pred_home": 23.6,
-      "pred_margin": 1.0,
-      "pred_total": 46.2,
+      "pred_home": 23.8,
+      "pred_margin": 1.2,
+      "pred_total": 46.5,
       "pin_total": 46.0,
       "soft_total": null,
       "ou_ref": 46.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.2,
+      "ou_gap": 0.5,
       "ou_conf": "Low",
-      "ou_prob": 0.507,
+      "ou_prob": 0.514,
       "pin_favorite": "Tennessee Titans",
       "pin_win_prob": 0.531,
       "market_win_prob_home": 0.541,
-      "adj_away": -0.18,
-      "adj_home": -0.16,
+      "adj_away": -0.19,
+      "adj_home": -0.05,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Indianapolis Colts 23.0, Tennessee Titans 24.0.",
-        "Indianapolis Colts: 6 Over / 4 Under prop plays (-0.18 to its score).",
-        "Tennessee Titans: 6 Over / 8 Under prop plays (-0.16 to its score).",
+        "Pinnacle team totals imply Indianapolis Colts 23.1, Tennessee Titans 24.1.",
+        "Indianapolis Colts: 5 Over / 5 Under prop plays (-0.19 to its score).",
+        "Tennessee Titans: 7 Over / 7 Under prop plays (-0.05 to its score).",
         "Indianapolis Colts's expected score moved -0.8 since the day's first snapshot.",
         "Pinnacle moneyline gives Tennessee Titans 54% to win.",
         "Spread: Tennessee Titans -1.0.",
         "Pinnacle's game total is 46.0 (52% Over after removing the vig).",
-        "Props lean adds -0.35 to the total, so we expect 46.2.",
+        "Props lean adds -0.24 to the total, so we expect 46.5.",
         "Over/Under: Over 46.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -11171,6 +11524,17 @@
         "ou_pick": "Over",
         "ou_ref": 46.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Tennessee Titans",
+        "win_prob": 0.538,
+        "pred_away": 22.6,
+        "pred_home": 23.8,
+        "pred_total": 46.5,
+        "ou_pick": "Over",
+        "ou_ref": 46.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -11210,18 +11574,18 @@
       "adj_home": 0.66
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Houston Texans",
-      "win_prob": 0.669,
+      "win_prob": 0.661,
       "win_conf": "Medium",
       "alert_pick": "Houston Texans",
       "model_winner": "Houston Texans",
       "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 17.6,
-      "pred_home": 23.9,
-      "pred_margin": 6.3,
+      "pred_away": 17.9,
+      "pred_home": 23.6,
+      "pred_margin": 5.7,
       "pred_total": 41.5,
       "pin_total": 40.5,
       "soft_total": null,
@@ -11229,28 +11593,28 @@
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
       "ou_gap": 1.0,
-      "ou_conf": "Medium",
-      "ou_prob": 0.531,
+      "ou_conf": "Low",
+      "ou_prob": 0.528,
       "pin_favorite": "Houston Texans",
       "pin_win_prob": 0.674,
       "market_win_prob_home": 0.653,
-      "adj_away": 0.6,
-      "adj_home": 1.02,
+      "adj_away": 0.51,
+      "adj_home": 0.29,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): Houston Texans team total flagged Over and Jacksonville Jaguars Under, which points to Houston Texans, the same as the model.",
-        "Pinnacle team totals imply Jacksonville Jaguars 16.9, Houston Texans 22.8.",
-        "Jacksonville Jaguars: 7 Over / 4 Under prop plays (+0.60 to its score).",
-        "Houston Texans: 7 Over / 4 Under prop plays (+1.02 to its score).",
+        "Pinnacle team totals imply Jacksonville Jaguars 17.1, Houston Texans 23.0.",
+        "Jacksonville Jaguars: 6 Over / 6 Under prop plays (+0.51 to its score).",
+        "Houston Texans: 5 Over / 5 Under prop plays (+0.29 to its score).",
         "Pinnacle moneyline gives Houston Texans 65% to win.",
         "Spread: Houston Texans -4.0.",
-        "Pinnacle's game total is 40.5 (48% Over after removing the vig).",
-        "Props lean adds +1.62 to the total, so we expect 41.5.",
-        "Over/Under: Over 40.5 (53% chance, Medium confidence).",
-        "Team-total value: Jacksonville Jaguars UNDER 18.5 @ Fanatics -125 (edge +2.8%).",
-        "Team-total value: Houston Texans OVER 21.5 @ BetOnline -120 (edge +2.1%)."
+        "Pinnacle's game total is 40.5 (50% Over after removing the vig).",
+        "Props lean adds +0.80 to the total, so we expect 41.5.",
+        "Over/Under: Over 40.5 (53% chance, Low confidence). Too close to the market line to call with confidence.",
+        "Team-total value: Houston Texans OVER 21.5 @ BetOnline -120 (edge +3.3%).",
+        "Team-total value: Jacksonville Jaguars UNDER 18.5 @ DraftKings -125 (edge +1.8%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -11504,6 +11868,17 @@
         "ou_pick": "Over",
         "ou_ref": 40.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Houston Texans",
+        "win_prob": 0.661,
+        "pred_away": 17.9,
+        "pred_home": 23.6,
+        "pred_total": 41.5,
+        "ou_pick": "Over",
+        "ou_ref": 40.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -11543,47 +11918,48 @@
       "adj_home": -0.1
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Green Bay Packers",
-      "win_prob": 0.873,
+      "win_prob": 0.871,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Green Bay Packers",
       "alert_ou": "Under",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 14.6,
-      "pred_home": 29.7,
-      "pred_margin": 15.1,
-      "pred_total": 44.3,
+      "pred_away": 14.5,
+      "pred_home": 29.4,
+      "pred_margin": 14.8,
+      "pred_total": 43.9,
       "pin_total": 44.5,
       "soft_total": null,
       "ou_ref": 44.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.2,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.507,
+      "ou_prob": 0.518,
       "pin_favorite": "Green Bay Packers",
-      "pin_win_prob": 0.859,
-      "market_win_prob_home": 0.868,
-      "adj_away": -0.95,
-      "adj_home": 0.15,
+      "pin_win_prob": 0.861,
+      "market_win_prob_home": 0.869,
+      "adj_away": -1.15,
+      "adj_home": -0.42,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Miami Dolphins 14.9, Green Bay Packers 28.9.",
-        "Miami Dolphins: 2 Over / 8 Under prop plays (-0.95 to its score).",
-        "Green Bay Packers: 6 Over / 4 Under prop plays (+0.15 to its score).",
+        "Pinnacle team totals imply Miami Dolphins 14.8, Green Bay Packers 28.9.",
+        "Miami Dolphins: 2 Over / 9 Under prop plays (-1.15 to its score).",
+        "Green Bay Packers: 4 Over / 7 Under prop plays (-0.42 to its score).",
         "Pinnacle moneyline gives Green Bay Packers 87% to win.",
         "Spread: Green Bay Packers -13.5.",
         "Blowout risk: starters may sit, which hurts the Over.",
-        "Pinnacle's game total is 44.5 (52% Over after removing the vig).",
-        "Props lean adds -0.80 to the total, so we expect 44.3.",
-        "Over/Under: Under 44.5 (51% chance, Low confidence).",
-        "Team-total value: Miami Dolphins UNDER 15.5 @ FanDuel -104 (edge +2.3%)."
+        "Pinnacle's game total is 44.5 (53% Over after removing the vig).",
+        "Props lean adds -1.57 to the total, so we expect 43.9.",
+        "Over/Under: Under 44.5 (52% chance, Low confidence).",
+        "Team-total value: Miami Dolphins UNDER 15.5 @ FanDuel -104 (edge +3.0%).",
+        "Team-total value: Green Bay Packers UNDER 29.5 @ DraftKings -110 (edge +1.1%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -11837,6 +12213,17 @@
         "ou_pick": "Under",
         "ou_ref": 44.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Green Bay Packers",
+        "win_prob": 0.871,
+        "pred_away": 14.5,
+        "pred_home": 29.4,
+        "pred_total": 43.9,
+        "ou_pick": "Under",
+        "ou_ref": 44.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -11876,47 +12263,47 @@
       "adj_home": 0.08
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Tampa Bay Buccaneers",
-      "win_prob": 0.687,
+      "win_prob": 0.689,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "Tampa Bay Buccaneers",
       "alert_ou": "Over",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 19.0,
-      "pred_home": 24.0,
-      "pred_margin": 5.0,
-      "pred_total": 42.9,
+      "pred_away": 18.9,
+      "pred_home": 24.1,
+      "pred_margin": 5.2,
+      "pred_total": 43.0,
       "pin_total": 43.5,
       "soft_total": null,
       "ou_ref": 43.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.6,
+      "ou_gap": 0.5,
       "ou_conf": "Low",
-      "ou_prob": 0.516,
+      "ou_prob": 0.515,
       "pin_favorite": "Tampa Bay Buccaneers",
       "pin_win_prob": 0.709,
       "market_win_prob_home": 0.723,
-      "adj_away": 0.83,
-      "adj_home": -1.3,
+      "adj_away": 0.78,
+      "adj_home": -1.22,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Over, but the model has Under.",
         "Pinnacle team totals imply New Orleans Saints 18.7, Tampa Bay Buccaneers 25.8.",
-        "New Orleans Saints: 9 Over / 3 Under prop plays (+0.83 to its score).",
-        "Tampa Bay Buccaneers: 1 Over / 10 Under prop plays (-1.30 to its score).",
+        "New Orleans Saints: 9 Over / 3 Under prop plays (+0.78 to its score).",
+        "Tampa Bay Buccaneers: 3 Over / 9 Under prop plays (-1.22 to its score).",
         "Pinnacle moneyline gives Tampa Bay Buccaneers 72% to win.",
         "Spread: Tampa Bay Buccaneers -7.0.",
         "Pinnacle's game total is 43.5 (50% Over after removing the vig).",
-        "Props lean adds -0.47 to the total, so we expect 42.9.",
+        "Props lean adds -0.44 to the total, so we expect 43.0.",
         "Over/Under: Under 43.5 (52% chance, Low confidence).",
-        "Team-total value: New Orleans Saints OVER 17.5 @ DraftKings -110 (edge +3.8%).",
-        "Team-total value: Tampa Bay Buccaneers OVER 24.5 @ BetOnline -115 (edge +3.5%)."
+        "Team-total value: Tampa Bay Buccaneers OVER 24.5 @ BetOnline -115 (edge +3.5%).",
+        "Team-total value: New Orleans Saints OVER 17.5 @ Caesars -113 (edge +3.2%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -12170,6 +12557,17 @@
         "ou_pick": "Under",
         "ou_ref": 43.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Tampa Bay Buccaneers",
+        "win_prob": 0.689,
+        "pred_away": 18.9,
+        "pred_home": 24.1,
+        "pred_total": 43.0,
+        "ou_pick": "Under",
+        "ou_ref": 43.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -12209,45 +12607,45 @@
       "adj_home": 0.6
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "New York Jets",
-      "win_prob": 0.645,
+      "win_prob": 0.646,
       "win_conf": "Medium",
       "alert_pick": null,
       "model_winner": "New York Jets",
       "alert_ou": "Over",
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 23.7,
+      "pred_away": 23.8,
       "pred_home": 19.1,
-      "pred_margin": 4.6,
-      "pred_total": 42.8,
+      "pred_margin": 4.7,
+      "pred_total": 42.9,
       "pin_total": 43.5,
       "soft_total": null,
       "ou_ref": 43.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.7,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.52,
+      "ou_prob": 0.519,
       "pin_favorite": "New York Jets",
       "pin_win_prob": 0.628,
       "market_win_prob_home": 0.349,
-      "adj_away": 0.05,
+      "adj_away": 0.11,
       "adj_home": -0.32,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): both team totals flagged Over, but the model has Under.",
         "Pinnacle team totals imply New York Jets 23.5, Arizona Cardinals 19.3.",
-        "New York Jets: 7 Over / 5 Under prop plays (+0.05 to its score).",
+        "New York Jets: 8 Over / 4 Under prop plays (+0.11 to its score).",
         "Arizona Cardinals: 4 Over / 8 Under prop plays (-0.32 to its score).",
         "Pinnacle moneyline gives Arizona Cardinals 35% to win.",
         "Spread: New York Jets -5.0.",
         "Pinnacle's game total is 43.5 (49% Over after removing the vig).",
-        "Props lean adds -0.27 to the total, so we expect 42.8.",
+        "Props lean adds -0.21 to the total, so we expect 42.9.",
         "Over/Under: Under 43.5 (52% chance, Low confidence)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -12501,6 +12899,17 @@
         "ou_pick": "Under",
         "ou_ref": 43.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "New York Jets",
+        "win_prob": 0.646,
+        "pred_away": 23.8,
+        "pred_home": 19.1,
+        "pred_total": 42.9,
+        "ou_pick": "Under",
+        "ou_ref": 43.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -12540,18 +12949,18 @@
       "adj_home": -0.51
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Los Angeles Rams",
-      "win_prob": 0.642,
+      "win_prob": 0.64,
       "win_conf": "Medium",
       "alert_pick": "Los Angeles Rams",
       "model_winner": "Los Angeles Rams",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 23.0,
-      "pred_home": 27.6,
-      "pred_margin": 4.7,
+      "pred_away": 23.1,
+      "pred_home": 27.5,
+      "pred_margin": 4.4,
       "pred_total": 50.6,
       "pin_total": 51.5,
       "soft_total": null,
@@ -12560,25 +12969,25 @@
       "ou_pick": "Under",
       "ou_gap": 0.9,
       "ou_conf": "Low",
-      "ou_prob": 0.526,
+      "ou_prob": 0.525,
       "pin_favorite": "Los Angeles Rams",
       "pin_win_prob": 0.636,
-      "market_win_prob_home": 0.643,
-      "adj_away": -0.6,
-      "adj_home": -0.45,
+      "market_win_prob_home": 0.646,
+      "adj_away": -0.5,
+      "adj_home": -0.6,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): Los Angeles Rams team total flagged Over and Dallas Cowboys Under, which points to Los Angeles Rams, the same as the model.",
         "Pinnacle team totals imply Dallas Cowboys 23.8, Los Angeles Rams 28.3.",
-        "Dallas Cowboys: 2 Over / 6 Under prop plays (-0.60 to its score).",
-        "Los Angeles Rams: 6 Over / 7 Under prop plays (-0.45 to its score).",
-        "Pinnacle moneyline gives Los Angeles Rams 64% to win.",
+        "Dallas Cowboys: 2 Over / 6 Under prop plays (-0.50 to its score).",
+        "Los Angeles Rams: 6 Over / 7 Under prop plays (-0.60 to its score).",
+        "Pinnacle moneyline gives Los Angeles Rams 65% to win.",
         "Spread: Los Angeles Rams -3.5.",
-        "Pinnacle's game total is 51.5 (50% Over after removing the vig).",
-        "Props lean adds -1.05 to the total, so we expect 50.6.",
+        "Pinnacle's game total is 51.5 (51% Over after removing the vig).",
+        "Props lean adds -1.10 to the total, so we expect 50.6.",
         "Over/Under: Under 51.5 (53% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -12832,6 +13241,17 @@
         "ou_pick": "Under",
         "ou_ref": 51.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Los Angeles Rams",
+        "win_prob": 0.64,
+        "pred_away": 23.1,
+        "pred_home": 27.5,
+        "pred_total": 50.6,
+        "ou_pick": "Under",
+        "ou_ref": 51.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -12871,9 +13291,9 @@
       "adj_home": 0.92
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Denver Broncos",
-      "win_prob": 0.691,
+      "win_prob": 0.69,
       "win_conf": "Medium",
       "alert_pick": "Las Vegas Raiders",
       "model_winner": "Denver Broncos",
@@ -12883,35 +13303,35 @@
       "pred_away": 24.8,
       "pred_home": 19.3,
       "pred_margin": 5.5,
-      "pred_total": 44.1,
+      "pred_total": 44.0,
       "pin_total": 44.5,
       "soft_total": null,
       "ou_ref": 44.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.4,
+      "ou_gap": 0.5,
       "ou_conf": "Low",
-      "ou_prob": 0.512,
+      "ou_prob": 0.514,
       "pin_favorite": "Denver Broncos",
       "pin_win_prob": 0.679,
       "market_win_prob_home": 0.283,
-      "adj_away": -0.46,
+      "adj_away": -0.51,
       "adj_home": 0.05,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): Las Vegas Raiders team total flagged Over and Denver Broncos Under, which points to Las Vegas Raiders, but the model has Denver Broncos.",
-        "Pinnacle team totals imply Denver Broncos 25.3, Las Vegas Raiders 19.3.",
-        "Denver Broncos: 2 Over / 8 Under prop plays (-0.46 to its score).",
+        "Pinnacle team totals imply Denver Broncos 25.4, Las Vegas Raiders 19.3.",
+        "Denver Broncos: 2 Over / 8 Under prop plays (-0.51 to its score).",
         "Las Vegas Raiders: 6 Over / 3 Under prop plays (+0.05 to its score).",
         "Pinnacle moneyline gives Las Vegas Raiders 28% to win.",
         "Spread: Denver Broncos -7.0.",
         "Pinnacle's game total is 44.5 (50% Over after removing the vig).",
-        "Props lean adds -0.41 to the total, so we expect 44.1.",
+        "Props lean adds -0.46 to the total, so we expect 44.0.",
         "Over/Under: Under 44.5 (51% chance, Low confidence). Too close to the market line to call with confidence.",
-        "Team-total value: Las Vegas Raiders OVER 17.5 @ DraftKings -125 (edge +3.9%).",
-        "Team-total value: Denver Broncos UNDER 26.5 @ Caesars -110 (edge +3.8%)."
+        "Team-total value: Las Vegas Raiders OVER 17.5 @ DraftKings -125 (edge +4.0%).",
+        "Team-total value: Denver Broncos UNDER 26.5 @ Caesars -110 (edge +3.6%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -13165,6 +13585,17 @@
         "ou_pick": "Under",
         "ou_ref": 44.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Denver Broncos",
+        "win_prob": 0.69,
+        "pred_away": 24.8,
+        "pred_home": 19.3,
+        "pred_total": 44.0,
+        "ou_pick": "Under",
+        "ou_ref": 44.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -13204,46 +13635,46 @@
       "adj_home": -0.24
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Minnesota Vikings",
-      "win_prob": 0.622,
+      "win_prob": 0.623,
       "win_conf": "Medium",
       "alert_pick": "Detroit Lions",
       "model_winner": "Minnesota Vikings",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 20.9,
-      "pred_home": 24.5,
+      "pred_away": 20.7,
+      "pred_home": 24.4,
       "pred_margin": 3.7,
-      "pred_total": 45.4,
+      "pred_total": 45.0,
       "pin_total": 46.0,
       "soft_total": null,
       "ou_ref": 46.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Under",
-      "ou_gap": 0.6,
+      "ou_gap": 1.0,
       "ou_conf": "Low",
-      "ou_prob": 0.518,
+      "ou_prob": 0.528,
       "pin_favorite": "Minnesota Vikings",
       "pin_win_prob": 0.616,
       "market_win_prob_home": 0.634,
-      "adj_away": -0.03,
-      "adj_home": -0.19,
+      "adj_away": -0.23,
+      "adj_home": -0.34,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): Detroit Lions team total flagged Over and Minnesota Vikings Under, which points to Detroit Lions, but the model has Minnesota Vikings.",
         "Pinnacle team totals imply Detroit Lions 20.4, Minnesota Vikings 24.2.",
-        "Detroit Lions: 6 Over / 5 Under prop plays (-0.03 to its score).",
-        "Minnesota Vikings: 3 Over / 6 Under prop plays (-0.19 to its score).",
+        "Detroit Lions: 5 Over / 6 Under prop plays (-0.23 to its score).",
+        "Minnesota Vikings: 2 Over / 7 Under prop plays (-0.34 to its score).",
         "Pinnacle moneyline gives Minnesota Vikings 63% to win.",
         "Spread: Minnesota Vikings -4.0.",
         "Pinnacle's game total is 46.0 (49% Over after removing the vig).",
-        "Props lean adds -0.22 to the total, so we expect 45.4.",
-        "Over/Under: Under 46.0 (52% chance, Low confidence). Too close to the market line to call with confidence.",
-        "Team-total value: Minnesota Vikings UNDER 25.5 @ Caesars -115 (edge +3.2%)."
+        "Props lean adds -0.57 to the total, so we expect 45.0.",
+        "Over/Under: Under 46.0 (53% chance, Low confidence). Too close to the market line to call with confidence.",
+        "Team-total value: Minnesota Vikings UNDER 25.5 @ Caesars -120 (edge +2.2%)."
       ]
     },
-    "n_updates": 23,
+    "n_updates": 24,
     "history": [
       {
         "t": "2026-12-20T00:15:24.217801-05:00",
@@ -13497,6 +13928,17 @@
         "ou_pick": "Under",
         "ou_ref": 46.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Minnesota Vikings",
+        "win_prob": 0.623,
+        "pred_away": 20.7,
+        "pred_home": 24.4,
+        "pred_total": 45.0,
+        "ou_pick": "Under",
+        "ou_ref": 46.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -13536,43 +13978,43 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Brooklyn Nets",
-      "win_prob": 0.575,
+      "win_prob": 0.577,
       "win_conf": "Medium",
       "alert_pick": "Brooklyn Nets",
       "model_winner": "Brooklyn Nets",
       "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 110.9,
-      "pred_home": 113.3,
-      "pred_margin": 2.4,
-      "pred_total": 224.1,
+      "pred_away": 110.7,
+      "pred_home": 113.4,
+      "pred_margin": 2.7,
+      "pred_total": 224.2,
       "pin_total": 223.5,
       "soft_total": null,
       "ou_ref": 223.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.6,
+      "ou_gap": 0.7,
       "ou_conf": "Low",
-      "ou_prob": 0.514,
+      "ou_prob": 0.515,
       "pin_favorite": "Brooklyn Nets",
-      "pin_win_prob": 0.579,
-      "market_win_prob_home": 0.57,
+      "pin_win_prob": 0.588,
+      "market_win_prob_home": 0.566,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): Brooklyn Nets team total flagged Over and Washington Wizards Under, which points to Brooklyn Nets, the same as the model.",
-        "Pinnacle team totals imply Washington Wizards 110.9, Brooklyn Nets 113.3.",
+        "Pinnacle team totals imply Washington Wizards 110.6, Brooklyn Nets 113.3.",
         "Pinnacle moneyline gives Brooklyn Nets 57% to win.",
         "Spread: Brooklyn Nets -3.5.",
         "Pinnacle's game total is 223.5 (51% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 224.1.",
+        "Props lean adds +0.00 to the total, so we expect 224.2.",
         "Over/Under: Over 223.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-12-20T02:45:27.098293-05:00",
@@ -13771,6 +14213,17 @@
         "ou_pick": "Over",
         "ou_ref": 223.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Brooklyn Nets",
+        "win_prob": 0.577,
+        "pred_away": 110.7,
+        "pred_home": 113.4,
+        "pred_total": 224.2,
+        "ou_pick": "Over",
+        "ou_ref": 223.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -13810,43 +14263,43 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
-      "winner": "Atlanta Hawks",
-      "win_prob": 0.501,
-      "win_conf": "Low",
-      "alert_pick": null,
-      "model_winner": "Atlanta Hawks",
-      "alert_ou": "Under",
+      "t": "2026-12-20T11:45:25.739530-05:00",
+      "winner": "Oklahoma City Thunder",
+      "win_prob": 0.522,
+      "win_conf": "Medium",
+      "alert_pick": "Oklahoma City Thunder",
+      "model_winner": "Oklahoma City Thunder",
+      "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 113.1,
-      "pred_home": 113.1,
-      "pred_margin": 0.1,
-      "pred_total": 226.2,
+      "pred_away": 113.5,
+      "pred_home": 113.0,
+      "pred_margin": 0.5,
+      "pred_total": 226.5,
       "pin_total": 226.0,
       "soft_total": null,
       "ou_ref": 226.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.2,
+      "ou_gap": 0.5,
       "ou_conf": "Low",
-      "ou_prob": 0.505,
-      "pin_favorite": "Atlanta Hawks",
-      "pin_win_prob": 0.502,
-      "market_win_prob_home": 0.5,
+      "ou_prob": 0.511,
+      "pin_favorite": "Oklahoma City Thunder",
+      "pin_win_prob": 0.518,
+      "market_win_prob_home": 0.474,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
-        "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Oklahoma City Thunder 112.9, Atlanta Hawks 113.0.",
-        "Pinnacle moneyline gives Atlanta Hawks 50% to win.",
-        "Spread: Atlanta Hawks -1.0.",
-        "Pinnacle's game total is 226.0 (50% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 226.2.",
-        "Over/Under: Over 226.0 (50% chance, Low confidence)."
+        "Line alert (info only, not used for NBA picks yet): Oklahoma City Thunder team total flagged Over and Atlanta Hawks Under, which points to Oklahoma City Thunder, the same as the model.",
+        "Pinnacle team totals imply Oklahoma City Thunder 113.4, Atlanta Hawks 112.9.",
+        "Pinnacle moneyline gives Atlanta Hawks 47% to win.",
+        "Spread: Oklahoma City Thunder -1.0.",
+        "Pinnacle's game total is 226.0 (51% Over after removing the vig).",
+        "Props lean adds +0.00 to the total, so we expect 226.5.",
+        "Over/Under: Over 226.0 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-12-20T02:45:27.098293-05:00",
@@ -14045,6 +14498,17 @@
         "ou_pick": "Over",
         "ou_ref": 226.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Oklahoma City Thunder",
+        "win_prob": 0.522,
+        "pred_away": 113.5,
+        "pred_home": 113.0,
+        "pred_total": 226.5,
+        "ou_pick": "Over",
+        "ou_ref": 226.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -14084,18 +14548,18 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Boston Celtics",
-      "win_prob": 0.736,
+      "win_prob": 0.754,
       "win_conf": "High",
       "alert_pick": null,
       "model_winner": "Boston Celtics",
       "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 103.1,
-      "pred_home": 111.0,
-      "pred_margin": 7.9,
+      "pred_away": 102.7,
+      "pred_home": 111.3,
+      "pred_margin": 8.6,
       "pred_total": 214.1,
       "pin_total": 213.5,
       "soft_total": null,
@@ -14104,23 +14568,23 @@
       "ou_pick": "Over",
       "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.514,
+      "ou_prob": 0.512,
       "pin_favorite": "Boston Celtics",
-      "pin_win_prob": 0.744,
-      "market_win_prob_home": 0.727,
+      "pin_win_prob": 0.764,
+      "market_win_prob_home": 0.745,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Detroit Pistons 103.1, Boston Celtics 111.0.",
-        "Pinnacle moneyline gives Boston Celtics 73% to win.",
-        "Spread: Boston Celtics -8.0.",
+        "Pinnacle team totals imply Detroit Pistons 102.7, Boston Celtics 111.3.",
+        "Pinnacle moneyline gives Boston Celtics 74% to win.",
+        "Spread: Boston Celtics -8.5.",
         "Pinnacle's game total is 213.5 (51% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 214.1.",
         "Over/Under: Over 213.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-12-20T02:45:27.098293-05:00",
@@ -14319,6 +14783,17 @@
         "ou_pick": "Over",
         "ou_ref": 213.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Boston Celtics",
+        "win_prob": 0.754,
+        "pred_away": 102.7,
+        "pred_home": 111.3,
+        "pred_total": 214.1,
+        "ou_pick": "Over",
+        "ou_ref": 213.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -14358,11 +14833,11 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Golden State Warriors",
       "win_prob": 0.633,
       "win_conf": "Medium",
-      "alert_pick": null,
+      "alert_pick": "Golden State Warriors",
       "model_winner": "Golden State Warriors",
       "alert_ou": null,
       "model_ou_pick": "Over",
@@ -14385,6 +14860,7 @@
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
+        "Line alert (info only, not used for NBA picks yet): Golden State Warriors team total flagged Over and Milwaukee Bucks Under, which points to Golden State Warriors, the same as the model.",
         "Pinnacle team totals imply Golden State Warriors 118.5, Milwaukee Bucks 114.0.",
         "Pinnacle moneyline gives Milwaukee Bucks 38% to win.",
         "Spread: Golden State Warriors -4.5.",
@@ -14393,7 +14869,7 @@
         "Over/Under: Over 232.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-12-20T02:45:27.098293-05:00",
@@ -14592,6 +15068,17 @@
         "ou_pick": "Over",
         "ou_ref": 232.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Golden State Warriors",
+        "win_prob": 0.633,
+        "pred_away": 118.5,
+        "pred_home": 114.0,
+        "pred_total": 232.5,
+        "ou_pick": "Over",
+        "ou_ref": 232.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -14631,7 +15118,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Indiana Pacers",
       "win_prob": 0.649,
       "win_conf": "Medium",
@@ -14667,7 +15154,7 @@
         "Over/Under: Over 224.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 18,
+    "n_updates": 19,
     "history": [
       {
         "t": "2026-12-20T02:45:27.098293-05:00",
@@ -14866,6 +15353,17 @@
         "ou_pick": "Over",
         "ou_ref": 224.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Indiana Pacers",
+        "win_prob": 0.649,
+        "pred_away": 114.4,
+        "pred_home": 109.6,
+        "pred_total": 224.0,
+        "ou_pick": "Over",
+        "ou_ref": 224.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -14905,45 +15403,44 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "UConn Huskies",
-      "win_prob": 0.6,
-      "win_conf": "Medium",
+      "win_prob": 0.597,
+      "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "UConn Huskies",
       "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 72.7,
-      "pred_home": 69.8,
-      "pred_margin": 2.9,
-      "pred_total": 142.5,
+      "pred_home": 69.9,
+      "pred_margin": 2.8,
+      "pred_total": 142.6,
       "pin_total": 142.0,
       "soft_total": null,
       "ou_ref": 142.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.5,
+      "ou_gap": 0.6,
       "ou_conf": "Low",
-      "ou_prob": 0.513,
+      "ou_prob": 0.515,
       "pin_favorite": "UConn Huskies",
-      "pin_win_prob": 0.604,
-      "market_win_prob_home": 0.403,
+      "pin_win_prob": 0.602,
+      "market_win_prob_home": 0.408,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply UConn Huskies 72.3, Virginia Cavaliers 69.4.",
-        "Pinnacle moneyline gives Virginia Cavaliers 40% to win.",
+        "Pinnacle team totals imply UConn Huskies 72.3, Virginia Cavaliers 69.5.",
+        "Pinnacle moneyline gives Virginia Cavaliers 41% to win.",
         "Spread: UConn Huskies -3.5.",
-        "Pinnacle's game total is 142.0 (51% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 142.5.",
-        "Over/Under: Over 142.0 (51% chance, Low confidence).",
-        "Team-total value: UConn Huskies UNDER 73.5 @ FanDuel -114 (edge +1.6%).",
-        "Team-total value: Virginia Cavaliers UNDER 70.5 @ FanDuel -114 (edge +1.1%)."
+        "Pinnacle's game total is 142.0 (52% Over after removing the vig).",
+        "Props lean adds +0.00 to the total, so we expect 142.6.",
+        "Over/Under: Over 142.0 (52% chance, Low confidence).",
+        "Team-total value: Virginia Cavaliers UNDER 70.5 @ FanDuel -110 (edge +1.8%)."
       ]
     },
-    "n_updates": 6,
+    "n_updates": 7,
     "history": [
       {
         "t": "2026-12-20T08:45:27.304353-05:00",
@@ -15010,6 +15507,17 @@
         "ou_pick": "Over",
         "ou_ref": 142.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "UConn Huskies",
+        "win_prob": 0.597,
+        "pred_away": 72.7,
+        "pred_home": 69.9,
+        "pred_total": 142.6,
+        "ou_pick": "Over",
+        "ou_ref": 142.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15049,18 +15557,18 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Delaware Blue Hens",
-      "win_prob": 0.582,
+      "win_prob": 0.587,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Delaware Blue Hens",
       "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 69.2,
-      "pred_home": 67.1,
-      "pred_margin": 2.2,
+      "pred_away": 69.3,
+      "pred_home": 67.0,
+      "pred_margin": 2.3,
       "pred_total": 136.3,
       "pin_total": 136.0,
       "soft_total": null,
@@ -15071,13 +15579,13 @@
       "ou_conf": "Low",
       "ou_prob": 0.506,
       "pin_favorite": "Delaware Blue Hens",
-      "pin_win_prob": 0.578,
-      "market_win_prob_home": 0.414,
+      "pin_win_prob": 0.583,
+      "market_win_prob_home": 0.41,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Delaware Blue Hens 68.8, Bryant Bulldogs 66.7.",
+        "Pinnacle team totals imply Delaware Blue Hens 68.9, Bryant Bulldogs 66.6.",
         "Pinnacle moneyline gives Bryant Bulldogs 41% to win.",
         "Spread: Delaware Blue Hens -2.5.",
         "Pinnacle's game total is 136.0 (51% Over after removing the vig).",
@@ -15085,7 +15593,7 @@
         "Over/Under: Over 136.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15141,6 +15649,17 @@
         "ou_pick": "Over",
         "ou_ref": 136.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Delaware Blue Hens",
+        "win_prob": 0.587,
+        "pred_away": 69.3,
+        "pred_home": 67.0,
+        "pred_total": 136.3,
+        "ou_pick": "Over",
+        "ou_ref": 136.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15180,7 +15699,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Fordham Rams",
       "win_prob": 0.949,
       "win_conf": "High",
@@ -15216,7 +15735,7 @@
         "Over/Under: Over 135.0 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15272,6 +15791,17 @@
         "ou_pick": "Over",
         "ou_ref": 135.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Fordham Rams",
+        "win_prob": 0.949,
+        "pred_away": 58.6,
+        "pred_home": 76.5,
+        "pred_total": 135.1,
+        "ou_pick": "Over",
+        "ou_ref": 135.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15311,7 +15841,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Saint Louis Billikens",
       "win_prob": 0.998,
       "win_conf": "High",
@@ -15344,11 +15874,10 @@
         "Blowout risk: starters may sit, which hurts the Over.",
         "Pinnacle's game total is 157.5 (50% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 157.7.",
-        "Over/Under: Over 157.5 (50% chance, Low confidence).",
-        "Team-total value: Jackson St Tigers UNDER 64.5 @ FanDuel -122 (edge +1.5%)."
+        "Over/Under: Over 157.5 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15404,6 +15933,17 @@
         "ou_pick": "Over",
         "ou_ref": 157.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Saint Louis Billikens",
+        "win_prob": 0.998,
+        "pred_away": 63.1,
+        "pred_home": 94.5,
+        "pred_total": 157.7,
+        "ou_pick": "Over",
+        "ou_ref": 157.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15443,7 +15983,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "California Golden Bears",
       "win_prob": 0.985,
       "win_conf": "High",
@@ -15478,7 +16018,7 @@
         "Over/Under: Over 155.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15534,6 +16074,17 @@
         "ou_pick": "Over",
         "ou_ref": 155.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "California Golden Bears",
+        "win_prob": 0.985,
+        "pred_away": 66.2,
+        "pred_home": 90.1,
+        "pred_total": 156.2,
+        "ou_pick": "Over",
+        "ou_ref": 155.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15573,18 +16124,18 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "North Texas Mean Green",
-      "win_prob": 0.827,
+      "win_prob": 0.824,
       "win_conf": "High",
       "alert_pick": "North Texas Mean Green",
       "model_winner": "North Texas Mean Green",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 66.2,
+      "pred_away": 66.3,
       "pred_home": 76.6,
-      "pred_margin": 10.4,
+      "pred_margin": 10.3,
       "pred_total": 142.8,
       "pin_total": 143.0,
       "soft_total": null,
@@ -15595,21 +16146,21 @@
       "ou_conf": "Low",
       "ou_prob": 0.504,
       "pin_favorite": "North Texas Mean Green",
-      "pin_win_prob": 0.828,
-      "market_win_prob_home": 0.826,
+      "pin_win_prob": 0.825,
+      "market_win_prob_home": 0.823,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): North Texas Mean Green team total flagged Over and Bethune-Cookman Wildcats Under, which points to North Texas Mean Green, the same as the model.",
-        "Pinnacle team totals imply Bethune-Cookman Wildcats 65.9, North Texas Mean Green 76.3.",
-        "Pinnacle moneyline gives North Texas Mean Green 83% to win.",
+        "Pinnacle team totals imply Bethune-Cookman Wildcats 66.0, North Texas Mean Green 76.2.",
+        "Pinnacle moneyline gives North Texas Mean Green 82% to win.",
         "Spread: North Texas Mean Green -10.5.",
         "Pinnacle's game total is 143.0 (50% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 142.8.",
         "Over/Under: Under 143.0 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15665,6 +16216,17 @@
         "ou_pick": "Under",
         "ou_ref": 143.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "North Texas Mean Green",
+        "win_prob": 0.824,
+        "pred_away": 66.3,
+        "pred_home": 76.6,
+        "pred_total": 142.8,
+        "ou_pick": "Under",
+        "ou_ref": 143.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15704,7 +16266,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Nebraska Cornhuskers",
       "win_prob": 0.999,
       "win_conf": "High",
@@ -15739,7 +16301,7 @@
         "Over/Under: Over 149.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15795,6 +16357,17 @@
         "ou_pick": "Over",
         "ou_ref": 149.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Nebraska Cornhuskers",
+        "win_prob": 0.999,
+        "pred_away": 57.6,
+        "pred_home": 91.9,
+        "pred_total": 149.5,
+        "ou_pick": "Over",
+        "ou_ref": 149.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15834,7 +16407,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "UTEP Miners",
       "win_prob": 0.725,
       "win_conf": "High",
@@ -15868,10 +16441,10 @@
         "Pinnacle's game total is 141.0 (48% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 140.3.",
         "Over/Under: Under 141.0 (52% chance, Low confidence).",
-        "Team-total value: Howard Bison UNDER 67.5 @ FanDuel -108 (edge +2.1%)."
+        "Team-total value: Howard Bison UNDER 67.5 @ FanDuel -112 (edge +1.1%)."
       ]
     },
-    "n_updates": 5,
+    "n_updates": 6,
     "history": [
       {
         "t": "2026-12-20T09:15:27.916800-05:00",
@@ -15927,6 +16500,17 @@
         "ou_pick": "Under",
         "ou_ref": 141.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "UTEP Miners",
+        "win_prob": 0.725,
+        "pred_away": 66.8,
+        "pred_home": 73.5,
+        "pred_total": 140.3,
+        "ou_pick": "Under",
+        "ou_ref": 141.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -15966,43 +16550,43 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Siena Saints",
-      "win_prob": 0.638,
+      "win_prob": 0.634,
       "win_conf": "Medium",
-      "alert_pick": "Colgate Raiders",
+      "alert_pick": null,
       "model_winner": "Siena Saints",
-      "alert_ou": null,
+      "alert_ou": "Under",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 83.9,
-      "pred_home": 79.9,
-      "pred_margin": 4.0,
-      "pred_total": 163.7,
+      "pred_away": 83.4,
+      "pred_home": 79.6,
+      "pred_margin": 3.9,
+      "pred_total": 163.0,
       "pin_total": 163.0,
       "soft_total": null,
       "ou_ref": 163.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.7,
+      "ou_gap": 0.0,
       "ou_conf": "Low",
-      "ou_prob": 0.518,
+      "ou_prob": 0.5,
       "pin_favorite": "Siena Saints",
-      "pin_win_prob": 0.643,
-      "market_win_prob_home": 0.366,
+      "pin_win_prob": 0.638,
+      "market_win_prob_home": 0.37,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): Colgate Raiders team total flagged Over and Siena Saints Under, which points to Colgate Raiders, but the model has Siena Saints.",
-        "Pinnacle team totals imply Siena Saints 83.8, Colgate Raiders 79.7.",
+        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
+        "Pinnacle team totals imply Siena Saints 83.3, Colgate Raiders 79.5.",
         "Pinnacle moneyline gives Colgate Raiders 37% to win.",
         "Spread: Siena Saints -4.0.",
-        "Pinnacle's game total is 163.0 (52% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 163.7.",
-        "Over/Under: Over 163.0 (52% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 163.0 (50% Over after removing the vig).",
+        "Props lean adds +0.00 to the total, so we expect 163.0.",
+        "Over/Under: Over 163.0 (50% chance, Low confidence)."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16047,6 +16631,17 @@
         "ou_pick": "Over",
         "ou_ref": 163.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Siena Saints",
+        "win_prob": 0.634,
+        "pred_away": 83.4,
+        "pred_home": 79.6,
+        "pred_total": 163.0,
+        "ou_pick": "Over",
+        "ou_ref": 163.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -16086,9 +16681,9 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Boston Univ. Terriers",
-      "win_prob": 0.524,
+      "win_prob": 0.522,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Boston Univ. Terriers",
@@ -16097,7 +16692,7 @@
       "alert_applied": false,
       "pred_away": 70.5,
       "pred_home": 69.7,
-      "pred_margin": 0.8,
+      "pred_margin": 0.7,
       "pred_total": 140.2,
       "pin_total": 140.0,
       "soft_total": null,
@@ -16108,22 +16703,22 @@
       "ou_conf": "Low",
       "ou_prob": 0.504,
       "pin_favorite": "Boston Univ. Terriers",
-      "pin_win_prob": 0.53,
+      "pin_win_prob": 0.527,
       "market_win_prob_home": 0.483,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
-        "Pinnacle team totals imply Boston Univ. Terriers 70.3, UMass Lowell River Hawks 69.5.",
+        "Pinnacle team totals imply Boston Univ. Terriers 70.2, UMass Lowell River Hawks 69.5.",
         "Pinnacle moneyline gives UMass Lowell River Hawks 48% to win.",
         "Spread: Boston Univ. Terriers -1.0.",
         "Pinnacle's game total is 140.0 (50% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 140.2.",
         "Over/Under: Over 140.0 (50% chance, Low confidence).",
-        "Team-total value: UMass Lowell River Hawks UNDER 70.5 @ FanDuel -106 (edge +2.7%)."
+        "Team-total value: UMass Lowell River Hawks UNDER 70.5 @ FanDuel -106 (edge +2.5%)."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16162,6 +16757,17 @@
         "t": "2026-12-20T11:15:30.922489-05:00",
         "winner": "Boston Univ. Terriers",
         "win_prob": 0.524,
+        "pred_away": 70.5,
+        "pred_home": 69.7,
+        "pred_total": 140.2,
+        "ou_pick": "Over",
+        "ou_ref": 140.0,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Boston Univ. Terriers",
+        "win_prob": 0.522,
         "pred_away": 70.5,
         "pred_home": 69.7,
         "pred_total": 140.2,
@@ -16207,7 +16813,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "New Hampshire Wildcats",
       "win_prob": 0.529,
       "win_conf": "Low",
@@ -16229,13 +16835,13 @@
       "ou_conf": "Low",
       "ou_prob": 0.509,
       "pin_favorite": "New Hampshire Wildcats",
-      "pin_win_prob": 0.537,
+      "pin_win_prob": 0.536,
       "market_win_prob_home": 0.521,
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, the same as the model.",
-        "Pinnacle team totals imply Manhattan Jaspers 70.4, New Hampshire Wildcats 71.4.",
+        "Pinnacle team totals imply Manhattan Jaspers 70.2, New Hampshire Wildcats 71.2.",
         "Pinnacle moneyline gives New Hampshire Wildcats 52% to win.",
         "Spread: New Hampshire Wildcats -1.5.",
         "Pinnacle's game total is 142.5 (49% Over after removing the vig).",
@@ -16243,7 +16849,7 @@
         "Over/Under: Under 142.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16280,6 +16886,17 @@
       },
       {
         "t": "2026-12-20T11:15:30.922489-05:00",
+        "winner": "New Hampshire Wildcats",
+        "win_prob": 0.529,
+        "pred_away": 70.6,
+        "pred_home": 71.6,
+        "pred_total": 142.2,
+        "ou_pick": "Under",
+        "ou_ref": 142.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
         "winner": "New Hampshire Wildcats",
         "win_prob": 0.529,
         "pred_away": 70.6,
@@ -16327,7 +16944,7 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Minnesota Golden Gophers",
       "win_prob": 1.0,
       "win_conf": "High",
@@ -16362,7 +16979,7 @@
         "Over/Under: Under 150.5 (52% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16399,6 +17016,17 @@
       },
       {
         "t": "2026-12-20T11:15:30.922489-05:00",
+        "winner": "Minnesota Golden Gophers",
+        "win_prob": 1.0,
+        "pred_away": 56.6,
+        "pred_home": 93.2,
+        "pred_total": 149.8,
+        "ou_pick": "Under",
+        "ou_ref": 150.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
         "winner": "Minnesota Golden Gophers",
         "win_prob": 1.0,
         "pred_away": 56.6,
@@ -16446,13 +17074,13 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Florida Int'l Golden Panthers",
       "win_prob": 0.83,
       "win_conf": "High",
-      "alert_pick": null,
+      "alert_pick": "Florida Int'l Golden Panthers",
       "model_winner": "Florida Int'l Golden Panthers",
-      "alert_ou": "Under",
+      "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 73.0,
@@ -16473,16 +17101,16 @@
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
+        "Line alert (info only, not used for NCAAB picks yet): Florida Int'l Golden Panthers team total flagged Over and Lehigh Mountain Hawks Under, which points to Florida Int'l Golden Panthers, the same as the model.",
         "Pinnacle team totals imply Lehigh Mountain Hawks 72.8, Florida Int'l Golden Panthers 83.4.",
         "Pinnacle moneyline gives Florida Int'l Golden Panthers 83% to win.",
         "Spread: Florida Int'l Golden Panthers -11.0.",
         "Pinnacle's game total is 156.5 (50% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 156.7.",
-        "Over/Under: Over 156.5 (50% chance, Low confidence)."
+        "Over/Under: Over 156.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16519,6 +17147,17 @@
       },
       {
         "t": "2026-12-20T11:15:30.922489-05:00",
+        "winner": "Florida Int'l Golden Panthers",
+        "win_prob": 0.83,
+        "pred_away": 73.0,
+        "pred_home": 83.6,
+        "pred_total": 156.7,
+        "ou_pick": "Over",
+        "ou_ref": 156.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
         "winner": "Florida Int'l Golden Panthers",
         "win_prob": 0.83,
         "pred_away": 73.0,
@@ -16566,13 +17205,13 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Vermont Catamounts",
       "win_prob": 0.515,
-      "win_conf": "Low",
-      "alert_pick": null,
+      "win_conf": "Medium",
+      "alert_pick": "Vermont Catamounts",
       "model_winner": "Vermont Catamounts",
-      "alert_ou": "Under",
+      "alert_ou": null,
       "model_ou_pick": "Over",
       "alert_applied": false,
       "pred_away": 67.0,
@@ -16593,16 +17232,17 @@
       "adj_away": 0.0,
       "adj_home": 0.0,
       "reasons": [
-        "Line alert (info only, not used for NCAAB picks yet): both team totals flagged Under, but the model has Over.",
+        "Line alert (info only, not used for NCAAB picks yet): Vermont Catamounts team total flagged Over and Robert Morris Colonials Under, which points to Vermont Catamounts, the same as the model.",
         "Pinnacle team totals imply Vermont Catamounts 66.8, Robert Morris Colonials 66.3.",
         "Pinnacle moneyline gives Robert Morris Colonials 49% to win.",
         "Spread: Vermont Catamounts -1.5.",
         "Pinnacle's game total is 133.5 (50% Over after removing the vig).",
         "Props lean adds +0.00 to the total, so we expect 133.5.",
-        "Over/Under: Over 133.5 (50% chance, Low confidence)."
+        "Over/Under: Over 133.5 (50% chance, Low confidence). Too close to the market line to call with confidence.",
+        "Team-total value: Robert Morris Colonials UNDER 67.5 @ Caesars -115 (edge +1.4%)."
       ]
     },
-    "n_updates": 4,
+    "n_updates": 5,
     "history": [
       {
         "t": "2026-12-20T09:45:30.192856-05:00",
@@ -16639,6 +17279,17 @@
       },
       {
         "t": "2026-12-20T11:15:30.922489-05:00",
+        "winner": "Vermont Catamounts",
+        "win_prob": 0.515,
+        "pred_away": 67.0,
+        "pred_home": 66.5,
+        "pred_total": 133.5,
+        "ou_pick": "Over",
+        "ou_ref": 133.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
         "winner": "Vermont Catamounts",
         "win_prob": 0.515,
         "pred_away": 67.0,
@@ -16686,27 +17337,27 @@
       "adj_home": 0.0
     },
     "last": {
-      "t": "2026-12-20T11:15:30.922489-05:00",
+      "t": "2026-12-20T11:45:25.739530-05:00",
       "winner": "Boston College Eagles",
       "win_prob": 0.99,
       "win_conf": "High",
       "alert_pick": "New Haven Chargers",
       "model_winner": "Boston College Eagles",
       "alert_ou": null,
-      "model_ou_pick": "Over",
+      "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 52.0,
-      "pred_home": 77.5,
+      "pred_away": 51.8,
+      "pred_home": 77.3,
       "pred_margin": 25.5,
-      "pred_total": 129.5,
+      "pred_total": 129.1,
       "pin_total": 129.5,
       "soft_total": null,
       "ou_ref": 129.5,
       "ou_ref_kind": "Pinnacle game total",
-      "ou_pick": "Over",
-      "ou_gap": 0.0,
+      "ou_pick": "Under",
+      "ou_gap": 0.4,
       "ou_conf": "Low",
-      "ou_prob": 0.5,
+      "ou_prob": 0.511,
       "pin_favorite": "Boston College Eagles",
       "pin_win_prob": 0.99,
       "market_win_prob_home": null,
@@ -16714,15 +17365,15 @@
       "adj_home": 0.0,
       "reasons": [
         "Line alert (info only, not used for NCAAB picks yet): New Haven Chargers team total flagged Over and Boston College Eagles Under, which points to New Haven Chargers, but the model has Boston College Eagles.",
-        "Pinnacle team totals imply New Haven Chargers 52.0, Boston College Eagles 77.5.",
+        "Pinnacle team totals imply New Haven Chargers 51.9, Boston College Eagles 77.3.",
         "Spread: Boston College Eagles -25.0.",
         "Blowout risk: starters may sit, which hurts the Over.",
-        "Pinnacle's game total is 129.5 (50% Over after removing the vig).",
-        "Props lean adds +0.00 to the total, so we expect 129.5.",
-        "Over/Under: Over 129.5 (50% chance, Low confidence). Too close to the market line to call with confidence."
+        "Pinnacle's game total is 129.5 (49% Over after removing the vig).",
+        "Props lean adds +0.00 to the total, so we expect 129.1.",
+        "Over/Under: Under 129.5 (51% chance, Low confidence). Too close to the market line to call with confidence."
       ]
     },
-    "n_updates": 3,
+    "n_updates": 4,
     "history": [
       {
         "t": "2026-12-20T10:15:29.110128-05:00",
@@ -16754,6 +17405,17 @@
         "pred_home": 77.5,
         "pred_total": 129.5,
         "ou_pick": "Over",
+        "ou_ref": 129.5,
+        "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-20T11:45:25.739530-05:00",
+        "winner": "Boston College Eagles",
+        "win_prob": 0.99,
+        "pred_away": 51.8,
+        "pred_home": 77.3,
+        "pred_total": 129.1,
+        "ou_pick": "Under",
         "ou_ref": 129.5,
         "ou_conf": "Low"
       }
