@@ -47,10 +47,10 @@
     "Boston Celtics": [
       {
         "name": "Neemias Queta",
-        "status": "Day-To-Day",
+        "status": "Out",
         "pos": "C",
-        "note": "Queta (knee) is questionable for Sunday's game against the Pistons.",
-        "return": "2026-12-20"
+        "note": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
+        "return": "2026-12-23"
       }
     ],
     "Brooklyn Nets": [
@@ -470,6 +470,13 @@
     ],
     "Minnesota Timberwolves": [
       {
+        "name": "Terrence Shannon Jr.",
+        "status": "Out",
+        "pos": "G",
+        "note": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
+        "return": "2026-12-21"
+      },
+      {
         "name": "Anthony Edwards",
         "status": "Out",
         "pos": "G",
@@ -484,13 +491,6 @@
         "return": "2027-01-03"
       },
       {
-        "name": "Terrence Shannon Jr.",
-        "status": "Out",
-        "pos": "G",
-        "note": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
-        "return": "2026-12-21"
-      },
-      {
         "name": "Joan Beringer",
         "status": "Out",
         "pos": "F",
@@ -501,7 +501,7 @@
         "name": "Bones Hyland",
         "status": "Day-To-Day",
         "pos": "G",
-        "note": "Hyland (ankle) is available for Friday's game against the Lakers.",
+        "note": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
         "return": "2026-12-21"
       }
     ],
@@ -901,7 +901,7 @@
     {
       "id": "401910150",
       "start": "2026-12-20T20:30Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "Houston Rockets": [
           "Kevin Durant",
@@ -925,7 +925,7 @@
     {
       "id": "401910151",
       "start": "2026-12-20T21:00Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "Phoenix Suns": [
           "Miles Bridges",
@@ -949,8 +949,23 @@
     {
       "id": "401910152",
       "start": "2026-12-20T23:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Utah Jazz": [
+          "Lauri Markkanen",
+          "Jaren Jackson Jr.",
+          "Jusuf Nurkic",
+          "Keyonte George",
+          "Ace Bailey"
+        ],
+        "Cleveland Cavaliers": [
+          "Jarrett Allen",
+          "Evan Mobley",
+          "James Harden",
+          "Donovan Mitchell",
+          "Sam Merrill"
+        ]
+      },
       "probables": {},
       "home": "Cleveland Cavaliers",
       "away": "Utah Jazz"
@@ -958,8 +973,23 @@
     {
       "id": "401910153",
       "start": "2026-12-20T23:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Sacramento Kings": [
+          "Domantas Sabonis",
+          "De'Andre Hunter",
+          "Precious Achiuwa",
+          "Zach LaVine",
+          "Darius Acuff Jr."
+        ],
+        "Miami Heat": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo",
+          "Klay Thompson",
+          "Davion Mitchell",
+          "Pelle Larsson"
+        ]
+      },
       "probables": {},
       "home": "Miami Heat",
       "away": "Sacramento Kings"
@@ -1011,5 +1041,5 @@
     }
   ],
   "date": "2026-12-20",
-  "fetched": "2026-12-20T18:05:42.057856-05:00"
+  "fetched": "2026-12-20T18:30:49.529843-05:00"
 }
