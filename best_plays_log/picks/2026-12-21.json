@@ -20,7 +20,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-21T00:00:38.089889-05:00",
+      "t": "2026-12-21T00:30:29.947221-05:00",
       "line": 12.5,
       "price": -109,
       "book": "draftkings",
@@ -34,6 +34,15 @@
     "checks": [
       {
         "t": "2026-12-21T00:00:38.089889-05:00",
+        "pin_line": 11.5,
+        "pin_over": -108,
+        "pin_under": -112,
+        "book_line": 12.5,
+        "book_over": -115,
+        "book_under": -109
+      },
+      {
+        "t": "2026-12-21T00:30:29.947221-05:00",
         "pin_line": 11.5,
         "pin_over": -108,
         "pin_under": -112,
@@ -84,7 +93,7 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2026-12-21T00:00:38.089889-05:00",
+      "t": "2026-12-21T00:30:29.947221-05:00",
       "line": 18.5,
       "price": -120,
       "book": "betrivers",
@@ -98,6 +107,15 @@
     "checks": [
       {
         "t": "2026-12-21T00:00:38.089889-05:00",
+        "pin_line": 16.5,
+        "pin_over": -109,
+        "pin_under": -111,
+        "book_line": 18.5,
+        "book_over": -112,
+        "book_under": -120
+      },
+      {
+        "t": "2026-12-21T00:30:29.947221-05:00",
         "pin_line": 16.5,
         "pin_over": -109,
         "pin_under": -111,
@@ -121,6 +139,137 @@
       "total": 37.0,
       "total_over": -101,
       "total_under": -116
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "football yardage prop"
+    ]
+  },
+  "2026-12-21|CFB|team total|Western Michigan Broncos @ Texas State Bobcats|Texas State Bobcats|team total|UNDER": {
+    "sport": "CFB",
+    "kind": "team total",
+    "game": "Western Michigan Broncos @ Texas State Bobcats",
+    "who": "Texas State Bobcats",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-21T19:30:00Z",
+    "first_seen": {
+      "t": "2026-12-21T00:30:29.947221-05:00",
+      "line": 34.5,
+      "price": 100,
+      "book": "fanduel",
+      "pin_line": 31.5,
+      "pin_over": -164,
+      "pin_under": 138,
+      "edge": 0.0165,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-21T00:30:29.947221-05:00",
+      "line": 34.5,
+      "price": 100,
+      "book": "fanduel",
+      "pin_line": 31.5,
+      "pin_over": -164,
+      "pin_under": 138,
+      "edge": 0.0165,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-21T00:30:29.947221-05:00",
+        "pin_line": 31.5,
+        "pin_over": -164,
+        "pin_under": 138,
+        "book_line": 34.5,
+        "book_over": -128,
+        "book_under": 100
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Texas State Bobcats",
+      "opp": "Western Michigan Broncos",
+      "scope": "team",
+      "shift": -0.44,
+      "tag": "neutral",
+      "win_prob": 0.814,
+      "fav": "Texas State Bobcats",
+      "fav_win_prob": 0.814,
+      "fav_spread": -13.5,
+      "blowout": false,
+      "total": 56.5,
+      "total_over": -108,
+      "total_under": -108
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-21|NFL|prop|New England Patriots @ Kansas City Chiefs|Tommy DeVito|pass_yds|OVER": {
+    "sport": "NFL",
+    "kind": "prop",
+    "game": "New England Patriots @ Kansas City Chiefs",
+    "who": "Tommy DeVito",
+    "market": "pass_yds",
+    "bet": "OVER",
+    "commence_time": "2026-12-22T01:15:00Z",
+    "first_seen": {
+      "t": "2026-12-21T00:30:29.947221-05:00",
+      "line": 158.5,
+      "price": -105,
+      "book": "williamhill_us",
+      "pin_line": 161.5,
+      "pin_over": -110,
+      "pin_under": -110,
+      "edge": 0.0153,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-21T00:30:29.947221-05:00",
+      "line": 158.5,
+      "price": -105,
+      "book": "williamhill_us",
+      "pin_line": 161.5,
+      "pin_over": -110,
+      "pin_under": -110,
+      "edge": 0.0153,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-21T00:30:29.947221-05:00",
+        "pin_line": 161.5,
+        "pin_over": -110,
+        "pin_under": -110,
+        "book_line": 158.5,
+        "book_over": -105,
+        "book_under": -128
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "New England Patriots",
+      "opp": "Kansas City Chiefs",
+      "scope": "team",
+      "shift": 0.24,
+      "tag": "neutral",
+      "win_prob": 0.169,
+      "fav": "Kansas City Chiefs",
+      "fav_win_prob": 0.831,
+      "fav_spread": -10.5,
+      "blowout": true,
+      "total": 37.0,
+      "total_over": -108,
+      "total_under": -104
     },
     "tier": "B",
     "tier_why": [
