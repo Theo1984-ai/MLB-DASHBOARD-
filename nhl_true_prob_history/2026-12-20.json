@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "snapshot_at": "2026-12-20T19:52:23.480572-05:00",
-  "n_picks": 24,
+  "snapshot_at": "2026-12-20T20:43:26.781268-05:00",
+  "n_picks": 25,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 24,
+    "n_total": 25,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -913,9 +913,9 @@
           -460
         ]
       ],
-      "n_appearances": 3,
+      "n_appearances": 4,
       "first_seen_at": "2026-12-20T18:00:41.009481-05:00",
-      "last_seen_at": "2026-12-20T19:52:23.480514-05:00",
+      "last_seen_at": "2026-12-20T20:43:26.781221-05:00",
       "scan_history": [
         {
           "t": "2026-12-20T18:00:41.009481-05:00",
@@ -931,6 +931,12 @@
         },
         {
           "t": "2026-12-20T19:52:23.480514-05:00",
+          "tp": 80.69,
+          "ev": 9.24,
+          "price": -370
+        },
+        {
+          "t": "2026-12-20T20:43:26.781221-05:00",
           "tp": 80.69,
           "ev": 9.24,
           "price": -370
@@ -970,9 +976,9 @@
           -420
         ]
       ],
-      "n_appearances": 3,
+      "n_appearances": 4,
       "first_seen_at": "2026-12-20T18:00:41.009481-05:00",
-      "last_seen_at": "2026-12-20T19:52:23.480514-05:00",
+      "last_seen_at": "2026-12-20T20:43:26.781221-05:00",
       "scan_history": [
         {
           "t": "2026-12-20T18:00:41.009481-05:00",
@@ -988,6 +994,12 @@
         },
         {
           "t": "2026-12-20T19:52:23.480514-05:00",
+          "tp": 79.42,
+          "ev": 7.39,
+          "price": -350
+        },
+        {
+          "t": "2026-12-20T20:43:26.781221-05:00",
           "tp": 79.42,
           "ev": 7.39,
           "price": -350
@@ -1355,6 +1367,51 @@
           "tp": 77.8,
           "ev": 18.95,
           "price": -265
+        }
+      ]
+    },
+    {
+      "event_id": "6c5e8b60a463205d64e3a5db96319c13",
+      "game": "Jackets @ Flyers",
+      "away_team": "Columbus Blue Jackets",
+      "home_team": "Philadelphia Flyers",
+      "first_pitch": "2026-12-22T00:10:00Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Columbus Blue Jackets +1.5",
+      "player": "Columbus Blue Jackets",
+      "side": "Away",
+      "point": 1.5,
+      "best_book": "draftkings",
+      "best_price": -290,
+      "true_prob_pct": 75.22,
+      "ev_per_100": 3.38,
+      "n_books": 3,
+      "all_prices": [
+        [
+          "draftkings",
+          -290
+        ],
+        [
+          "pinnacle",
+          -302
+        ],
+        [
+          "bovada",
+          -320
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-20T20:43:26.781221-05:00",
+      "last_seen_at": "2026-12-20T20:43:26.781221-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-20T20:43:26.781221-05:00",
+          "tp": 75.22,
+          "ev": 3.38,
+          "price": -290
         }
       ]
     }
