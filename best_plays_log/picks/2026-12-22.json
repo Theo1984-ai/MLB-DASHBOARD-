@@ -20,7 +20,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-22T07:30:33.161112-05:00",
+      "t": "2026-12-22T08:00:34.330475-05:00",
       "line": 75.5,
       "price": -120,
       "book": "fanduel",
@@ -28,8 +28,8 @@
       "pin_over": -119,
       "pin_under": -106,
       "edge": 0.0204,
-      "stale": 3,
-      "n_books": 3
+      "stale": 4,
+      "n_books": 4
     },
     "checks": [
       {
@@ -43,6 +43,15 @@
       },
       {
         "t": "2026-12-22T07:30:33.161112-05:00",
+        "pin_line": 73.5,
+        "pin_over": -119,
+        "pin_under": -106,
+        "book_line": 75.5,
+        "book_over": -104,
+        "book_under": -120
+      },
+      {
+        "t": "2026-12-22T08:00:34.330475-05:00",
         "pin_line": 73.5,
         "pin_over": -119,
         "pin_under": -106,
@@ -123,6 +132,15 @@
         "book_line": 72.5,
         "book_over": -120,
         "book_under": 100
+      },
+      {
+        "t": "2026-12-22T08:00:34.330475-05:00",
+        "pin_line": 72.5,
+        "pin_over": -113,
+        "pin_under": -111,
+        "book_line": 72.5,
+        "book_over": -120,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -196,6 +214,15 @@
         "book_line": 76.5,
         "book_over": -120,
         "book_under": 100
+      },
+      {
+        "t": "2026-12-22T08:00:34.330475-05:00",
+        "pin_line": 76.5,
+        "pin_over": -109,
+        "pin_under": -115,
+        "book_line": 76.5,
+        "book_over": -120,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -240,7 +267,7 @@
       "n_books": 3
     },
     "last_seen": {
-      "t": "2026-12-22T07:30:33.161112-05:00",
+      "t": "2026-12-22T08:00:34.330475-05:00",
       "line": 80.5,
       "price": -120,
       "book": "fanduel",
@@ -248,12 +275,21 @@
       "pin_over": -122,
       "pin_under": -103,
       "edge": 0.0142,
-      "stale": 3,
-      "n_books": 3
+      "stale": 4,
+      "n_books": 4
     },
     "checks": [
       {
         "t": "2026-12-22T07:30:33.161112-05:00",
+        "pin_line": 78.5,
+        "pin_over": -122,
+        "pin_under": -103,
+        "book_line": 80.5,
+        "book_over": -104,
+        "book_under": -120
+      },
+      {
+        "t": "2026-12-22T08:00:34.330475-05:00",
         "pin_line": 78.5,
         "pin_over": -122,
         "pin_under": -103,
@@ -283,5 +319,67 @@
       "big gap to Pinnacle (often news)",
       "every book is off Pinnacle"
     ]
+  },
+  "2026-12-22|NCAAB|team total|St. Thomas (MN) Tommies @ Stanford Cardinal|Stanford Cardinal|team total|UNDER": {
+    "sport": "NCAAB",
+    "kind": "team total",
+    "game": "St. Thomas (MN) Tommies @ Stanford Cardinal",
+    "who": "Stanford Cardinal",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-23T01:00:00Z",
+    "first_seen": {
+      "t": "2026-12-22T08:00:34.330475-05:00",
+      "line": 77.5,
+      "price": -108,
+      "book": "fanduel",
+      "pin_line": 76.5,
+      "pin_over": -114,
+      "pin_under": -110,
+      "edge": 0.0164,
+      "stale": 3,
+      "n_books": 4
+    },
+    "last_seen": {
+      "t": "2026-12-22T08:00:34.330475-05:00",
+      "line": 77.5,
+      "price": -108,
+      "book": "fanduel",
+      "pin_line": 76.5,
+      "pin_over": -114,
+      "pin_under": -110,
+      "edge": 0.0164,
+      "stale": 3,
+      "n_books": 4
+    },
+    "checks": [
+      {
+        "t": "2026-12-22T08:00:34.330475-05:00",
+        "pin_line": 76.5,
+        "pin_over": -114,
+        "pin_under": -110,
+        "book_line": 77.5,
+        "book_over": -116,
+        "book_under": -108
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Stanford Cardinal",
+      "opp": "St. Thomas (MN) Tommies",
+      "scope": "team",
+      "shift": 0.05,
+      "tag": "neutral",
+      "win_prob": 0.821,
+      "fav": "Stanford Cardinal",
+      "fav_win_prob": 0.821,
+      "fav_spread": -10.5,
+      "blowout": false,
+      "total": 143.5,
+      "total_over": -110,
+      "total_under": -110
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
