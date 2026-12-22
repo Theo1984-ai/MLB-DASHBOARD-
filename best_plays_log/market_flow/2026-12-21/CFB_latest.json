@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-21T19:01:47.187577-05:00",
+  "captured_at": "2026-12-21T19:32:06.318137-05:00",
   "sport": "CFB",
   "games": {
     "Delaware vs. Miami (OH)": [
@@ -36,11 +36,22 @@
       },
       {
         "kind": "Spread",
-        "question": "Spread: Delaware (-3.5)",
-        "condition_id": "0x0126b97ffdf6fc48c38c70ad18a8d75cc9000000000000000000000000000000",
-        "volume": 146.72,
+        "question": "Spread: Miami (OH) (-10.5)",
+        "condition_id": "0x0111f28284507eca8b44c83235fc3d6f57000000000000000000000000000000",
+        "volume": 105.42,
         "trades": 1,
         "sides": [
+          {
+            "name": "Miami (OH)",
+            "cash": 105.42,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 105.42,
+            "top_wallet_pct": 100,
+            "odds": 376
+          },
           {
             "name": "Delaware",
             "cash": 0.0,
@@ -50,18 +61,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 135
-          },
-          {
-            "name": "Miami (OH)",
-            "cash": 146.72,
-            "orders": 1,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 146.72,
-            "top_wallet_pct": 100,
-            "odds": -135
+            "odds": -376
           }
         ]
       },
@@ -102,29 +102,29 @@
         "kind": "Moneyline",
         "question": "Toledo vs. Georgia Southern",
         "condition_id": "0x010fb11da665450f60e28b932d3a48d280000000000000000000000000000000",
-        "volume": 1736.94,
-        "trades": 92,
+        "volume": 1887.31,
+        "trades": 104,
         "sides": [
           {
             "name": "Toledo",
-            "cash": 1492.98,
-            "orders": 83,
-            "cash_pct": 86.0,
-            "orders_pct": 90.2,
-            "delta": -4.3,
-            "avg": 17.99,
-            "top_wallet_pct": 66,
+            "cash": 1633.35,
+            "orders": 94,
+            "cash_pct": 86.5,
+            "orders_pct": 90.4,
+            "delta": -3.8,
+            "avg": 17.38,
+            "top_wallet_pct": 61,
             "odds": 344
           },
           {
             "name": "Georgia Southern",
-            "cash": 243.96,
-            "orders": 9,
-            "cash_pct": 14.0,
-            "orders_pct": 9.8,
-            "delta": 4.3,
-            "avg": 27.11,
-            "top_wallet_pct": 32,
+            "cash": 253.96,
+            "orders": 10,
+            "cash_pct": 13.5,
+            "orders_pct": 9.6,
+            "delta": 3.8,
+            "avg": 25.4,
+            "top_wallet_pct": 31,
             "odds": -344
           }
         ]
@@ -271,7 +271,7 @@
             "delta": 0.0,
             "avg": 179.34,
             "top_wallet_pct": 100,
-            "odds": -441
+            "odds": -426
           },
           {
             "name": "Under",
@@ -282,7 +282,7 @@
             "delta": 0.0,
             "avg": 179.34,
             "top_wallet_pct": 100,
-            "odds": 441
+            "odds": 426
           }
         ]
       }
@@ -366,7 +366,7 @@
             "delta": 0.0,
             "avg": 119.56,
             "top_wallet_pct": 100,
-            "odds": 488
+            "odds": 614
           },
           {
             "name": "Under",
@@ -377,7 +377,7 @@
             "delta": 0.0,
             "avg": 119.56,
             "top_wallet_pct": 100,
-            "odds": -488
+            "odds": -614
           }
         ]
       }
@@ -461,7 +461,7 @@
             "delta": 0.8,
             "avg": 475.3,
             "top_wallet_pct": 100,
-            "odds": 264
+            "odds": 251
           },
           {
             "name": "Under",
@@ -472,7 +472,102 @@
             "delta": -0.8,
             "avg": 460.75,
             "top_wallet_pct": 100,
-            "odds": -264
+            "odds": -251
+          }
+        ]
+      }
+    ],
+    "Stanford vs. Oregon State": [
+      {
+        "kind": "Moneyline",
+        "question": "Stanford vs. Oregon State",
+        "condition_id": "0x01f529f264953962c43a41383f402d35d4000000000000000000000000000000",
+        "volume": 1305.76,
+        "trades": 37,
+        "sides": [
+          {
+            "name": "Stanford",
+            "cash": 462.18,
+            "orders": 10,
+            "cash_pct": 35.4,
+            "orders_pct": 27.0,
+            "delta": 8.4,
+            "avg": 46.22,
+            "top_wallet_pct": 88,
+            "odds": 117
+          },
+          {
+            "name": "Oregon State",
+            "cash": 843.58,
+            "orders": 27,
+            "cash_pct": 64.6,
+            "orders_pct": 73.0,
+            "delta": -8.4,
+            "avg": 31.24,
+            "top_wallet_pct": 77,
+            "odds": -117
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Oregon State (-2.5)",
+        "condition_id": "0x01cfe20893fa2d8d3b579f5167f968c66d000000000000000000000000000000",
+        "volume": 641.16,
+        "trades": 7,
+        "sides": [
+          {
+            "name": "Oregon State",
+            "cash": 386.99,
+            "orders": 5,
+            "cash_pct": 60.4,
+            "orders_pct": 71.4,
+            "delta": -11.1,
+            "avg": 77.4,
+            "top_wallet_pct": 99,
+            "odds": 111
+          },
+          {
+            "name": "Stanford",
+            "cash": 254.17,
+            "orders": 2,
+            "cash_pct": 39.6,
+            "orders_pct": 28.6,
+            "delta": 11.1,
+            "avg": 127.09,
+            "top_wallet_pct": 98,
+            "odds": -111
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Stanford vs. Oregon State: O/U 55.5",
+        "condition_id": "0x01bc63227f67b06dc2ae7103ef8bd2c47d000000000000000000000000000000",
+        "volume": 1096.2,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 527.8,
+            "orders": 1,
+            "cash_pct": 48.1,
+            "orders_pct": 50.0,
+            "delta": -1.9,
+            "avg": 527.8,
+            "top_wallet_pct": 100,
+            "odds": -245
+          },
+          {
+            "name": "Under",
+            "cash": 568.4,
+            "orders": 1,
+            "cash_pct": 51.9,
+            "orders_pct": 50.0,
+            "delta": 1.9,
+            "avg": 568.4,
+            "top_wallet_pct": 100,
+            "odds": 245
           }
         ]
       }
@@ -498,6 +593,10 @@
     "UTSA vs. Air Force": {
       "start": "2026-12-23T22:30:00+00:00",
       "slug": "cfb-utsa-airf-2026-12-23"
+    },
+    "Stanford vs. Oregon State": {
+      "start": "2026-12-24T00:30:00+00:00",
+      "slug": "cfb-stan-oregst-2026-12-23"
     }
   }
 }
