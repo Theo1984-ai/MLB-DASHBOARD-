@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "snapshot_at": "2026-12-22T20:54:46.450389-05:00",
-  "n_picks": 22,
+  "snapshot_at": "2026-12-22T22:00:30.170608-05:00",
+  "n_picks": 24,
   "filter": {
     "min_true_prob": 0.75,
     "min_books": 3,
@@ -10,7 +10,7 @@
     "min_ev_per_100": 3.0
   },
   "summary": {
-    "n_total": 22,
+    "n_total": 24,
     "n_settled": 0,
     "n_void": 0,
     "wins": 0,
@@ -732,28 +732,28 @@
       "player": "Game Total",
       "side": "Under",
       "point": 8.5,
-      "best_book": "draftkings",
-      "best_price": -360,
-      "true_prob_pct": 79.45,
-      "ev_per_100": 5.46,
+      "best_book": "bovada",
+      "best_price": -335,
+      "true_prob_pct": 77.84,
+      "ev_per_100": 3.59,
       "n_books": 3,
       "all_prices": [
         [
-          "draftkings",
-          -360
+          "bovada",
+          -335
         ],
         [
-          "bovada",
-          -375
+          "draftkings",
+          -350
         ],
         [
           "fanduel",
-          -430
+          -370
         ]
       ],
-      "n_appearances": 5,
+      "n_appearances": 6,
       "first_seen_at": "2026-12-22T16:10:31.914224-05:00",
-      "last_seen_at": "2026-12-22T20:54:46.450330-05:00",
+      "last_seen_at": "2026-12-22T22:00:30.170558-05:00",
       "scan_history": [
         {
           "t": "2026-12-22T16:10:31.914224-05:00",
@@ -784,6 +784,12 @@
           "tp": 79.45,
           "ev": 5.46,
           "price": -360
+        },
+        {
+          "t": "2026-12-22T22:00:30.170558-05:00",
+          "tp": 77.84,
+          "ev": 3.59,
+          "price": -335
         }
       ]
     },
@@ -1284,6 +1290,104 @@
           "t": "2026-12-22T20:09:40.400912-05:00",
           "tp": 77.17,
           "ev": 10.95,
+          "price": -290
+        }
+      ]
+    },
+    {
+      "event_id": "939276de7f765940ea4224460b6b93d8",
+      "game": "Knights @ Ducks",
+      "away_team": "Vegas Golden Knights",
+      "home_team": "Anaheim Ducks",
+      "first_pitch": "2026-12-23T02:48:20Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Anaheim Ducks +1.5",
+      "player": "Anaheim Ducks",
+      "side": "Home",
+      "point": 1.5,
+      "best_book": "pinnacle",
+      "best_price": -238,
+      "true_prob_pct": 81.29,
+      "ev_per_100": 36.77,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "pinnacle",
+          -238
+        ],
+        [
+          "bovada",
+          -500
+        ],
+        [
+          "fanduel",
+          -600
+        ],
+        [
+          "draftkings",
+          -600
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-22T22:00:30.170558-05:00",
+      "last_seen_at": "2026-12-22T22:00:30.170558-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-22T22:00:30.170558-05:00",
+          "tp": 81.29,
+          "ev": 36.77,
+          "price": -238
+        }
+      ]
+    },
+    {
+      "event_id": "939276de7f765940ea4224460b6b93d8",
+      "game": "Knights @ Ducks",
+      "away_team": "Vegas Golden Knights",
+      "home_team": "Anaheim Ducks",
+      "first_pitch": "2026-12-23T02:48:20Z",
+      "market": "Puck Line alt",
+      "market_key": "alternate_spreads",
+      "stat_key": "spread",
+      "settle_type": "Team",
+      "selection": "Vegas Golden Knights +2.5",
+      "player": "Vegas Golden Knights",
+      "side": "Away",
+      "point": 2.5,
+      "best_book": "draftkings",
+      "best_price": -290,
+      "true_prob_pct": 77.73,
+      "ev_per_100": 13.14,
+      "n_books": 4,
+      "all_prices": [
+        [
+          "draftkings",
+          -290
+        ],
+        [
+          "bovada",
+          -300
+        ],
+        [
+          "fanduel",
+          -340
+        ],
+        [
+          "pinnacle",
+          -536
+        ]
+      ],
+      "n_appearances": 1,
+      "first_seen_at": "2026-12-22T22:00:30.170558-05:00",
+      "last_seen_at": "2026-12-22T22:00:30.170558-05:00",
+      "scan_history": [
+        {
+          "t": "2026-12-22T22:00:30.170558-05:00",
+          "tp": 77.73,
+          "ev": 13.14,
           "price": -290
         }
       ]
