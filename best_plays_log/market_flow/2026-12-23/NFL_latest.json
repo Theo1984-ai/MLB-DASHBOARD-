@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-23T12:31:47.840864-05:00",
+  "captured_at": "2026-12-23T13:01:35.353397-05:00",
   "sport": "NFL",
   "games": {
     "Texans vs. Eagles": [
@@ -7,28 +7,28 @@
         "kind": "Moneyline",
         "question": "Texans vs. Eagles",
         "condition_id": "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000",
-        "volume": 5125.48,
-        "trades": 172,
+        "volume": 5127.48,
+        "trades": 173,
         "sides": [
           {
             "name": "Texans",
             "cash": 4334.59,
             "orders": 91,
-            "cash_pct": 84.6,
-            "orders_pct": 52.9,
-            "delta": 31.7,
+            "cash_pct": 84.5,
+            "orders_pct": 52.6,
+            "delta": 31.9,
             "avg": 47.63,
             "top_wallet_pct": 43,
             "odds": -308
           },
           {
             "name": "Eagles",
-            "cash": 790.89,
-            "orders": 81,
-            "cash_pct": 15.4,
-            "orders_pct": 47.1,
-            "delta": -31.7,
-            "avg": 9.76,
+            "cash": 792.89,
+            "orders": 82,
+            "cash_pct": 15.5,
+            "orders_pct": 47.4,
+            "delta": -31.9,
+            "avg": 9.67,
             "top_wallet_pct": 49,
             "odds": 308
           }
@@ -129,6 +129,134 @@
           }
         ]
       }
+    ],
+    "Packers vs. Bears": [
+      {
+        "kind": "Moneyline",
+        "question": "Packers vs. Bears",
+        "condition_id": "0x012ebb0068080b9a1ea66fcd2ebbe5ea0d000000000000000000000000000000",
+        "volume": 3148.82,
+        "trades": 95,
+        "sides": [
+          {
+            "name": "Packers",
+            "cash": 2189.63,
+            "orders": 52,
+            "cash_pct": 69.5,
+            "orders_pct": 54.7,
+            "delta": 14.8,
+            "avg": 42.11,
+            "top_wallet_pct": 60,
+            "odds": 167
+          },
+          {
+            "name": "Bears",
+            "cash": 959.19,
+            "orders": 43,
+            "cash_pct": 30.5,
+            "orders_pct": 45.3,
+            "delta": -14.8,
+            "avg": 22.31,
+            "top_wallet_pct": 25,
+            "odds": -167
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Bears (-3.5)",
+        "condition_id": "0x01f93219eafa2c8d3a8f1f3f62a5d2299d000000000000000000000000000000",
+        "volume": 5711.34,
+        "trades": 74,
+        "sides": [
+          {
+            "name": "Bears",
+            "cash": 268.27,
+            "orders": 14,
+            "cash_pct": 4.7,
+            "orders_pct": 18.9,
+            "delta": -14.2,
+            "avg": 19.16,
+            "top_wallet_pct": 50,
+            "odds": 111
+          },
+          {
+            "name": "Packers",
+            "cash": 5443.07,
+            "orders": 60,
+            "cash_pct": 95.3,
+            "orders_pct": 81.1,
+            "delta": 14.2,
+            "avg": 90.72,
+            "top_wallet_pct": 58,
+            "odds": -111
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Packers vs. Bears: O/U 50.5",
+        "condition_id": "0x01d5a714c921c80d5513fe48eafb78236a000000000000000000000000000000",
+        "volume": 2724.28,
+        "trades": 18,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 598.98,
+            "orders": 5,
+            "cash_pct": 22.0,
+            "orders_pct": 27.8,
+            "delta": -5.8,
+            "avg": 119.8,
+            "top_wallet_pct": 100,
+            "odds": 141
+          },
+          {
+            "name": "Under",
+            "cash": 2125.3,
+            "orders": 13,
+            "cash_pct": 78.0,
+            "orders_pct": 72.2,
+            "delta": 5.8,
+            "avg": 163.48,
+            "top_wallet_pct": 48,
+            "odds": -141
+          }
+        ]
+      }
+    ],
+    "Packers vs. Bears - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Caleb Williams: Passing Touchdowns O/U 0.5",
+        "condition_id": "0x01d7e7896c42b835886ae921512072e0c8000000000000000000000000000000",
+        "volume": 503.72,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 251.86,
+            "orders": 1,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 251.86,
+            "top_wallet_pct": 100,
+            "odds": 125
+          },
+          {
+            "name": "Under",
+            "cash": 251.86,
+            "orders": 1,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 251.86,
+            "top_wallet_pct": 100,
+            "odds": -125
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -139,6 +267,14 @@
     "Texans vs. Eagles - Player Props": {
       "start": "2026-12-25T01:15:00+00:00",
       "slug": "nfl-hou-phi-2026-12-25-player-props"
+    },
+    "Packers vs. Bears": {
+      "start": "2026-12-25T18:00:00+00:00",
+      "slug": "nfl-gb-chi-2026-12-25"
+    },
+    "Packers vs. Bears - Player Props": {
+      "start": "2026-12-25T18:00:00+00:00",
+      "slug": "nfl-gb-chi-2026-12-25-player-props"
     }
   }
 }
