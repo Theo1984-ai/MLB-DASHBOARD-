@@ -219,6 +219,15 @@
         "book_line": 12.5,
         "book_over": -102,
         "book_under": -125
+      },
+      {
+        "t": "2026-12-23T09:30:32.106258-05:00",
+        "pin_line": 11.5,
+        "pin_over": -125,
+        "pin_under": -106,
+        "book_line": 12.5,
+        "book_over": 100,
+        "book_under": -128
       }
     ],
     "result": null,
@@ -389,6 +398,15 @@
         "book_line": 7.5,
         "book_over": 107,
         "book_under": -142
+      },
+      {
+        "t": "2026-12-23T09:30:32.106258-05:00",
+        "pin_line": 6.5,
+        "pin_over": -138,
+        "pin_under": 104,
+        "book_line": 7.5,
+        "book_over": 107,
+        "book_under": -142
       }
     ],
     "result": null,
@@ -541,6 +559,15 @@
         "book_line": 14.5,
         "book_over": -120,
         "book_under": -107
+      },
+      {
+        "t": "2026-12-23T09:30:32.106258-05:00",
+        "pin_line": 14.5,
+        "pin_over": -106,
+        "pin_under": -125,
+        "book_line": 14.5,
+        "book_over": -120,
+        "book_under": -107
       }
     ],
     "result": null,
@@ -612,6 +639,15 @@
         "book_line": 16.5,
         "book_over": -122,
         "book_under": -108
+      },
+      {
+        "t": "2026-12-23T09:30:32.106258-05:00",
+        "pin_line": 15.5,
+        "pin_over": -131,
+        "pin_under": -101,
+        "book_line": 16.5,
+        "book_over": -120,
+        "book_under": -110
       }
     ],
     "result": null,
@@ -632,5 +668,70 @@
     },
     "tier": "A",
     "tier_why": []
+  },
+  "2026-12-23|CFB|team total|Stanford Cardinal @ Oregon State Beavers|Stanford Cardinal|team total|OVER": {
+    "sport": "CFB",
+    "kind": "team total",
+    "game": "Stanford Cardinal @ Oregon State Beavers",
+    "who": "Stanford Cardinal",
+    "market": "team total",
+    "bet": "OVER",
+    "commence_time": "2026-12-24T00:30:00Z",
+    "first_seen": {
+      "t": "2026-12-23T09:30:32.106258-05:00",
+      "line": 31.5,
+      "price": -110,
+      "book": "draftkings",
+      "pin_line": 33.5,
+      "pin_over": 101,
+      "pin_under": -118,
+      "edge": 0.0309,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-23T09:30:32.106258-05:00",
+      "line": 31.5,
+      "price": -110,
+      "book": "draftkings",
+      "pin_line": 33.5,
+      "pin_over": 101,
+      "pin_under": -118,
+      "edge": 0.0309,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-23T09:30:32.106258-05:00",
+        "pin_line": 33.5,
+        "pin_over": 101,
+        "pin_under": -118,
+        "book_line": 31.5,
+        "book_over": -110,
+        "book_under": -120
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Stanford Cardinal",
+      "opp": "Oregon State Beavers",
+      "scope": "team",
+      "shift": 0.06,
+      "tag": "neutral",
+      "win_prob": 0.479,
+      "fav": "Oregon State Beavers",
+      "fav_win_prob": 0.521,
+      "fav_spread": -1.0,
+      "blowout": false,
+      "total": 65.0,
+      "total_over": -105,
+      "total_under": -113
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle"
+    ]
   }
 }
