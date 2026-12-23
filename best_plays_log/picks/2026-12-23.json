@@ -201,6 +201,15 @@
         "book_line": 11.5,
         "book_over": -127,
         "book_under": -101
+      },
+      {
+        "t": "2026-12-23T08:30:26.152513-05:00",
+        "pin_line": 11.5,
+        "pin_over": -125,
+        "pin_under": -106,
+        "book_line": 11.5,
+        "book_over": -127,
+        "book_under": 100
       }
     ],
     "result": null,
@@ -353,6 +362,15 @@
         "book_line": 7.5,
         "book_over": 109,
         "book_under": -143
+      },
+      {
+        "t": "2026-12-23T08:30:26.152513-05:00",
+        "pin_line": 6.5,
+        "pin_over": -138,
+        "pin_under": 104,
+        "book_line": 7.5,
+        "book_over": 108,
+        "book_under": -142
       }
     ],
     "result": null,
@@ -487,6 +505,15 @@
         "book_line": 14.5,
         "book_over": -115,
         "book_under": -111
+      },
+      {
+        "t": "2026-12-23T08:30:26.152513-05:00",
+        "pin_line": 14.5,
+        "pin_over": -106,
+        "pin_under": -125,
+        "book_line": 14.5,
+        "book_over": -115,
+        "book_under": -111
       }
     ],
     "result": null,
@@ -504,6 +531,68 @@
       "total": 217.5,
       "total_over": 101,
       "total_under": -116
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-23|NBA|prop|Charlotte Hornets @ Orlando Magic|Naz Reid|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Charlotte Hornets @ Orlando Magic",
+    "who": "Naz Reid",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-24T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-23T08:30:26.152513-05:00",
+      "line": 16.5,
+      "price": -108,
+      "book": "fanduel",
+      "pin_line": 15.5,
+      "pin_over": -131,
+      "pin_under": -101,
+      "edge": 0.013,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-23T08:30:26.152513-05:00",
+      "line": 16.5,
+      "price": -108,
+      "book": "fanduel",
+      "pin_line": 15.5,
+      "pin_over": -131,
+      "pin_under": -101,
+      "edge": 0.013,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-23T08:30:26.152513-05:00",
+        "pin_line": 15.5,
+        "pin_over": -131,
+        "pin_under": -101,
+        "book_line": 16.5,
+        "book_over": -122,
+        "book_under": -108
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Charlotte Hornets",
+      "opp": "Orlando Magic",
+      "scope": "team",
+      "shift": 0.06,
+      "tag": "neutral",
+      "win_prob": 0.415,
+      "fav": "Orlando Magic",
+      "fav_win_prob": 0.585,
+      "fav_spread": -3.0,
+      "blowout": false,
+      "total": 207.5,
+      "total_over": -110,
+      "total_under": -105
     },
     "tier": "A",
     "tier_why": []
