@@ -1,45 +1,144 @@
 {
-  "captured_at": "2026-12-22T00:01:46.859786-05:00",
+  "captured_at": "2026-12-22T20:31:51.836513-05:00",
   "sport": "NFL",
   "games": {
-    "Patriots vs. Chiefs - Player Props": [
+    "Texans vs. Eagles": [
+      {
+        "kind": "Moneyline",
+        "question": "Texans vs. Eagles",
+        "condition_id": "0x01c2975dab243391bcf5e7672deb18948d000000000000000000000000000000",
+        "volume": 4681.31,
+        "trades": 142,
+        "sides": [
+          {
+            "name": "Texans",
+            "cash": 4038.95,
+            "orders": 74,
+            "cash_pct": 86.3,
+            "orders_pct": 52.1,
+            "delta": 34.2,
+            "avg": 54.58,
+            "top_wallet_pct": 46,
+            "odds": -308
+          },
+          {
+            "name": "Eagles",
+            "cash": 642.36,
+            "orders": 68,
+            "cash_pct": 13.7,
+            "orders_pct": 47.9,
+            "delta": -34.2,
+            "avg": 9.45,
+            "top_wallet_pct": 60,
+            "odds": 308
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Texans (-7.5)",
+        "condition_id": "0x01134f85c4906a394dce5169cd485e2995000000000000000000000000000000",
+        "volume": 17168.52,
+        "trades": 68,
+        "sides": [
+          {
+            "name": "Texans",
+            "cash": 11652.38,
+            "orders": 26,
+            "cash_pct": 67.9,
+            "orders_pct": 38.2,
+            "delta": 29.6,
+            "avg": 448.17,
+            "top_wallet_pct": 91,
+            "odds": 115
+          },
+          {
+            "name": "Eagles",
+            "cash": 5516.14,
+            "orders": 42,
+            "cash_pct": 32.1,
+            "orders_pct": 61.8,
+            "delta": -29.6,
+            "avg": 131.34,
+            "top_wallet_pct": 51,
+            "odds": -115
+          }
+        ]
+      },
       {
         "kind": "Total",
-        "question": "Hunter Henry: Receiving Yards O/U 19.5",
-        "condition_id": "0x01c02eb8ca42aea7c7c09c84b12db323a4000000000000000000000000000000",
-        "volume": 605.75,
-        "trades": 10,
+        "question": "Texans vs. Eagles: O/U 36.5",
+        "condition_id": "0x0162b9c477029bbccb929f702fa792ba36000000000000000000000000000000",
+        "volume": 6293.64,
+        "trades": 90,
         "sides": [
           {
             "name": "Over",
-            "cash": 465.14,
-            "orders": 8,
-            "cash_pct": 76.8,
-            "orders_pct": 80.0,
-            "delta": -3.2,
-            "avg": 58.14,
-            "top_wallet_pct": 54,
-            "odds": null
+            "cash": 3672.62,
+            "orders": 29,
+            "cash_pct": 58.4,
+            "orders_pct": 32.2,
+            "delta": 26.1,
+            "avg": 126.64,
+            "top_wallet_pct": 61,
+            "odds": 102
           },
           {
             "name": "Under",
-            "cash": 140.61,
-            "orders": 2,
-            "cash_pct": 23.2,
-            "orders_pct": 20.0,
-            "delta": 3.2,
-            "avg": 70.3,
+            "cash": 2621.02,
+            "orders": 61,
+            "cash_pct": 41.6,
+            "orders_pct": 67.8,
+            "delta": -26.1,
+            "avg": 42.97,
+            "top_wallet_pct": 75,
+            "odds": -102
+          }
+        ]
+      }
+    ],
+    "Texans vs. Eagles - Player Props": [
+      {
+        "kind": "Total",
+        "question": "Tank Dell: Receiving Yards O/U 29.5",
+        "condition_id": "0x012996124388c7fd80f0071c84c6c2bdc9000000000000000000000000000000",
+        "volume": 9.7,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 9.7,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 9.7,
             "top_wallet_pct": 100,
-            "odds": null
+            "odds": 264
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -264
           }
         ]
       }
     ]
   },
   "meta": {
-    "Patriots vs. Chiefs - Player Props": {
-      "start": "2026-12-22T01:15:00+00:00",
-      "slug": "nfl-ne-kc-2026-12-22-player-props"
+    "Texans vs. Eagles": {
+      "start": "2026-12-25T01:15:00+00:00",
+      "slug": "nfl-hou-phi-2026-12-25"
+    },
+    "Texans vs. Eagles - Player Props": {
+      "start": "2026-12-25T01:15:00+00:00",
+      "slug": "nfl-hou-phi-2026-12-25-player-props"
     }
   }
 }
