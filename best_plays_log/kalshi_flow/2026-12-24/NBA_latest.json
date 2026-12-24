@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-24T02:01:29.137035-05:00",
+  "captured_at": "2026-12-24T02:31:51.070301-05:00",
   "sport": "NBA",
   "games": {
     "San Antonio vs New York": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 43988.6,
-        "trades": 1286,
+        "volume": 44863.34,
+        "trades": 1337,
         "sides": [
           {
             "name": "San Antonio",
             "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
-            "cash": 31427.55,
-            "orders": 835,
-            "cash_pct": 71.4,
-            "orders_pct": 64.9,
-            "delta": 6.5,
-            "avg": 37.64,
+            "cash": 32142.92,
+            "orders": 872,
+            "cash_pct": 71.6,
+            "orders_pct": 65.2,
+            "delta": 6.4,
+            "avg": 36.86,
             "top_wallet_pct": null,
             "odds": -186
           },
           {
             "name": "New York",
             "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
-            "cash": 12561.05,
-            "orders": 451,
-            "cash_pct": 28.6,
-            "orders_pct": 35.1,
-            "delta": -6.5,
-            "avg": 27.85,
+            "cash": 12720.42,
+            "orders": 465,
+            "cash_pct": 28.4,
+            "orders_pct": 34.8,
+            "delta": -6.4,
+            "avg": 27.36,
             "top_wallet_pct": null,
-            "odds": 178
+            "odds": 186
+          }
+        ]
+      }
+    ],
+    "Miami vs Boston": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 18929.13,
+        "trades": 713,
+        "sides": [
+          {
+            "name": "Miami",
+            "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
+            "cash": 12473.24,
+            "orders": 423,
+            "cash_pct": 65.9,
+            "orders_pct": 59.3,
+            "delta": 6.6,
+            "avg": 29.49,
+            "top_wallet_pct": null,
+            "odds": 194
+          },
+          {
+            "name": "Boston",
+            "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+            "cash": 6455.89,
+            "orders": 290,
+            "cash_pct": 34.1,
+            "orders_pct": 40.7,
+            "delta": -6.6,
+            "avg": 22.26,
+            "top_wallet_pct": null,
+            "odds": -203
           }
         ]
       }
@@ -42,6 +77,10 @@
     "San Antonio vs New York": {
       "start": "2026-12-25T17:00:00+00:00",
       "slug": "KXNBAGAME-26DEC25SASNYK"
+    },
+    "Miami vs Boston": {
+      "start": "2026-12-25T19:30:00+00:00",
+      "slug": "KXNBAGAME-26DEC25MIABOS"
     }
   }
 }
