@@ -140,10 +140,17 @@
     ],
     "Dallas Mavericks": [
       {
+        "name": "Tarik Biberovic",
+        "status": "Out",
+        "pos": "F",
+        "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+        "return": "2026-12-26"
+      },
+      {
         "name": "Naji Marshall",
         "status": "Out",
         "pos": "F",
-        "note": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+        "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
         "return": "2026-12-26"
       },
       {
@@ -152,13 +159,6 @@
         "pos": "F",
         "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
         "return": "2026-12-26"
-      },
-      {
-        "name": "Tarik Biberovic",
-        "status": "Out",
-        "pos": "F",
-        "note": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-        "return": "2026-12-23"
       },
       {
         "name": "Jett Howard",
@@ -230,13 +230,6 @@
         "return": "2026-12-25"
       },
       {
-        "name": "Draymond Green",
-        "status": "Out",
-        "pos": "F",
-        "note": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-        "return": "2026-12-23"
-      },
-      {
         "name": "Moses Moody",
         "status": "Out",
         "pos": "G",
@@ -256,20 +249,6 @@
         "pos": "C",
         "note": "Porzingis announced on his social media that he's stepping away from basketball.",
         "return": "2027-01-02"
-      },
-      {
-        "name": "Charles Bassey",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
-        "return": "2026-12-23"
-      },
-      {
-        "name": "Stephen Curry",
-        "status": "Day-To-Day",
-        "pos": "G",
-        "note": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
-        "return": "2026-12-23"
       }
     ],
     "Houston Rockets": [
@@ -903,7 +882,7 @@
     {
       "id": "401910175",
       "start": "2026-12-24T00:30Z",
-      "status": "End of Period",
+      "status": "Final",
       "starters": {
         "Portland Trail Blazers": [
           "Toumani Camara",
@@ -927,7 +906,7 @@
     {
       "id": "401910176",
       "start": "2026-12-24T00:30Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "San Antonio Spurs": [
           "Julian Champagnie",
@@ -975,7 +954,7 @@
     {
       "id": "401910178",
       "start": "2026-12-24T00:30Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "Utah Jazz": [
           "Lauri Markkanen",
@@ -999,7 +978,7 @@
     {
       "id": "401910179",
       "start": "2026-12-24T00:30Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "Houston Rockets": [
           "Kevin Durant",
@@ -1071,7 +1050,7 @@
     {
       "id": "401910182",
       "start": "2026-12-24T01:00Z",
-      "status": "In Progress",
+      "status": "Final",
       "starters": {
         "Oklahoma City Thunder": [
           "Isaiah Hartenstein",
@@ -1119,8 +1098,23 @@
     {
       "id": "401910184",
       "start": "2026-12-24T03:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Denver Nuggets": [
+          "Cameron Johnson",
+          "Rui Hachimura",
+          "Nikola Jokic",
+          "Jamal Murray",
+          "Christian Braun"
+        ],
+        "Los Angeles Lakers": [
+          "Jake LaRavia",
+          "Walker Kessler",
+          "Matisse Thybulle",
+          "Luka Doncic",
+          "Austin Reaves"
+        ]
+      },
       "probables": {},
       "home": "Los Angeles Lakers",
       "away": "Denver Nuggets"
@@ -1128,8 +1122,23 @@
     {
       "id": "401910185",
       "start": "2026-12-24T03:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "Dallas Mavericks": [
+          "Caleb Martin",
+          "Daniel Gafford",
+          "Morez Johnson Jr.",
+          "Cooper Flagg",
+          "Zaccharie Risacher"
+        ],
+        "Sacramento Kings": [
+          "Domantas Sabonis",
+          "De'Andre Hunter",
+          "Precious Achiuwa",
+          "Zach LaVine",
+          "Darius Acuff Jr."
+        ]
+      },
       "probables": {},
       "home": "Sacramento Kings",
       "away": "Dallas Mavericks"
@@ -1145,5 +1154,5 @@
     }
   ],
   "date": "2026-12-23",
-  "fetched": "2026-12-23T22:00:42.283314-05:00"
+  "fetched": "2026-12-23T22:30:58.471022-05:00"
 }
