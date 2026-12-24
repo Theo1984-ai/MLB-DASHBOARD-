@@ -20,7 +20,7 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2026-12-24T00:30:29.937805-05:00",
+      "t": "2026-12-24T01:00:37.464330-05:00",
       "line": 35.5,
       "price": -113,
       "book": "betrivers",
@@ -43,6 +43,15 @@
       },
       {
         "t": "2026-12-24T00:30:29.937805-05:00",
+        "pin_line": 38.5,
+        "pin_over": -112,
+        "pin_under": -114,
+        "book_line": 35.5,
+        "book_over": -113,
+        "book_under": -118
+      },
+      {
+        "t": "2026-12-24T01:00:37.464330-05:00",
         "pin_line": 38.5,
         "pin_over": -112,
         "pin_under": -114,
@@ -94,14 +103,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-24T00:30:29.937805-05:00",
+      "t": "2026-12-24T01:00:37.464330-05:00",
       "line": 27.5,
-      "price": -111,
-      "book": "draftkings",
+      "price": -115,
+      "book": "betonlineag",
       "pin_line": 25.5,
       "pin_over": -112,
       "pin_under": -114,
-      "edge": 0.0209,
+      "edge": 0.012,
       "stale": 4,
       "n_books": 5
     },
@@ -123,6 +132,15 @@
         "book_line": 27.5,
         "book_over": -114,
         "book_under": -111
+      },
+      {
+        "t": "2026-12-24T01:00:37.464330-05:00",
+        "pin_line": 25.5,
+        "pin_over": -112,
+        "pin_under": -114,
+        "book_line": 27.5,
+        "book_over": -109,
+        "book_under": -115
       }
     ],
     "result": null,
@@ -168,7 +186,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-24T00:30:29.937805-05:00",
+      "t": "2026-12-24T01:00:37.464330-05:00",
       "line": 30.5,
       "price": -113,
       "book": "fanduel",
@@ -191,6 +209,15 @@
       },
       {
         "t": "2026-12-24T00:30:29.937805-05:00",
+        "pin_line": 28.5,
+        "pin_over": -113,
+        "pin_under": -113,
+        "book_line": 30.5,
+        "book_over": -113,
+        "book_under": -113
+      },
+      {
+        "t": "2026-12-24T01:00:37.464330-05:00",
         "pin_line": 28.5,
         "pin_over": -113,
         "pin_under": -113,
@@ -220,6 +247,71 @@
       "big gap to Pinnacle (often news)",
       "every book is off Pinnacle",
       "football yardage prop"
+    ]
+  },
+  "2026-12-24|NFL|team total|Houston Texans @ Philadelphia Eagles|Houston Texans|team total|OVER": {
+    "sport": "NFL",
+    "kind": "team total",
+    "game": "Houston Texans @ Philadelphia Eagles",
+    "who": "Houston Texans",
+    "market": "team total",
+    "bet": "OVER",
+    "commence_time": "2026-12-25T01:15:00Z",
+    "first_seen": {
+      "t": "2026-12-24T01:00:37.464330-05:00",
+      "line": 20.5,
+      "price": -125,
+      "book": "fanatics",
+      "pin_line": 22.5,
+      "pin_over": 107,
+      "pin_under": -125,
+      "edge": 0.0155,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-24T01:00:37.464330-05:00",
+      "line": 20.5,
+      "price": -125,
+      "book": "fanatics",
+      "pin_line": 22.5,
+      "pin_over": 107,
+      "pin_under": -125,
+      "edge": 0.0155,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-24T01:00:37.464330-05:00",
+        "pin_line": 22.5,
+        "pin_over": 107,
+        "pin_under": -125,
+        "book_line": 20.5,
+        "book_over": -125,
+        "book_under": -105
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Houston Texans",
+      "opp": "Philadelphia Eagles",
+      "scope": "team",
+      "shift": 0.0,
+      "tag": "neutral",
+      "win_prob": 0.743,
+      "fav": "Houston Texans",
+      "fav_win_prob": 0.743,
+      "fav_spread": -7.5,
+      "blowout": false,
+      "total": 36.0,
+      "total_over": 100,
+      "total_under": -115
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "Pinnacle's price leans against this side"
     ]
   }
 }
