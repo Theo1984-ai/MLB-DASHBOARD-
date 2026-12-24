@@ -5276,6 +5276,15 @@
         "book_line": 17.5,
         "book_over": -124,
         "book_under": -109
+      },
+      {
+        "t": "2026-12-23T21:30:29.448612-05:00",
+        "pin_line": 18.5,
+        "pin_over": -115,
+        "pin_under": -115,
+        "book_line": 17.5,
+        "book_over": -120,
+        "book_under": -113
       }
     ],
     "result": null,
@@ -6150,16 +6159,16 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-23T21:00:35.742142-05:00",
+      "t": "2026-12-23T21:30:29.448612-05:00",
       "line": 15.5,
-      "price": -114,
+      "price": -113,
       "book": "draftkings",
       "pin_line": 14.5,
       "pin_over": -120,
       "pin_under": -110,
-      "edge": 0.0222,
+      "edge": 0.0244,
       "stale": 3,
-      "n_books": 5
+      "n_books": 6
     },
     "checks": [
       {
@@ -6179,6 +6188,15 @@
         "book_line": 15.5,
         "book_over": -112,
         "book_under": -114
+      },
+      {
+        "t": "2026-12-23T21:30:29.448612-05:00",
+        "pin_line": 14.5,
+        "pin_over": -120,
+        "pin_under": -110,
+        "book_line": 15.5,
+        "book_over": -112,
+        "book_under": -113
       }
     ],
     "result": null,
@@ -6199,5 +6217,70 @@
     },
     "tier": "A",
     "tier_why": []
+  },
+  "2026-12-23|NBA|prop|Denver Nuggets @ Los Angeles Lakers|Jamal Murray|assists|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Denver Nuggets @ Los Angeles Lakers",
+    "who": "Jamal Murray",
+    "market": "assists",
+    "bet": "UNDER",
+    "commence_time": "2026-12-24T03:10:00Z",
+    "first_seen": {
+      "t": "2026-12-23T21:30:29.448612-05:00",
+      "line": 6.5,
+      "price": -126,
+      "book": "draftkings",
+      "pin_line": 5.5,
+      "pin_over": -165,
+      "pin_under": 124,
+      "edge": 0.0203,
+      "stale": 6,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-23T21:30:29.448612-05:00",
+      "line": 6.5,
+      "price": -126,
+      "book": "draftkings",
+      "pin_line": 5.5,
+      "pin_over": -165,
+      "pin_under": 124,
+      "edge": 0.0203,
+      "stale": 6,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-23T21:30:29.448612-05:00",
+        "pin_line": 5.5,
+        "pin_over": -165,
+        "pin_under": 124,
+        "book_line": 6.5,
+        "book_over": -105,
+        "book_under": -126
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Denver Nuggets",
+      "opp": "Los Angeles Lakers",
+      "scope": "team",
+      "shift": 0.61,
+      "tag": "conflicts",
+      "win_prob": 0.421,
+      "fav": "Los Angeles Lakers",
+      "fav_win_prob": 0.579,
+      "fav_spread": -3.5,
+      "blowout": false,
+      "total": 233.0,
+      "total_over": -103,
+      "total_under": -109
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
+    ]
   }
 }
