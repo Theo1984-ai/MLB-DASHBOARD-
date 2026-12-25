@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-25T01:31:57.988223-05:00",
+  "captured_at": "2026-12-25T02:02:00.638665-05:00",
   "sport": "CFB",
   "games": {
     "Virginia vs Northwestern": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 42190.14,
-        "trades": 1098,
+        "volume": 42460.69,
+        "trades": 1110,
         "sides": [
           {
             "name": "Northwestern",
             "ticker": "KXNCAAFGAME-26DEC26UVANW-NW",
-            "cash": 17311.65,
-            "orders": 561,
-            "cash_pct": 41.0,
-            "orders_pct": 51.1,
+            "cash": 17352.64,
+            "orders": 566,
+            "cash_pct": 40.9,
+            "orders_pct": 51.0,
             "delta": -10.1,
-            "avg": 30.86,
+            "avg": 30.66,
             "top_wallet_pct": null,
             "odds": -122
           },
           {
             "name": "Virginia",
             "ticker": "KXNCAAFGAME-26DEC26UVANW-UVA",
-            "cash": 24878.49,
-            "orders": 537,
-            "cash_pct": 59.0,
-            "orders_pct": 48.9,
+            "cash": 25108.05,
+            "orders": 544,
+            "cash_pct": 59.1,
+            "orders_pct": 49.0,
             "delta": 10.1,
-            "avg": 46.33,
+            "avg": 46.15,
             "top_wallet_pct": null,
             "odds": 117
+          }
+        ]
+      }
+    ],
+    "James Madison vs Pittsburgh": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 23042.6,
+        "trades": 955,
+        "sides": [
+          {
+            "name": "Pittsburgh",
+            "ticker": "KXNCAAFGAME-26DEC26JMUPITT-PITT",
+            "cash": 3680.18,
+            "orders": 394,
+            "cash_pct": 16.0,
+            "orders_pct": 41.3,
+            "delta": -25.3,
+            "avg": 9.34,
+            "top_wallet_pct": null,
+            "odds": 203
+          },
+          {
+            "name": "James Madison",
+            "ticker": "KXNCAAFGAME-26DEC26JMUPITT-JMU",
+            "cash": 19362.42,
+            "orders": 561,
+            "cash_pct": 84.0,
+            "orders_pct": 58.7,
+            "delta": 25.3,
+            "avg": 34.51,
+            "top_wallet_pct": null,
+            "odds": -203
           }
         ]
       }
@@ -42,6 +77,10 @@
     "Virginia vs Northwestern": {
       "start": "2026-12-26T17:00:00+00:00",
       "slug": "KXNCAAFGAME-26DEC26UVANW"
+    },
+    "James Madison vs Pittsburgh": {
+      "start": "2026-12-26T19:00:00+00:00",
+      "slug": "KXNCAAFGAME-26DEC26JMUPITT"
     }
   }
 }
