@@ -34,7 +34,7 @@
       "adj_home": -0.06
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "San Antonio Spurs",
       "win_prob": 0.67,
       "win_conf": "Medium",
@@ -62,20 +62,20 @@
       "adj_home": -0.12,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): San Antonio Spurs team total flagged Over and New York Knicks Under, which points to San Antonio Spurs, the same as the model.",
-        "Pinnacle team totals imply San Antonio Spurs 109.2, New York Knicks 103.6.",
+        "Pinnacle team totals imply San Antonio Spurs 109.3, New York Knicks 103.6.",
         "San Antonio Spurs: 1 Over / 0 Under prop plays (+0.06 to its score).",
         "New York Knicks: 0 Over / 1 Under prop plays (-0.12 to its score).",
-        "San Antonio Spurs's expected score moved -0.6 since the day's first snapshot.",
-        "New York Knicks's expected score moved -1.4 since the day's first snapshot.",
+        "San Antonio Spurs's expected score moved -0.5 since the day's first snapshot.",
+        "New York Knicks's expected score moved -1.3 since the day's first snapshot.",
         "Pinnacle moneyline gives New York Knicks 35% to win.",
         "Spread: San Antonio Spurs -5.5.",
         "Pinnacle's game total is 213.5 (49% Over after removing the vig).",
         "Props lean adds -0.06 to the total, so we expect 212.9.",
         "Over/Under: Under 213.5 (51% chance, Low confidence). Too close to the market line to call with confidence.",
-        "Team-total value: New York Knicks UNDER 104.5 @ FanDuel -108 (edge +1.3%)."
+        "Team-total value: New York Knicks UNDER 104.5 @ FanDuel -108 (edge +1.1%)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -175,6 +175,17 @@
         "ou_pick": "Under",
         "ou_ref": 213.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "San Antonio Spurs",
+        "win_prob": 0.67,
+        "pred_away": 109.4,
+        "pred_home": 103.5,
+        "pred_total": 212.9,
+        "ou_pick": "Under",
+        "ou_ref": 213.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -214,7 +225,7 @@
       "adj_home": -0.19
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Boston Celtics",
       "win_prob": 0.671,
       "win_conf": "Medium",
@@ -226,33 +237,33 @@
       "pred_away": 110.7,
       "pred_home": 116.2,
       "pred_margin": 5.5,
-      "pred_total": 226.9,
+      "pred_total": 226.8,
       "pin_total": 226.5,
       "soft_total": null,
       "ou_ref": 226.5,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.4,
+      "ou_gap": 0.3,
       "ou_conf": "Low",
-      "ou_prob": 0.509,
+      "ou_prob": 0.507,
       "pin_favorite": "Boston Celtics",
       "pin_win_prob": 0.695,
       "market_win_prob_home": 0.666,
-      "adj_away": 0.38,
-      "adj_home": -0.27,
+      "adj_away": 0.33,
+      "adj_home": -0.31,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): both team totals flagged Under, but the model has Over.",
         "Pinnacle team totals imply Miami Heat 110.4, Boston Celtics 116.6.",
-        "Miami Heat: 5 Over / 2 Under prop plays (+0.38 to its score).",
-        "Boston Celtics: 4 Over / 6 Under prop plays (-0.27 to its score).",
+        "Miami Heat: 5 Over / 2 Under prop plays (+0.33 to its score).",
+        "Boston Celtics: 4 Over / 6 Under prop plays (-0.31 to its score).",
         "Pinnacle moneyline gives Boston Celtics 67% to win.",
         "Spread: Boston Celtics -6.0.",
         "Pinnacle's game total is 226.5 (51% Over after removing the vig).",
-        "Props lean adds +0.10 to the total, so we expect 226.9.",
+        "Props lean adds +0.02 to the total, so we expect 226.8.",
         "Over/Under: Over 226.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -352,6 +363,17 @@
         "ou_pick": "Over",
         "ou_ref": 226.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Boston Celtics",
+        "win_prob": 0.671,
+        "pred_away": 110.7,
+        "pred_home": 116.2,
+        "pred_total": 226.8,
+        "ou_pick": "Over",
+        "ou_ref": 226.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -391,45 +413,45 @@
       "adj_home": 0.75
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Los Angeles Lakers",
-      "win_prob": 0.511,
+      "win_prob": 0.505,
       "win_conf": "Low",
       "alert_pick": null,
       "model_winner": "Los Angeles Lakers",
       "alert_ou": "Over",
       "model_ou_pick": "Over",
       "alert_applied": false,
-      "pred_away": 109.7,
-      "pred_home": 110.7,
-      "pred_margin": 1.0,
-      "pred_total": 220.5,
+      "pred_away": 109.9,
+      "pred_home": 110.5,
+      "pred_margin": 0.6,
+      "pred_total": 220.4,
       "pin_total": 220.0,
       "soft_total": null,
       "ou_ref": 220.0,
       "ou_ref_kind": "Pinnacle game total",
       "ou_pick": "Over",
-      "ou_gap": 0.5,
+      "ou_gap": 0.4,
       "ou_conf": "Low",
-      "ou_prob": 0.511,
+      "ou_prob": 0.508,
       "pin_favorite": "Los Angeles Lakers",
-      "pin_win_prob": 0.515,
+      "pin_win_prob": 0.5,
       "market_win_prob_home": 0.489,
-      "adj_away": 0.12,
+      "adj_away": 0.02,
       "adj_home": 0.67,
       "reasons": [
         "Line alert (info only, not used for NBA picks yet): both team totals flagged Over, the same as the model.",
-        "Pinnacle team totals imply Philadelphia 76ers 110.1, Los Angeles Lakers 110.6.",
-        "Philadelphia 76ers: 2 Over / 2 Under prop plays (+0.12 to its score).",
+        "Pinnacle team totals imply Philadelphia 76ers 110.1, Los Angeles Lakers 110.1.",
+        "Philadelphia 76ers: 2 Over / 3 Under prop plays (+0.02 to its score).",
         "Los Angeles Lakers: 6 Over / 1 Under prop plays (+0.67 to its score).",
         "Pinnacle moneyline gives Los Angeles Lakers 49% to win.",
         "Spread: Philadelphia 76ers -1.0.",
         "Pinnacle's game total is 220.0 (49% Over after removing the vig).",
-        "Props lean adds +0.79 to the total, so we expect 220.5.",
+        "Props lean adds +0.69 to the total, so we expect 220.4.",
         "Over/Under: Over 220.0 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -529,6 +551,17 @@
         "ou_pick": "Over",
         "ou_ref": 220.0,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Los Angeles Lakers",
+        "win_prob": 0.505,
+        "pred_away": 109.9,
+        "pred_home": 110.5,
+        "pred_total": 220.4,
+        "ou_pick": "Over",
+        "ou_ref": 220.0,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -568,7 +601,7 @@
       "adj_home": -0.06
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Minnesota Timberwolves",
       "win_prob": 0.654,
       "win_conf": "Medium",
@@ -606,7 +639,7 @@
         "Over/Under: Under 223.5 (51% chance, Low confidence)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -706,6 +739,17 @@
         "ou_pick": "Under",
         "ou_ref": 223.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Minnesota Timberwolves",
+        "win_prob": 0.654,
+        "pred_away": 109.1,
+        "pred_home": 114.1,
+        "pred_total": 223.2,
+        "ou_pick": "Under",
+        "ou_ref": 223.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -745,7 +789,7 @@
       "adj_home": 0.19
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Denver Nuggets",
       "win_prob": 0.629,
       "win_conf": "Medium",
@@ -784,7 +828,7 @@
         "Team-total value: Golden State Warriors OVER 114.5 @ DraftKings -110 (edge +1.5%)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -884,6 +928,17 @@
         "ou_pick": "Over",
         "ou_ref": 233.5,
         "ou_conf": "Low"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Denver Nuggets",
+        "win_prob": 0.629,
+        "pred_away": 119.0,
+        "pred_home": 115.3,
+        "pred_total": 234.4,
+        "ou_pick": "Over",
+        "ou_ref": 233.5,
+        "ou_conf": "Low"
       }
     ],
     "result": null
@@ -923,18 +978,18 @@
       "adj_home": 0.03
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Chicago Bears",
-      "win_prob": 0.639,
+      "win_prob": 0.637,
       "win_conf": "Medium",
       "alert_pick": "Chicago Bears",
       "model_winner": "Chicago Bears",
       "alert_ou": null,
       "model_ou_pick": "Under",
       "alert_applied": false,
-      "pred_away": 20.9,
-      "pred_home": 25.7,
-      "pred_margin": 4.8,
+      "pred_away": 21.0,
+      "pred_home": 25.6,
+      "pred_margin": 4.7,
       "pred_total": 46.6,
       "pin_total": 48.5,
       "soft_total": null,
@@ -943,26 +998,26 @@
       "ou_pick": "Under",
       "ou_gap": 1.9,
       "ou_conf": "Medium",
-      "ou_prob": 0.555,
+      "ou_prob": 0.556,
       "pin_favorite": "Chicago Bears",
       "pin_win_prob": 0.626,
       "market_win_prob_home": 0.634,
-      "adj_away": -1.0,
-      "adj_home": -0.36,
+      "adj_away": -0.96,
+      "adj_home": -0.44,
       "reasons": [
         "Line alert (info only, not used for NFL picks yet): Chicago Bears team total flagged Over and Green Bay Packers Under, which points to Chicago Bears, the same as the model.",
         "Pinnacle team totals imply Green Bay Packers 22.3, Chicago Bears 26.4.",
-        "Green Bay Packers: 4 Over / 8 Under prop plays (-1.00 to its score).",
-        "Chicago Bears: 5 Over / 7 Under prop plays (-0.36 to its score).",
+        "Green Bay Packers: 4 Over / 8 Under prop plays (-0.96 to its score).",
+        "Chicago Bears: 5 Over / 7 Under prop plays (-0.44 to its score).",
         "Pinnacle moneyline gives Chicago Bears 63% to win.",
         "Spread: Chicago Bears -3.5.",
         "Pinnacle's game total is 48.5 (49% Over after removing the vig).",
-        "Props lean adds -1.36 to the total, so we expect 46.6.",
-        "Over/Under: Under 48.5 (55% chance, Medium confidence).",
-        "Team-total value: Chicago Bears OVER 24.5 @ DraftKings -125 (edge +4.6%)."
+        "Props lean adds -1.40 to the total, so we expect 46.6.",
+        "Over/Under: Under 48.5 (56% chance, Medium confidence).",
+        "Team-total value: Chicago Bears OVER 24.5 @ DraftKings -130 (edge +3.7%)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -1062,6 +1117,17 @@
         "ou_pick": "Under",
         "ou_ref": 48.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Chicago Bears",
+        "win_prob": 0.637,
+        "pred_away": 21.0,
+        "pred_home": 25.6,
+        "pred_total": 46.6,
+        "ou_pick": "Under",
+        "ou_ref": 48.5,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -1101,7 +1167,7 @@
       "adj_home": -1.01
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Buffalo Bills",
       "win_prob": 0.633,
       "win_conf": "Medium",
@@ -1140,7 +1206,7 @@
         "Team-total value: Denver Broncos UNDER 25.5 @ Caesars -122 (edge +2.5%)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -1240,6 +1306,17 @@
         "ou_pick": "Under",
         "ou_ref": 52.5,
         "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
+        "winner": "Buffalo Bills",
+        "win_prob": 0.633,
+        "pred_away": 28.2,
+        "pred_home": 23.1,
+        "pred_total": 51.3,
+        "ou_pick": "Under",
+        "ou_ref": 52.5,
+        "ou_conf": "Medium"
       }
     ],
     "result": null
@@ -1279,7 +1356,7 @@
       "adj_home": 0.18
     },
     "last": {
-      "t": "2026-12-25T04:00:46.491075-05:00",
+      "t": "2026-12-25T04:30:30.700155-05:00",
       "winner": "Seattle Seahawks",
       "win_prob": 0.628,
       "win_conf": "Medium",
@@ -1318,7 +1395,7 @@
         "Team-total value: Seattle Seahawks OVER 20.5 @ Fanatics -125 (edge +1.2%)."
       ]
     },
-    "n_updates": 9,
+    "n_updates": 10,
     "history": [
       {
         "t": "2026-12-25T00:00:34.245763-05:00",
@@ -1410,6 +1487,17 @@
       },
       {
         "t": "2026-12-25T04:00:46.491075-05:00",
+        "winner": "Seattle Seahawks",
+        "win_prob": 0.628,
+        "pred_away": 18.1,
+        "pred_home": 22.1,
+        "pred_total": 40.2,
+        "ou_pick": "Over",
+        "ou_ref": 39.0,
+        "ou_conf": "Medium"
+      },
+      {
+        "t": "2026-12-25T04:30:30.700155-05:00",
         "winner": "Seattle Seahawks",
         "win_prob": 0.628,
         "pred_away": 18.1,
