@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-27T13:32:00.951124-05:00",
+  "captured_at": "2026-12-27T14:02:19.288236-05:00",
   "sport": "CFB",
   "games": {
     "Army vs. Virginia Tech": [
@@ -50,7 +50,7 @@
             "delta": 0.0,
             "avg": 220.32,
             "top_wallet_pct": 100,
-            "odds": -117
+            "odds": -120
           },
           {
             "name": "Virginia Tech",
@@ -61,7 +61,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 117
+            "odds": 120
           }
         ]
       },
@@ -102,30 +102,30 @@
         "kind": "Moneyline",
         "question": "Duke vs. Arizona",
         "condition_id": "0x01f2b486955bc36580f9920c29c54f9082000000000000000000000000000000",
-        "volume": 2223.57,
-        "trades": 26,
+        "volume": 3357.42,
+        "trades": 39,
         "sides": [
           {
             "name": "Duke",
             "cash": 1848.67,
             "orders": 14,
-            "cash_pct": 83.1,
-            "orders_pct": 53.8,
-            "delta": 29.3,
+            "cash_pct": 55.1,
+            "orders_pct": 35.9,
+            "delta": 19.2,
             "avg": 132.05,
             "top_wallet_pct": 81,
-            "odds": 239
+            "odds": 264
           },
           {
             "name": "Arizona",
-            "cash": 374.9,
-            "orders": 12,
-            "cash_pct": 16.9,
-            "orders_pct": 46.2,
-            "delta": -29.3,
-            "avg": 31.24,
-            "top_wallet_pct": 26,
-            "odds": -239
+            "cash": 1508.75,
+            "orders": 25,
+            "cash_pct": 44.9,
+            "orders_pct": 64.1,
+            "delta": -19.2,
+            "avg": 60.35,
+            "top_wallet_pct": 67,
+            "odds": -264
           }
         ]
       },
@@ -133,30 +133,30 @@
         "kind": "Spread",
         "question": "Spread: Arizona (-5.5)",
         "condition_id": "0x01d51de5af131e476afb32567f87949c64000000000000000000000000000000",
-        "volume": 8012.06,
-        "trades": 21,
+        "volume": 8075.78,
+        "trades": 23,
         "sides": [
           {
             "name": "Arizona",
-            "cash": 3557.88,
-            "orders": 14,
-            "cash_pct": 44.4,
-            "orders_pct": 66.7,
-            "delta": -22.3,
-            "avg": 254.13,
-            "top_wallet_pct": 74,
-            "odds": -127
+            "cash": 3621.6,
+            "orders": 16,
+            "cash_pct": 44.8,
+            "orders_pct": 69.6,
+            "delta": -24.7,
+            "avg": 226.35,
+            "top_wallet_pct": 73,
+            "odds": -147
           },
           {
             "name": "Duke",
             "cash": 4454.18,
             "orders": 7,
-            "cash_pct": 55.6,
-            "orders_pct": 33.3,
-            "delta": 22.3,
+            "cash_pct": 55.2,
+            "orders_pct": 30.4,
+            "delta": 24.7,
             "avg": 636.31,
             "top_wallet_pct": 100,
-            "odds": 127
+            "odds": 147
           }
         ]
       },
@@ -176,7 +176,7 @@
             "delta": 6.5,
             "avg": 57.63,
             "top_wallet_pct": 89,
-            "odds": -100
+            "odds": 106
           },
           {
             "name": "Under",
@@ -187,7 +187,102 @@
             "delta": -6.5,
             "avg": 35.06,
             "top_wallet_pct": 68,
-            "odds": -100
+            "odds": -106
+          }
+        ]
+      }
+    ],
+    "East Carolina vs. South Carolina": [
+      {
+        "kind": "Moneyline",
+        "question": "East Carolina vs. South Carolina",
+        "condition_id": "0x015268b5b3f3a2120170506f01b7101136000000000000000000000000000000",
+        "volume": 864.73,
+        "trades": 7,
+        "sides": [
+          {
+            "name": "East Carolina",
+            "cash": 32.0,
+            "orders": 1,
+            "cash_pct": 3.7,
+            "orders_pct": 14.3,
+            "delta": -10.6,
+            "avg": 32.0,
+            "top_wallet_pct": 100,
+            "odds": 545
+          },
+          {
+            "name": "South Carolina",
+            "cash": 832.73,
+            "orders": 6,
+            "cash_pct": 96.3,
+            "orders_pct": 85.7,
+            "delta": 10.6,
+            "avg": 138.79,
+            "top_wallet_pct": 59,
+            "odds": -545
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: South Carolina (-12.5)",
+        "condition_id": "0x01d956276567f58d2076ceadfd5f4102dd000000000000000000000000000000",
+        "volume": 233.05,
+        "trades": 9,
+        "sides": [
+          {
+            "name": "South Carolina",
+            "cash": 233.05,
+            "orders": 9,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 25.89,
+            "top_wallet_pct": 100,
+            "odds": -127
+          },
+          {
+            "name": "East Carolina",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 127
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "East Carolina vs. South Carolina: O/U 39.5",
+        "condition_id": "0x01cda8f4236de6082c669b446a038861de000000000000000000000000000000",
+        "volume": 1105.89,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 561.54,
+            "orders": 1,
+            "cash_pct": 50.8,
+            "orders_pct": 50.0,
+            "delta": 0.8,
+            "avg": 561.54,
+            "top_wallet_pct": 100,
+            "odds": -245
+          },
+          {
+            "name": "Under",
+            "cash": 544.35,
+            "orders": 1,
+            "cash_pct": 49.2,
+            "orders_pct": 50.0,
+            "delta": -0.8,
+            "avg": 544.35,
+            "top_wallet_pct": 100,
+            "odds": 245
           }
         ]
       }
@@ -201,6 +296,10 @@
     "Duke vs. Arizona": {
       "start": "2026-12-28T22:00:00+00:00",
       "slug": "cfb-duke-arz-2026-12-28"
+    },
+    "East Carolina vs. South Carolina": {
+      "start": "2026-12-29T19:00:00+00:00",
+      "slug": "cfb-ecar-sc-2026-12-29"
     }
   }
 }
