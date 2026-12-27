@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-27T02:32:42.850111-05:00",
+  "captured_at": "2026-12-27T08:02:08.100852-05:00",
   "sport": "CFB",
   "games": {
     "Army vs Virginia Tech": [
@@ -7,32 +7,67 @@
         "kind": "Moneyline",
         "question": "Winner",
         "condition_id": null,
-        "volume": 31654.86,
-        "trades": 1833,
+        "volume": 32522.78,
+        "trades": 1870,
         "sides": [
           {
             "name": "Virginia Tech",
             "ticker": "KXNCAAFGAME-26DEC28ARMYVT-VT",
-            "cash": 11777.41,
-            "orders": 689,
-            "cash_pct": 37.2,
-            "orders_pct": 37.6,
+            "cash": 12142.72,
+            "orders": 706,
+            "cash_pct": 37.3,
+            "orders_pct": 37.8,
             "delta": -0.4,
-            "avg": 17.09,
+            "avg": 17.2,
             "top_wallet_pct": null,
             "odds": -104
           },
           {
             "name": "Army",
             "ticker": "KXNCAAFGAME-26DEC28ARMYVT-ARMY",
-            "cash": 19877.45,
-            "orders": 1144,
-            "cash_pct": 62.8,
-            "orders_pct": 62.4,
+            "cash": 20380.06,
+            "orders": 1164,
+            "cash_pct": 62.7,
+            "orders_pct": 62.2,
             "delta": 0.4,
-            "avg": 17.38,
+            "avg": 17.51,
             "top_wallet_pct": null,
             "odds": -100
+          }
+        ]
+      }
+    ],
+    "Duke vs Arizona": [
+      {
+        "kind": "Moneyline",
+        "question": "Winner",
+        "condition_id": null,
+        "volume": 24943.15,
+        "trades": 1260,
+        "sides": [
+          {
+            "name": "Arizona",
+            "ticker": "KXNCAAFGAME-26DEC28DUKEARIZ-ARIZ",
+            "cash": 21110.65,
+            "orders": 871,
+            "cash_pct": 84.6,
+            "orders_pct": 69.1,
+            "delta": 15.5,
+            "avg": 24.24,
+            "top_wallet_pct": null,
+            "odds": -245
+          },
+          {
+            "name": "Duke",
+            "ticker": "KXNCAAFGAME-26DEC28DUKEARIZ-DUKE",
+            "cash": 3832.5,
+            "orders": 389,
+            "cash_pct": 15.4,
+            "orders_pct": 30.9,
+            "delta": -15.5,
+            "avg": 9.85,
+            "top_wallet_pct": null,
+            "odds": 233
           }
         ]
       }
@@ -42,6 +77,10 @@
     "Army vs Virginia Tech": {
       "start": "2026-12-28T19:00:00+00:00",
       "slug": "KXNCAAFGAME-26DEC28ARMYVT"
+    },
+    "Duke vs Arizona": {
+      "start": "2026-12-28T22:00:00+00:00",
+      "slug": "KXNCAAFGAME-26DEC28DUKEARIZ"
     }
   }
 }
