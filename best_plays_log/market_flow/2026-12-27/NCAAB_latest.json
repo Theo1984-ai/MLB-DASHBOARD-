@@ -1,40 +1,7 @@
 {
-  "captured_at": "2026-12-27T19:32:48.891152-05:00",
+  "captured_at": "2026-12-27T20:02:31.770584-05:00",
   "sport": "NCAAB",
   "games": {
-    "McDaniel Green Terror vs. George Mason Patriots": [
-      {
-        "kind": "Moneyline",
-        "question": "McDaniel Green Terror vs. George Mason Patriots",
-        "condition_id": "0x01130f46356b5b42cd5b51247b288c3b9f000000000000000000000000000000",
-        "volume": 61.95,
-        "trades": 3,
-        "sides": [
-          {
-            "name": "McDaniel Green Terror",
-            "cash": 0.0,
-            "orders": 0,
-            "cash_pct": 0.0,
-            "orders_pct": 0.0,
-            "delta": 0.0,
-            "avg": 0.0,
-            "top_wallet_pct": null,
-            "odds": 199900
-          },
-          {
-            "name": "George Mason Patriots",
-            "cash": 61.95,
-            "orders": 3,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 20.65,
-            "top_wallet_pct": 88,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
     "Cairn Highlanders vs. Drexel Dragons": [
       {
         "kind": "Moneyline",
@@ -514,7 +481,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -100
+            "odds": -102
           },
           {
             "name": "Under",
@@ -525,7 +492,7 @@
             "delta": 0.0,
             "avg": 2.6,
             "top_wallet_pct": 100,
-            "odds": -100
+            "odds": 102
           }
         ]
       }
@@ -580,7 +547,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 1567
+            "odds": 1718
           },
           {
             "name": "Mississippi State Bulldogs",
@@ -591,7 +558,38 @@
             "delta": 0.0,
             "avg": 6.59,
             "top_wallet_pct": 48,
-            "odds": -1567
+            "odds": -1718
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Mississippi State Bulldogs (-20.5)",
+        "condition_id": "0x01d389af830485286f9b310f49c1d9674d000000000000000000000000000000",
+        "volume": 99.23,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Mississippi State Bulldogs",
+            "cash": 99.23,
+            "orders": 4,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 24.81,
+            "top_wallet_pct": 100,
+            "odds": 135
+          },
+          {
+            "name": "Campbell Fighting Camels",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -135
           }
         ]
       }
@@ -628,13 +626,73 @@
           }
         ]
       }
+    ],
+    "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders": [
+      {
+        "kind": "Moneyline",
+        "question": "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders",
+        "condition_id": "0x011892f9136d3d44629f98b9cd7c60053d000000000000000000000000000000",
+        "volume": 2.0,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Mississippi Valley State Delta Devils",
+            "cash": 2.0,
+            "orders": 2,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 1.0,
+            "top_wallet_pct": 50,
+            "odds": 12400
+          },
+          {
+            "name": "Texas Tech Red Raiders",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -12400
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders: O/U 135.5",
+        "condition_id": "0x019018c0b6e2ca33da829606ea2bf388f2000000000000000000000000000000",
+        "volume": 172.4,
+        "trades": 12,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 108
+          },
+          {
+            "name": "Under",
+            "cash": 172.4,
+            "orders": 12,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 14.37,
+            "top_wallet_pct": 100,
+            "odds": -108
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "McDaniel Green Terror vs. George Mason Patriots": {
-      "start": "2026-12-27T21:00:00+00:00",
-      "slug": "cbb-mcdnl-gmsn-2026-12-27"
-    },
     "Cairn Highlanders vs. Drexel Dragons": {
       "start": "2026-12-28T17:00:00+00:00",
       "slug": "cbb-cair-drexel-2026-12-28"
@@ -706,6 +764,10 @@
     "Stetson Hatters vs. Central Arkansas Bears": {
       "start": "2026-12-29T00:30:00+00:00",
       "slug": "cbb-stetsn-cark-2026-12-28"
+    },
+    "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders": {
+      "start": "2026-12-29T00:30:00+00:00",
+      "slug": "cbb-msvlst-txtech-2026-12-28"
     }
   }
 }
