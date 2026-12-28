@@ -1,40 +1,7 @@
 {
-  "captured_at": "2026-12-27T19:02:21.975457-05:00",
+  "captured_at": "2026-12-27T19:32:48.891152-05:00",
   "sport": "NCAAB",
   "games": {
-    "Our Lady of the Lake Saints vs. Sam Houston Bearkats": [
-      {
-        "kind": "Moneyline",
-        "question": "Our Lady of the Lake Saints vs. Sam Houston Bearkats",
-        "condition_id": "0x01ddf0fae1e0c9abcda29730cc502942b2000000000000000000000000000000",
-        "volume": 113.38,
-        "trades": 5,
-        "sides": [
-          {
-            "name": "Our Lady of the Lake Saints",
-            "cash": 4.0,
-            "orders": 1,
-            "cash_pct": 3.5,
-            "orders_pct": 20.0,
-            "delta": -16.5,
-            "avg": 4.0,
-            "top_wallet_pct": 100,
-            "odds": 199900
-          },
-          {
-            "name": "Sam Houston Bearkats",
-            "cash": 109.38,
-            "orders": 4,
-            "cash_pct": 96.5,
-            "orders_pct": 80.0,
-            "delta": 16.5,
-            "avg": 27.35,
-            "top_wallet_pct": 55,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
     "McDaniel Green Terror vs. George Mason Patriots": [
       {
         "kind": "Moneyline",
@@ -547,7 +514,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -102
+            "odds": -100
           },
           {
             "name": "Under",
@@ -558,7 +525,7 @@
             "delta": 0.0,
             "avg": 2.6,
             "top_wallet_pct": 100,
-            "odds": 102
+            "odds": -100
           }
         ]
       }
@@ -628,13 +595,42 @@
           }
         ]
       }
+    ],
+    "Stetson Hatters vs. Central Arkansas Bears": [
+      {
+        "kind": "Moneyline",
+        "question": "Stetson Hatters vs. Central Arkansas Bears",
+        "condition_id": "0x01c664f8e0006261a5a13723c5cc5d6722000000000000000000000000000000",
+        "volume": 49.26,
+        "trades": 3,
+        "sides": [
+          {
+            "name": "Stetson Hatters",
+            "cash": 44.14,
+            "orders": 2,
+            "cash_pct": 89.6,
+            "orders_pct": 66.7,
+            "delta": 22.9,
+            "avg": 22.07,
+            "top_wallet_pct": 97,
+            "odds": 809
+          },
+          {
+            "name": "Central Arkansas Bears",
+            "cash": 5.12,
+            "orders": 1,
+            "cash_pct": 10.4,
+            "orders_pct": 33.3,
+            "delta": -22.9,
+            "avg": 5.12,
+            "top_wallet_pct": 100,
+            "odds": -809
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "Our Lady of the Lake Saints vs. Sam Houston Bearkats": {
-      "start": "2026-12-27T20:30:00+00:00",
-      "slug": "cbb-ollu-smho-2026-12-27"
-    },
     "McDaniel Green Terror vs. George Mason Patriots": {
       "start": "2026-12-27T21:00:00+00:00",
       "slug": "cbb-mcdnl-gmsn-2026-12-27"
@@ -706,6 +702,10 @@
     "Campbell Fighting Camels vs. Mississippi State Bulldogs": {
       "start": "2026-12-29T00:30:00+00:00",
       "slug": "cbb-camp-mspst-2026-12-28"
+    },
+    "Stetson Hatters vs. Central Arkansas Bears": {
+      "start": "2026-12-29T00:30:00+00:00",
+      "slug": "cbb-stetsn-cark-2026-12-28"
     }
   }
 }
