@@ -1,14 +1,109 @@
 {
-  "captured_at": "2026-12-27T19:32:32.100543-05:00",
+  "captured_at": "2026-12-27T20:02:14.880848-05:00",
   "sport": "NHL",
   "games": {
     "Colorado Avalanche vs. Anaheim Ducks": [
       {
+        "kind": "Moneyline",
+        "question": "Colorado Avalanche vs. Anaheim Ducks",
+        "condition_id": "0x01ae9e47cfde1b82722ca5b91a7c487120000000000000000000000000000000",
+        "volume": 179.24,
+        "trades": 7,
+        "sides": [
+          {
+            "name": "Colorado Avalanche",
+            "cash": 42.79,
+            "orders": 2,
+            "cash_pct": 23.9,
+            "orders_pct": 28.6,
+            "delta": -4.7,
+            "avg": 21.39,
+            "top_wallet_pct": 96,
+            "odds": -167
+          },
+          {
+            "name": "Anaheim Ducks",
+            "cash": 136.45,
+            "orders": 5,
+            "cash_pct": 76.1,
+            "orders_pct": 71.4,
+            "delta": 4.7,
+            "avg": 27.29,
+            "top_wallet_pct": 43,
+            "odds": 167
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Colorado Avalanche (-1.5)",
+        "condition_id": "0x01b24e0dcf9ab952282265152d7df7512a000000000000000000000000000000",
+        "volume": 971.62,
+        "trades": 3,
+        "sides": [
+          {
+            "name": "Colorado Avalanche",
+            "cash": 945.62,
+            "orders": 1,
+            "cash_pct": 97.3,
+            "orders_pct": 33.3,
+            "delta": 64.0,
+            "avg": 945.62,
+            "top_wallet_pct": 100,
+            "odds": 153
+          },
+          {
+            "name": "Anaheim Ducks",
+            "cash": 26.0,
+            "orders": 2,
+            "cash_pct": 2.7,
+            "orders_pct": 66.7,
+            "delta": -64.0,
+            "avg": 13.0,
+            "top_wallet_pct": 77,
+            "odds": -153
+          }
+        ]
+      },
+      {
         "kind": "Total",
         "question": "Colorado Avalanche vs. Anaheim Ducks: O/U 6.5",
         "condition_id": "0x011f4e90cb93bef84172b47302a003fb26000000000000000000000000000000",
-        "volume": 1.0,
-        "trades": 1,
+        "volume": 3416.57,
+        "trades": 9,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 3415.57,
+            "orders": 8,
+            "cash_pct": 100.0,
+            "orders_pct": 88.9,
+            "delta": 11.1,
+            "avg": 426.95,
+            "top_wallet_pct": 40,
+            "odds": -133
+          },
+          {
+            "name": "Under",
+            "cash": 1.0,
+            "orders": 1,
+            "cash_pct": 0.0,
+            "orders_pct": 11.1,
+            "delta": -11.1,
+            "avg": 1.0,
+            "top_wallet_pct": 100,
+            "odds": 133
+          }
+        ]
+      }
+    ],
+    "Tampa Bay Lightning vs. Carolina Hurricanes": [
+      {
+        "kind": "Total",
+        "question": "Tampa Bay Lightning vs. Carolina Hurricanes: O/U 8.5",
+        "condition_id": "0x014c5901fa50c378eb60e1b85c69fe9724000000000000000000000000000000",
+        "volume": 2.0,
+        "trades": 2,
         "sides": [
           {
             "name": "Over",
@@ -18,17 +113,52 @@
             "orders_pct": 0.0,
             "delta": 0.0,
             "avg": 0.0,
-            "top_wallet_pct": null
+            "top_wallet_pct": null,
+            "odds": 413
           },
           {
             "name": "Under",
-            "cash": 1.0,
-            "orders": 1,
+            "cash": 2.0,
+            "orders": 2,
             "cash_pct": 100.0,
             "orders_pct": 100.0,
             "delta": 0.0,
             "avg": 1.0,
-            "top_wallet_pct": 100
+            "top_wallet_pct": 100,
+            "odds": -413
+          }
+        ]
+      }
+    ],
+    "Los Angeles Kings vs. Vancouver Canucks": [
+      {
+        "kind": "Spread",
+        "question": "Spread: Vancouver Canucks (-1.5)",
+        "condition_id": "0x01dbebf1712ee027b7ba1d6cc5ac1007a7000000000000000000000000000000",
+        "volume": 154.76,
+        "trades": 4,
+        "sides": [
+          {
+            "name": "Vancouver Canucks",
+            "cash": 154.76,
+            "orders": 4,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 38.69,
+            "top_wallet_pct": 48,
+            "odds": 567
+          },
+          {
+            "name": "Los Angeles Kings",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -567
           }
         ]
       }
@@ -38,6 +168,14 @@
     "Colorado Avalanche vs. Anaheim Ducks": {
       "start": "2026-12-28T01:00:00+00:00",
       "slug": "nhl-col-ana-2026-12-27"
+    },
+    "Tampa Bay Lightning vs. Carolina Hurricanes": {
+      "start": "2026-12-29T00:00:00+00:00",
+      "slug": "nhl-tb-car-2026-12-28"
+    },
+    "Los Angeles Kings vs. Vancouver Canucks": {
+      "start": "2026-12-29T02:30:00+00:00",
+      "slug": "nhl-lak-van-2026-12-28"
     }
   }
 }
