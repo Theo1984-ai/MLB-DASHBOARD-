@@ -20,7 +20,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-28T03:00:36.896698-05:00",
+      "t": "2026-12-28T04:00:38.054870-05:00",
       "line": 25.5,
       "price": -120,
       "book": "betrivers",
@@ -88,6 +88,15 @@
       },
       {
         "t": "2026-12-28T03:00:36.896698-05:00",
+        "pin_line": 22.5,
+        "pin_over": -114,
+        "pin_under": -114,
+        "book_line": 25.5,
+        "book_over": -112,
+        "book_under": -120
+      },
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
         "pin_line": 22.5,
         "pin_over": -114,
         "pin_under": -114,
@@ -222,6 +231,15 @@
         "book_line": 13.5,
         "book_over": -114,
         "book_under": -110
+      },
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 12.5,
+        "pin_over": -116,
+        "pin_under": -114,
+        "book_line": 12.5,
+        "book_over": -115,
+        "book_under": -109
       }
     ],
     "result": null,
@@ -266,16 +284,16 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-28T03:30:37.185832-05:00",
+      "t": "2026-12-28T04:00:38.054870-05:00",
       "line": 37.5,
       "price": -115,
-      "book": "draftkings",
+      "book": "betrivers",
       "pin_line": 40.5,
       "pin_over": -114,
       "pin_under": -116,
       "edge": 0.0104,
-      "stale": 4,
-      "n_books": 4
+      "stale": 5,
+      "n_books": 5
     },
     "checks": [
       {
@@ -349,6 +367,15 @@
         "book_line": 37.5,
         "book_over": -115,
         "book_under": -109
+      },
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 40.5,
+        "pin_over": -114,
+        "pin_under": -116,
+        "book_line": 38.5,
+        "book_over": -109,
+        "book_under": -115
       }
     ],
     "result": null,
@@ -395,7 +422,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-28T03:30:37.185832-05:00",
+      "t": "2026-12-28T04:00:38.054870-05:00",
       "line": 17.5,
       "price": -140,
       "book": "draftkings",
@@ -433,6 +460,15 @@
         "book_line": 17.5,
         "book_over": -140,
         "book_under": 105
+      },
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 22.5,
+        "pin_over": 128,
+        "pin_under": -156,
+        "book_line": 17.5,
+        "book_over": -140,
+        "book_under": 105
       }
     ],
     "result": null,
@@ -456,6 +492,265 @@
       "big gap to Pinnacle (often news)",
       "every book is off Pinnacle",
       "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-28|NBA|prop|Golden State Warriors @ Phoenix Suns|Khaman Maluach|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Golden State Warriors @ Phoenix Suns",
+    "who": "Khaman Maluach",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2026-12-29T02:10:00Z",
+    "first_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 8.5,
+      "price": -102,
+      "book": "fanduel",
+      "pin_line": 7.5,
+      "pin_over": -134,
+      "pin_under": 101,
+      "edge": 0.0541,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 8.5,
+      "price": -102,
+      "book": "fanduel",
+      "pin_line": 7.5,
+      "pin_over": -134,
+      "pin_under": 101,
+      "edge": 0.0541,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 7.5,
+        "pin_over": -134,
+        "pin_under": 101,
+        "book_line": 8.5,
+        "book_over": -130,
+        "book_under": -102
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Phoenix Suns",
+      "opp": "Golden State Warriors",
+      "scope": "team",
+      "shift": null,
+      "tag": "n/a",
+      "win_prob": 0.761,
+      "fav": "Phoenix Suns",
+      "fav_win_prob": 0.761,
+      "fav_spread": -9.5,
+      "blowout": false,
+      "total": 218.5,
+      "total_over": -115,
+      "total_under": 100
+    },
+    "tier": "B",
+    "tier_why": [
+      "every book is off Pinnacle"
+    ]
+  },
+  "2026-12-28|NFL|prop|New York Giants @ Detroit Lions|Jared Goff|rush_yds|UNDER": {
+    "sport": "NFL",
+    "kind": "prop",
+    "game": "New York Giants @ Detroit Lions",
+    "who": "Jared Goff",
+    "market": "rush_yds",
+    "bet": "UNDER",
+    "commence_time": "2026-12-29T01:15:00Z",
+    "first_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 3.5,
+      "price": -115,
+      "book": "draftkings",
+      "pin_line": 2.5,
+      "pin_over": -127,
+      "pin_under": -104,
+      "edge": 0.0382,
+      "stale": 3,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 3.5,
+      "price": -115,
+      "book": "draftkings",
+      "pin_line": 2.5,
+      "pin_over": -127,
+      "pin_under": -104,
+      "edge": 0.0382,
+      "stale": 3,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 2.5,
+        "pin_over": -127,
+        "pin_under": -104,
+        "book_line": 3.5,
+        "book_over": -109,
+        "book_under": -115
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Detroit Lions",
+      "opp": "New York Giants",
+      "scope": "team",
+      "shift": 0.02,
+      "tag": "neutral",
+      "win_prob": 0.722,
+      "fav": "Detroit Lions",
+      "fav_win_prob": 0.722,
+      "fav_spread": -7.0,
+      "blowout": false,
+      "total": 50.0,
+      "total_over": -110,
+      "total_under": -104
+    },
+    "tier": "B",
+    "tier_why": [
+      "football yardage prop"
+    ]
+  },
+  "2026-12-28|CFB|team total|Army Black Knights @ Virginia Tech Hokies|Virginia Tech Hokies|team total|OVER": {
+    "sport": "CFB",
+    "kind": "team total",
+    "game": "Army Black Knights @ Virginia Tech Hokies",
+    "who": "Virginia Tech Hokies",
+    "market": "team total",
+    "bet": "OVER",
+    "commence_time": "2026-12-28T19:00:00Z",
+    "first_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 21.5,
+      "price": 121,
+      "book": "betonlineag",
+      "pin_line": 27.5,
+      "pin_over": 251,
+      "pin_under": -341,
+      "edge": 0.0301,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 21.5,
+      "price": 121,
+      "book": "betonlineag",
+      "pin_line": 27.5,
+      "pin_over": 251,
+      "pin_under": -341,
+      "edge": 0.0301,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 27.5,
+        "pin_over": 251,
+        "pin_under": -341,
+        "book_line": 21.5,
+        "book_over": 121,
+        "book_under": -155
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Virginia Tech Hokies",
+      "opp": "Army Black Knights",
+      "scope": "team",
+      "shift": 0.43,
+      "tag": "neutral",
+      "win_prob": 0.385,
+      "fav": "Army Black Knights",
+      "fav_win_prob": 0.615,
+      "fav_spread": -3.5,
+      "blowout": false,
+      "total": 44.0,
+      "total_over": -117,
+      "total_under": -104
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-28|NFL|team total|New York Giants @ Detroit Lions|New York Giants|team total|UNDER": {
+    "sport": "NFL",
+    "kind": "team total",
+    "game": "New York Giants @ Detroit Lions",
+    "who": "New York Giants",
+    "market": "team total",
+    "bet": "UNDER",
+    "commence_time": "2026-12-29T01:15:00Z",
+    "first_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 22.5,
+      "price": -130,
+      "book": "draftkings",
+      "pin_line": 20.5,
+      "pin_over": -122,
+      "pin_under": 104,
+      "edge": 0.0121,
+      "stale": 5,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-28T04:00:38.054870-05:00",
+      "line": 22.5,
+      "price": -130,
+      "book": "draftkings",
+      "pin_line": 20.5,
+      "pin_over": -122,
+      "pin_under": 104,
+      "edge": 0.0121,
+      "stale": 5,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-28T04:00:38.054870-05:00",
+        "pin_line": 20.5,
+        "pin_over": -122,
+        "pin_under": 104,
+        "book_line": 22.5,
+        "book_over": 100,
+        "book_under": -130
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "New York Giants",
+      "opp": "Detroit Lions",
+      "scope": "team",
+      "shift": -0.04,
+      "tag": "neutral",
+      "win_prob": 0.278,
+      "fav": "Detroit Lions",
+      "fav_win_prob": 0.722,
+      "fav_spread": -7.0,
+      "blowout": false,
+      "total": 50.0,
+      "total_over": -110,
+      "total_under": -104
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle"
     ]
   }
 }
