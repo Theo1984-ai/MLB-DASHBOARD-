@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-27T20:32:00.232205-05:00",
+  "captured_at": "2026-12-27T21:01:59.101397-05:00",
   "sport": "CFB",
   "games": {
     "Army vs. Virginia Tech": [
@@ -7,17 +7,17 @@
         "kind": "Moneyline",
         "question": "Army vs. Virginia Tech",
         "condition_id": "0x01eec590925bac04985a24dc3adda34cb8000000000000000000000000000000",
-        "volume": 9363.17,
-        "trades": 74,
+        "volume": 9385.13,
+        "trades": 76,
         "sides": [
           {
             "name": "Army",
-            "cash": 8787.01,
-            "orders": 60,
-            "cash_pct": 93.8,
-            "orders_pct": 81.1,
-            "delta": 12.8,
-            "avg": 146.45,
+            "cash": 8808.97,
+            "orders": 62,
+            "cash_pct": 93.9,
+            "orders_pct": 81.6,
+            "delta": 12.3,
+            "avg": 142.08,
             "top_wallet_pct": 59,
             "odds": -153
           },
@@ -25,9 +25,9 @@
             "name": "Virginia Tech",
             "cash": 576.16,
             "orders": 14,
-            "cash_pct": 6.2,
-            "orders_pct": 18.9,
-            "delta": -12.8,
+            "cash_pct": 6.1,
+            "orders_pct": 18.4,
+            "delta": -12.3,
             "avg": 41.15,
             "top_wallet_pct": 53,
             "odds": 153
@@ -102,28 +102,28 @@
         "kind": "Moneyline",
         "question": "Duke vs. Arizona",
         "condition_id": "0x01f2b486955bc36580f9920c29c54f9082000000000000000000000000000000",
-        "volume": 4516.65,
-        "trades": 50,
+        "volume": 4519.65,
+        "trades": 51,
         "sides": [
           {
             "name": "Duke",
             "cash": 1902.82,
             "orders": 18,
             "cash_pct": 42.1,
-            "orders_pct": 36.0,
-            "delta": 6.1,
+            "orders_pct": 35.3,
+            "delta": 6.8,
             "avg": 105.71,
             "top_wallet_pct": 79,
             "odds": 308
           },
           {
             "name": "Arizona",
-            "cash": 2613.83,
-            "orders": 32,
+            "cash": 2616.83,
+            "orders": 33,
             "cash_pct": 57.9,
-            "orders_pct": 64.0,
-            "delta": -6.1,
-            "avg": 81.68,
+            "orders_pct": 64.7,
+            "delta": -6.8,
+            "avg": 79.3,
             "top_wallet_pct": 38,
             "odds": -308
           }
@@ -381,6 +381,101 @@
           }
         ]
       }
+    ],
+    "Houston vs. Oregon": [
+      {
+        "kind": "Moneyline",
+        "question": "Houston vs. Oregon",
+        "condition_id": "0x01bd4e6746ff5892b5b994f695223bf020000000000000000000000000000000",
+        "volume": 142.79,
+        "trades": 10,
+        "sides": [
+          {
+            "name": "Houston",
+            "cash": 32.79,
+            "orders": 7,
+            "cash_pct": 23.0,
+            "orders_pct": 70.0,
+            "delta": -47.0,
+            "avg": 4.68,
+            "top_wallet_pct": 33,
+            "odds": 160
+          },
+          {
+            "name": "Oregon",
+            "cash": 110.0,
+            "orders": 3,
+            "cash_pct": 77.0,
+            "orders_pct": 30.0,
+            "delta": 47.0,
+            "avg": 36.67,
+            "top_wallet_pct": 91,
+            "odds": -160
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Oregon (-18.5)",
+        "condition_id": "0x01cc718c057119f7413ca41b3dfba31bfd000000000000000000000000000000",
+        "volume": 613.48,
+        "trades": 2,
+        "sides": [
+          {
+            "name": "Oregon",
+            "cash": 306.74,
+            "orders": 1,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 306.74,
+            "top_wallet_pct": 100,
+            "odds": 456
+          },
+          {
+            "name": "Houston",
+            "cash": 306.74,
+            "orders": 1,
+            "cash_pct": 50.0,
+            "orders_pct": 50.0,
+            "delta": 0.0,
+            "avg": 306.74,
+            "top_wallet_pct": 100,
+            "odds": -456
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Houston vs. Oregon: O/U 57.5",
+        "condition_id": "0x01c666e2e2334d46c383059857c5536228000000000000000000000000000000",
+        "volume": 715.93,
+        "trades": 12,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 676.09,
+            "orders": 10,
+            "cash_pct": 94.4,
+            "orders_pct": 83.3,
+            "delta": 11.1,
+            "avg": 67.61,
+            "top_wallet_pct": 61,
+            "odds": -141
+          },
+          {
+            "name": "Under",
+            "cash": 39.84,
+            "orders": 2,
+            "cash_pct": 5.6,
+            "orders_pct": 16.7,
+            "delta": -11.1,
+            "avg": 19.92,
+            "top_wallet_pct": 75,
+            "odds": 141
+          }
+        ]
+      }
     ]
   },
   "meta": {
@@ -399,6 +494,10 @@
     "Oklahoma State vs. Clemson": {
       "start": "2026-12-29T22:30:00+00:00",
       "slug": "cfb-okst-clmsn-2026-12-29"
+    },
+    "Houston vs. Oregon": {
+      "start": "2026-12-30T02:00:00+00:00",
+      "slug": "cfb-hou-ore-2026-12-29"
     }
   }
 }
