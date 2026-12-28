@@ -1,40 +1,7 @@
 {
-  "captured_at": "2026-12-27T18:32:50.244896-05:00",
+  "captured_at": "2026-12-27T19:02:21.975457-05:00",
   "sport": "NCAAB",
   "games": {
-    "Missouri Baptist Spartans vs. Saint Louis Billikens": [
-      {
-        "kind": "Moneyline",
-        "question": "Missouri Baptist Spartans vs. Saint Louis Billikens",
-        "condition_id": "0x0176817c05a0021bc9ad772a137b762ee3000000000000000000000000000000",
-        "volume": 15.85,
-        "trades": 2,
-        "sides": [
-          {
-            "name": "Missouri Baptist Spartans",
-            "cash": 1.0,
-            "orders": 1,
-            "cash_pct": 6.3,
-            "orders_pct": 50.0,
-            "delta": -43.7,
-            "avg": 1.0,
-            "top_wallet_pct": 100,
-            "odds": 199900
-          },
-          {
-            "name": "Saint Louis Billikens",
-            "cash": 14.85,
-            "orders": 1,
-            "cash_pct": 93.7,
-            "orders_pct": 50.0,
-            "delta": 43.7,
-            "avg": 14.85,
-            "top_wallet_pct": 100,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
     "Our Lady of the Lake Saints vs. Sam Houston Bearkats": [
       {
         "kind": "Moneyline",
@@ -563,6 +530,39 @@
         ]
       }
     ],
+    "Jackson State Tigers vs. Ole Miss Rebels": [
+      {
+        "kind": "Total",
+        "question": "Jackson State Tigers vs. Ole Miss Rebels: O/U 142.5",
+        "condition_id": "0x012083878c84c38dda27fb714bba223197000000000000000000000000000000",
+        "volume": 2.6,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -102
+          },
+          {
+            "name": "Under",
+            "cash": 2.6,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.6,
+            "top_wallet_pct": 100,
+            "odds": 102
+          }
+        ]
+      }
+    ],
     "Columbia International Rams vs. Presbyterian Blue Hose": [
       {
         "kind": "Moneyline",
@@ -595,13 +595,42 @@
           }
         ]
       }
+    ],
+    "Campbell Fighting Camels vs. Mississippi State Bulldogs": [
+      {
+        "kind": "Moneyline",
+        "question": "Campbell Fighting Camels vs. Mississippi State Bulldogs",
+        "condition_id": "0x0119cdfb8835fd8db8c198eb9a751e05dd000000000000000000000000000000",
+        "volume": 19.77,
+        "trades": 3,
+        "sides": [
+          {
+            "name": "Campbell Fighting Camels",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 1567
+          },
+          {
+            "name": "Mississippi State Bulldogs",
+            "cash": 19.77,
+            "orders": 3,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 6.59,
+            "top_wallet_pct": 48,
+            "odds": -1567
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "Missouri Baptist Spartans vs. Saint Louis Billikens": {
-      "start": "2026-12-27T20:00:00+00:00",
-      "slug": "cbb-mobapt-stlou-2026-12-27"
-    },
     "Our Lady of the Lake Saints vs. Sam Houston Bearkats": {
       "start": "2026-12-27T20:30:00+00:00",
       "slug": "cbb-ollu-smho-2026-12-27"
@@ -666,9 +695,17 @@
       "start": "2026-12-29T00:00:00+00:00",
       "slug": "cbb-pfeifr-hpnt-2026-12-28"
     },
+    "Jackson State Tigers vs. Ole Miss Rebels": {
+      "start": "2026-12-29T00:00:00+00:00",
+      "slug": "cbb-jackst-miss-2026-12-28"
+    },
     "Columbia International Rams vs. Presbyterian Blue Hose": {
       "start": "2026-12-29T00:00:00+00:00",
       "slug": "cbb-kenn-presb-2026-12-28"
+    },
+    "Campbell Fighting Camels vs. Mississippi State Bulldogs": {
+      "start": "2026-12-29T00:30:00+00:00",
+      "slug": "cbb-camp-mspst-2026-12-28"
     }
   }
 }
