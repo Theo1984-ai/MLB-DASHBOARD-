@@ -20,14 +20,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-29T01:00:36.568563-05:00",
+      "t": "2026-12-29T01:30:52.143133-05:00",
       "line": 24.5,
-      "price": 103,
+      "price": 107,
       "book": "williamhill_us",
       "pin_line": 26.5,
       "pin_over": 122,
       "pin_under": -143,
-      "edge": 0.0166,
+      "edge": 0.0262,
       "stale": 5,
       "n_books": 5
     },
@@ -58,6 +58,15 @@
         "book_line": 24.5,
         "book_over": 103,
         "book_under": -137
+      },
+      {
+        "t": "2026-12-29T01:30:52.143133-05:00",
+        "pin_line": 26.5,
+        "pin_over": 122,
+        "pin_under": -143,
+        "book_line": 24.5,
+        "book_over": 107,
+        "book_under": -143
       }
     ],
     "result": null,
@@ -82,5 +91,129 @@
       "every book is off Pinnacle",
       "Pinnacle's price leans against this side"
     ]
+  },
+  "2026-12-29|NBA|prop|Orlando Magic @ Charlotte Hornets|Brandon Miller|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Orlando Magic @ Charlotte Hornets",
+    "who": "Brandon Miller",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-30T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-29T01:30:52.143133-05:00",
+      "line": 20.5,
+      "price": -118,
+      "book": "draftkings",
+      "pin_line": 21.5,
+      "pin_over": -123,
+      "pin_under": -108,
+      "edge": 0.0234,
+      "stale": 3,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-29T01:30:52.143133-05:00",
+      "line": 20.5,
+      "price": -118,
+      "book": "draftkings",
+      "pin_line": 21.5,
+      "pin_over": -123,
+      "pin_under": -108,
+      "edge": 0.0234,
+      "stale": 3,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-29T01:30:52.143133-05:00",
+        "pin_line": 21.5,
+        "pin_over": -123,
+        "pin_under": -108,
+        "book_line": 20.5,
+        "book_over": -118,
+        "book_under": -108
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Charlotte Hornets",
+      "opp": "Orlando Magic",
+      "scope": "team",
+      "shift": 0.7,
+      "tag": "backed",
+      "win_prob": 0.51,
+      "fav": "Charlotte Hornets",
+      "fav_win_prob": 0.51,
+      "fav_spread": -1.0,
+      "blowout": false,
+      "total": 205.0,
+      "total_over": -104,
+      "total_under": -110
+    },
+    "tier": "A",
+    "tier_why": []
+  },
+  "2026-12-29|NBA|prop|Orlando Magic @ Charlotte Hornets|Grant Williams|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Orlando Magic @ Charlotte Hornets",
+    "who": "Grant Williams",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-30T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-29T01:30:52.143133-05:00",
+      "line": 6.5,
+      "price": -115,
+      "book": "fanatics",
+      "pin_line": 7.5,
+      "pin_over": 104,
+      "pin_under": -138,
+      "edge": 0.0174,
+      "stale": 3,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2026-12-29T01:30:52.143133-05:00",
+      "line": 6.5,
+      "price": -115,
+      "book": "fanatics",
+      "pin_line": 7.5,
+      "pin_over": 104,
+      "pin_under": -138,
+      "edge": 0.0174,
+      "stale": 3,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2026-12-29T01:30:52.143133-05:00",
+        "pin_line": 7.5,
+        "pin_over": 104,
+        "pin_under": -138,
+        "book_line": 6.5,
+        "book_over": -115,
+        "book_under": -115
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Charlotte Hornets",
+      "opp": "Orlando Magic",
+      "scope": "team",
+      "shift": 0.7,
+      "tag": "backed",
+      "win_prob": 0.51,
+      "fav": "Charlotte Hornets",
+      "fav_win_prob": 0.51,
+      "fav_spread": -1.0,
+      "blowout": false,
+      "total": 205.0,
+      "total_over": -104,
+      "total_under": -110
+    },
+    "tier": "A",
+    "tier_why": []
   }
 }
