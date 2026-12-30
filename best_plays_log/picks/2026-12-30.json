@@ -131,7 +131,7 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-30T03:00:51.373418-05:00",
+      "t": "2026-12-30T03:30:44.526158-05:00",
       "line": 13.5,
       "price": -121,
       "book": "draftkings",
@@ -178,6 +178,15 @@
         "book_line": 13.5,
         "book_over": -121,
         "book_under": -105
+      },
+      {
+        "t": "2026-12-30T03:30:44.526158-05:00",
+        "pin_line": 15.5,
+        "pin_over": 104,
+        "pin_under": -138,
+        "book_line": 13.5,
+        "book_over": -121,
+        "book_under": -105
       }
     ],
     "result": null,
@@ -199,6 +208,72 @@
     "tier": "B",
     "tier_why": [
       "big gap to Pinnacle (often news)"
+    ]
+  },
+  "2026-12-30|CFB|prop|Miami Hurricanes @ Utah Utes|Noah Bennee|reception_yds|OVER": {
+    "sport": "CFB",
+    "kind": "prop",
+    "game": "Miami Hurricanes @ Utah Utes",
+    "who": "Noah Bennee",
+    "market": "reception_yds",
+    "bet": "OVER",
+    "commence_time": "2026-12-31T00:30:00Z",
+    "first_seen": {
+      "t": "2026-12-30T03:30:44.526158-05:00",
+      "line": 22.5,
+      "price": -114,
+      "book": "fanduel",
+      "pin_line": 25.5,
+      "pin_over": -114,
+      "pin_under": -114,
+      "edge": 0.0344,
+      "stale": 3,
+      "n_books": 3
+    },
+    "last_seen": {
+      "t": "2026-12-30T03:30:44.526158-05:00",
+      "line": 22.5,
+      "price": -114,
+      "book": "fanduel",
+      "pin_line": 25.5,
+      "pin_over": -114,
+      "pin_under": -114,
+      "edge": 0.0344,
+      "stale": 3,
+      "n_books": 3
+    },
+    "checks": [
+      {
+        "t": "2026-12-30T03:30:44.526158-05:00",
+        "pin_line": 25.5,
+        "pin_over": -114,
+        "pin_under": -114,
+        "book_line": 22.5,
+        "book_over": -114,
+        "book_under": -114
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Utah Utes",
+      "opp": "Miami Hurricanes",
+      "scope": "team",
+      "shift": 0.03,
+      "tag": "neutral",
+      "win_prob": 0.495,
+      "fav": "Miami Hurricanes",
+      "fav_win_prob": 0.505,
+      "fav_spread": -1.0,
+      "blowout": false,
+      "total": 63.5,
+      "total_over": -106,
+      "total_under": -110
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle",
+      "football yardage prop"
     ]
   }
 }
