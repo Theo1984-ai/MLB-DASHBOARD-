@@ -3,7 +3,7 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 7,
+  "n_snapshots": 8,
   "snapshots": [
     {
       "captured_at": "2026-12-30T13:14:14.804988-05:00",
@@ -1063,6 +1063,140 @@
               "home": {
                 "line": 3.5,
                 "over_price": null,
+                "under_price": -128
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2026-12-30T17:44:56.018568-05:00",
+      "n_games": 4,
+      "games": [
+        {
+          "game": "Buffalo Sabres @ Florida Panthers",
+          "away_team": "Buffalo Sabres",
+          "home_team": "Florida Panthers",
+          "first_pitch": "2026-12-31T00:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -132,
+            "under_price": null
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": -118,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -132,
+                "under_price": null
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": -118,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Edmonton Oilers @ Boston Bruins",
+          "away_team": "Edmonton Oilers",
+          "home_team": "Boston Bruins",
+          "first_pitch": "2026-12-31T00:40:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -215,
+            "under_price": -146
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -154,
+            "under_price": -215
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -215,
+                "under_price": -146
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -154,
+                "under_price": -215
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Seattle Kraken @ Vancouver Canucks",
+          "away_team": "Seattle Kraken",
+          "home_team": "Vancouver Canucks",
+          "first_pitch": "2026-12-31T02:40:00Z",
+          "away": {
+            "line": 3.5,
+            "over_price": null,
+            "under_price": -142
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -205,
+            "under_price": -160
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 3.5,
+                "over_price": null,
+                "under_price": -142
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -205,
+                "under_price": -160
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Toronto Maple Leafs @ Los Angeles Kings",
+          "away_team": "Toronto Maple Leafs",
+          "home_team": "Los Angeles Kings",
+          "first_pitch": "2026-12-31T03:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -134,
+            "under_price": 106
+          },
+          "home": {
+            "line": 3.5,
+            "over_price": 100,
+            "under_price": -128
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -134,
+                "under_price": 106
+              },
+              "home": {
+                "line": 3.5,
+                "over_price": 100,
                 "under_price": -128
               }
             }
