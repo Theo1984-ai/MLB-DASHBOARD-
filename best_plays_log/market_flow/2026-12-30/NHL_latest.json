@@ -1,288 +1,98 @@
 {
-  "captured_at": "2026-12-30T00:02:42.322576-05:00",
+  "captured_at": "2026-12-30T00:31:35.981856-05:00",
   "sport": "NHL",
   "games": {
-    "New Jersey Devils vs. Utah": [
-      {
-        "kind": "Moneyline",
-        "question": "New Jersey Devils vs. Utah",
-        "condition_id": "0x0131002928b30b4081de5e2f77e8b6a05b000000000000000000000000000000",
-        "volume": 78225.35,
-        "trades": 399,
-        "sides": [
-          {
-            "name": "New Jersey Devils",
-            "cash": 31551.21,
-            "orders": 210,
-            "cash_pct": 40.3,
-            "orders_pct": 52.6,
-            "delta": -12.3,
-            "avg": 150.24,
-            "top_wallet_pct": 25,
-            "odds": 199900
-          },
-          {
-            "name": "Utah",
-            "cash": 46674.14,
-            "orders": 189,
-            "cash_pct": 59.7,
-            "orders_pct": 47.4,
-            "delta": 12.3,
-            "avg": 246.95,
-            "top_wallet_pct": 42,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Utah (-1.5)",
-        "condition_id": "0x01767421d9662f82ddd7659afa07a5b0ef000000000000000000000000000000",
-        "volume": 14961.78,
-        "trades": 31,
-        "sides": [
-          {
-            "name": "Utah",
-            "cash": 3141.21,
-            "orders": 11,
-            "cash_pct": 21.0,
-            "orders_pct": 35.5,
-            "delta": -14.5,
-            "avg": 285.56,
-            "top_wallet_pct": 97,
-            "odds": -199900
-          },
-          {
-            "name": "New Jersey Devils",
-            "cash": 11820.57,
-            "orders": 20,
-            "cash_pct": 79.0,
-            "orders_pct": 64.5,
-            "delta": 14.5,
-            "avg": 591.03,
-            "top_wallet_pct": 74,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "New Jersey Devils vs. Utah: O/U 6.5",
-        "condition_id": "0x01b020ca78d4fa126df1e3cc2f90e83245000000000000000000000000000000",
-        "volume": 8202.97,
-        "trades": 62,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 2041.38,
-            "orders": 17,
-            "cash_pct": 24.9,
-            "orders_pct": 27.4,
-            "delta": -2.5,
-            "avg": 120.08,
-            "top_wallet_pct": 25,
-            "odds": -199900
-          },
-          {
-            "name": "Under",
-            "cash": 6161.59,
-            "orders": 45,
-            "cash_pct": 75.1,
-            "orders_pct": 72.6,
-            "delta": 2.5,
-            "avg": 136.92,
-            "top_wallet_pct": 47,
-            "odds": 199900
-          }
-        ]
-      }
-    ],
-    "St. Louis Blues vs. Colorado Avalanche": [
-      {
-        "kind": "Moneyline",
-        "question": "St. Louis Blues vs. Colorado Avalanche",
-        "condition_id": "0x01269a3b19ca0be4bb86e7979fbee6c866000000000000000000000000000000",
-        "volume": 49685.34,
-        "trades": 552,
-        "sides": [
-          {
-            "name": "St. Louis Blues",
-            "cash": 17221.31,
-            "orders": 118,
-            "cash_pct": 34.7,
-            "orders_pct": 21.4,
-            "delta": 13.3,
-            "avg": 145.94,
-            "top_wallet_pct": 47,
-            "odds": 199900
-          },
-          {
-            "name": "Colorado Avalanche",
-            "cash": 32464.03,
-            "orders": 434,
-            "cash_pct": 65.3,
-            "orders_pct": 78.6,
-            "delta": -13.3,
-            "avg": 74.8,
-            "top_wallet_pct": 35,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: Colorado Avalanche (-1.5)",
-        "condition_id": "0x0179708940ad22fdf840c8f911a8e261af000000000000000000000000000000",
-        "volume": 42206.2,
-        "trades": 54,
-        "sides": [
-          {
-            "name": "Colorado Avalanche",
-            "cash": 41291.15,
-            "orders": 24,
-            "cash_pct": 97.8,
-            "orders_pct": 44.4,
-            "delta": 53.4,
-            "avg": 1720.46,
-            "top_wallet_pct": 99,
-            "odds": -199900
-          },
-          {
-            "name": "St. Louis Blues",
-            "cash": 915.05,
-            "orders": 30,
-            "cash_pct": 2.2,
-            "orders_pct": 55.6,
-            "delta": -53.4,
-            "avg": 30.5,
-            "top_wallet_pct": 40,
-            "odds": 199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "St. Louis Blues vs. Colorado Avalanche: O/U 5.5",
-        "condition_id": "0x01347b5d2dad4e6aa5c689a43b68df90f1000000000000000000000000000000",
-        "volume": 2733.4,
-        "trades": 29,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 517.44,
-            "orders": 10,
-            "cash_pct": 18.9,
-            "orders_pct": 34.5,
-            "delta": -15.6,
-            "avg": 51.74,
-            "top_wallet_pct": 48,
-            "odds": null
-          },
-          {
-            "name": "Under",
-            "cash": 2215.96,
-            "orders": 19,
-            "cash_pct": 81.1,
-            "orders_pct": 65.5,
-            "delta": 15.6,
-            "avg": 116.63,
-            "top_wallet_pct": 86,
-            "odds": null
-          }
-        ]
-      }
-    ],
     "Philadelphia Flyers vs. Seattle Kraken": [
       {
         "kind": "Moneyline",
         "question": "Philadelphia Flyers vs. Seattle Kraken",
         "condition_id": "0x012c249b235469f36652c4ecb2e572c80c000000000000000000000000000000",
-        "volume": 23206.61,
-        "trades": 280,
+        "volume": 33098.01,
+        "trades": 333,
         "sides": [
           {
             "name": "Philadelphia Flyers",
-            "cash": 9887.96,
-            "orders": 125,
-            "cash_pct": 42.6,
-            "orders_pct": 44.6,
-            "delta": -2.0,
-            "avg": 79.1,
+            "cash": 9996.65,
+            "orders": 154,
+            "cash_pct": 30.2,
+            "orders_pct": 46.2,
+            "delta": -16.0,
+            "avg": 64.91,
             "top_wallet_pct": 15,
-            "odds": 2799
+            "odds": 199900
           },
           {
             "name": "Seattle Kraken",
-            "cash": 13318.65,
-            "orders": 155,
-            "cash_pct": 57.4,
-            "orders_pct": 55.4,
-            "delta": 2.0,
-            "avg": 85.93,
-            "top_wallet_pct": 21,
-            "odds": -2799
+            "cash": 23101.36,
+            "orders": 179,
+            "cash_pct": 69.8,
+            "orders_pct": 53.8,
+            "delta": 16.0,
+            "avg": 129.06,
+            "top_wallet_pct": 19,
+            "odds": -199900
           }
         ]
       },
       {
         "kind": "Spread",
-        "question": "Spread: Philadelphia Flyers (-1.5)",
-        "condition_id": "0x016f8d850c257d93fe215976b44806b767000000000000000000000000000000",
-        "volume": 1204.18,
-        "trades": 24,
+        "question": "Spread: Seattle Kraken (-2.5)",
+        "condition_id": "0x01de962be7913e5dd986f1a3b5b6de6f05000000000000000000000000000000",
+        "volume": 12168.7,
+        "trades": 54,
         "sides": [
           {
-            "name": "Philadelphia Flyers",
-            "cash": 603.26,
-            "orders": 2,
-            "cash_pct": 50.1,
-            "orders_pct": 8.3,
-            "delta": 41.8,
-            "avg": 301.63,
-            "top_wallet_pct": 100,
-            "odds": 28471
+            "name": "Seattle Kraken",
+            "cash": 8201.27,
+            "orders": 19,
+            "cash_pct": 67.4,
+            "orders_pct": 35.2,
+            "delta": 32.2,
+            "avg": 431.65,
+            "top_wallet_pct": 97,
+            "odds": 199900
           },
           {
-            "name": "Seattle Kraken",
-            "cash": 600.92,
-            "orders": 22,
-            "cash_pct": 49.9,
-            "orders_pct": 91.7,
-            "delta": -41.8,
-            "avg": 27.31,
+            "name": "Philadelphia Flyers",
+            "cash": 3967.43,
+            "orders": 35,
+            "cash_pct": 32.6,
+            "orders_pct": 64.8,
+            "delta": -32.2,
+            "avg": 113.36,
             "top_wallet_pct": 50,
-            "odds": -28471
+            "odds": -199900
           }
         ]
       },
       {
         "kind": "Total",
-        "question": "Philadelphia Flyers vs. Seattle Kraken: O/U 6.5",
-        "condition_id": "0x01ec995c4efacfd9e29c1c4da0276c9afe000000000000000000000000000000",
-        "volume": 5753.23,
-        "trades": 45,
+        "question": "Philadelphia Flyers vs. Seattle Kraken: O/U 3.5",
+        "condition_id": "0x01e7cd99a6c4bf1f0b78702011b77254dc000000000000000000000000000000",
+        "volume": 7645.72,
+        "trades": 95,
         "sides": [
           {
             "name": "Over",
-            "cash": 1741.23,
-            "orders": 23,
-            "cash_pct": 30.3,
-            "orders_pct": 51.1,
-            "delta": -20.8,
-            "avg": 75.71,
-            "top_wallet_pct": 83,
-            "odds": 5028
+            "cash": 3523.59,
+            "orders": 29,
+            "cash_pct": 46.1,
+            "orders_pct": 30.5,
+            "delta": 15.6,
+            "avg": 121.5,
+            "top_wallet_pct": 37,
+            "odds": -199900
           },
           {
             "name": "Under",
-            "cash": 4012.0,
-            "orders": 22,
-            "cash_pct": 69.7,
-            "orders_pct": 48.9,
-            "delta": 20.8,
-            "avg": 182.36,
-            "top_wallet_pct": 51,
-            "odds": -5028
+            "cash": 4122.13,
+            "orders": 66,
+            "cash_pct": 53.9,
+            "orders_pct": 69.5,
+            "delta": -15.6,
+            "avg": 62.46,
+            "top_wallet_pct": 25,
+            "odds": 199900
           }
         ]
       }
@@ -292,30 +102,30 @@
         "kind": "Moneyline",
         "question": "Toronto Maple Leafs vs. Anaheim Ducks",
         "condition_id": "0x01d4bedbc32e819d719ac902abd7c4e92e000000000000000000000000000000",
-        "volume": 87568.84,
-        "trades": 396,
+        "volume": 93637.21,
+        "trades": 443,
         "sides": [
           {
             "name": "Toronto Maple Leafs",
-            "cash": 76363.49,
-            "orders": 250,
-            "cash_pct": 87.2,
-            "orders_pct": 63.1,
-            "delta": 24.1,
-            "avg": 305.45,
-            "top_wallet_pct": 40,
-            "odds": -852
+            "cash": 82344.13,
+            "orders": 279,
+            "cash_pct": 87.9,
+            "orders_pct": 63.0,
+            "delta": 25.0,
+            "avg": 295.14,
+            "top_wallet_pct": 37,
+            "odds": -4778
           },
           {
             "name": "Anaheim Ducks",
-            "cash": 11205.35,
-            "orders": 146,
-            "cash_pct": 12.8,
-            "orders_pct": 36.9,
-            "delta": -24.1,
-            "avg": 76.75,
+            "cash": 11293.08,
+            "orders": 164,
+            "cash_pct": 12.1,
+            "orders_pct": 37.0,
+            "delta": -25.0,
+            "avg": 68.86,
             "top_wallet_pct": 20,
-            "odds": 852
+            "odds": 4778
           }
         ]
       },
@@ -323,61 +133,61 @@
         "kind": "Spread",
         "question": "Spread: Toronto Maple Leafs (-1.5)",
         "condition_id": "0x017049f754e777390e65fdbbd593f4b3aa000000000000000000000000000000",
-        "volume": 2143.07,
-        "trades": 33,
+        "volume": 2323.44,
+        "trades": 37,
         "sides": [
           {
             "name": "Toronto Maple Leafs",
-            "cash": 910.29,
-            "orders": 21,
-            "cash_pct": 42.5,
-            "orders_pct": 63.6,
-            "delta": -21.2,
-            "avg": 43.35,
-            "top_wallet_pct": 84,
-            "odds": -208
+            "cash": 1084.21,
+            "orders": 24,
+            "cash_pct": 46.7,
+            "orders_pct": 64.9,
+            "delta": -18.2,
+            "avg": 45.18,
+            "top_wallet_pct": 71,
+            "odds": -488
           },
           {
             "name": "Anaheim Ducks",
-            "cash": 1232.78,
-            "orders": 12,
-            "cash_pct": 57.5,
-            "orders_pct": 36.4,
-            "delta": 21.2,
-            "avg": 102.73,
+            "cash": 1239.23,
+            "orders": 13,
+            "cash_pct": 53.3,
+            "orders_pct": 35.1,
+            "delta": 18.2,
+            "avg": 95.33,
             "top_wallet_pct": 29,
-            "odds": 208
+            "odds": 488
           }
         ]
       },
       {
         "kind": "Total",
-        "question": "Toronto Maple Leafs vs. Anaheim Ducks: O/U 5.5",
-        "condition_id": "0x015424003b06c8e12736f169e1c7d815e5000000000000000000000000000000",
-        "volume": 6897.54,
-        "trades": 34,
+        "question": "Toronto Maple Leafs vs. Anaheim Ducks: O/U 6.5",
+        "condition_id": "0x01e207cab3829da84f26f2e677d6147643000000000000000000000000000000",
+        "volume": 3700.11,
+        "trades": 69,
         "sides": [
           {
             "name": "Over",
-            "cash": 6734.96,
-            "orders": 17,
-            "cash_pct": 97.6,
-            "orders_pct": 50.0,
-            "delta": 47.6,
-            "avg": 396.17,
-            "top_wallet_pct": 76,
-            "odds": null
+            "cash": 1928.98,
+            "orders": 22,
+            "cash_pct": 52.1,
+            "orders_pct": 31.9,
+            "delta": 20.2,
+            "avg": 87.68,
+            "top_wallet_pct": 27,
+            "odds": -471
           },
           {
             "name": "Under",
-            "cash": 162.58,
-            "orders": 17,
-            "cash_pct": 2.4,
-            "orders_pct": 50.0,
-            "delta": -47.6,
-            "avg": 9.56,
-            "top_wallet_pct": 87,
-            "odds": null
+            "cash": 1771.13,
+            "orders": 47,
+            "cash_pct": 47.9,
+            "orders_pct": 68.1,
+            "delta": -20.2,
+            "avg": 37.68,
+            "top_wallet_pct": 45,
+            "odds": 471
           }
         ]
       }
@@ -387,27 +197,27 @@
         "kind": "Moneyline",
         "question": "Washington Capitals vs. New York Islanders",
         "condition_id": "0x0122abbd327d33af23a213b7d5c614792f000000000000000000000000000000",
-        "volume": 1848.14,
-        "trades": 18,
+        "volume": 1863.14,
+        "trades": 19,
         "sides": [
           {
             "name": "Washington Capitals",
-            "cash": 696.0,
-            "orders": 10,
-            "cash_pct": 37.7,
-            "orders_pct": 55.6,
-            "delta": -17.9,
-            "avg": 69.6,
-            "top_wallet_pct": 91,
+            "cash": 711.0,
+            "orders": 11,
+            "cash_pct": 38.2,
+            "orders_pct": 57.9,
+            "delta": -19.7,
+            "avg": 64.64,
+            "top_wallet_pct": 89,
             "odds": -130
           },
           {
             "name": "New York Islanders",
             "cash": 1152.14,
             "orders": 8,
-            "cash_pct": 62.3,
-            "orders_pct": 44.4,
-            "delta": 17.9,
+            "cash_pct": 61.8,
+            "orders_pct": 42.1,
+            "delta": 19.7,
             "avg": 144.02,
             "top_wallet_pct": 85,
             "odds": 130
@@ -546,29 +356,29 @@
         "kind": "Moneyline",
         "question": "Edmonton Oilers vs. Boston Bruins",
         "condition_id": "0x010b36f231ab4e800963a42069e982833f000000000000000000000000000000",
-        "volume": 2425.76,
-        "trades": 32,
+        "volume": 2523.09,
+        "trades": 34,
         "sides": [
           {
             "name": "Edmonton Oilers",
-            "cash": 2051.88,
-            "orders": 26,
-            "cash_pct": 84.6,
-            "orders_pct": 81.2,
-            "delta": 3.3,
-            "avg": 78.92,
+            "cash": 2071.88,
+            "orders": 27,
+            "cash_pct": 82.1,
+            "orders_pct": 79.4,
+            "delta": 2.7,
+            "avg": 76.74,
             "top_wallet_pct": 26,
             "odds": -120
           },
           {
             "name": "Boston Bruins",
-            "cash": 373.88,
-            "orders": 6,
-            "cash_pct": 15.4,
-            "orders_pct": 18.8,
-            "delta": -3.3,
-            "avg": 62.31,
-            "top_wallet_pct": 89,
+            "cash": 451.21,
+            "orders": 7,
+            "cash_pct": 17.9,
+            "orders_pct": 20.6,
+            "delta": -2.7,
+            "avg": 64.46,
+            "top_wallet_pct": 74,
             "odds": 120
           }
         ]
@@ -610,29 +420,29 @@
         "kind": "Moneyline",
         "question": "Seattle Kraken vs. Vancouver Canucks",
         "condition_id": "0x010d5abbb6c0923c686e3f7045e19d1738000000000000000000000000000000",
-        "volume": 359.72,
-        "trades": 17,
+        "volume": 369.72,
+        "trades": 18,
         "sides": [
           {
             "name": "Seattle Kraken",
             "cash": 259.72,
             "orders": 9,
-            "cash_pct": 72.2,
-            "orders_pct": 52.9,
-            "delta": 19.3,
+            "cash_pct": 70.2,
+            "orders_pct": 50.0,
+            "delta": 20.2,
             "avg": 28.86,
             "top_wallet_pct": 73,
             "odds": -102
           },
           {
             "name": "Vancouver Canucks",
-            "cash": 100.0,
-            "orders": 8,
-            "cash_pct": 27.8,
-            "orders_pct": 47.1,
-            "delta": -19.3,
-            "avg": 12.5,
-            "top_wallet_pct": 51,
+            "cash": 110.0,
+            "orders": 9,
+            "cash_pct": 29.8,
+            "orders_pct": 50.0,
+            "delta": -20.2,
+            "avg": 12.22,
+            "top_wallet_pct": 46,
             "odds": 102
           }
         ]
@@ -674,30 +484,61 @@
         "kind": "Moneyline",
         "question": "Toronto Maple Leafs vs. Los Angeles Kings",
         "condition_id": "0x01b91fb7bce67ee6c98a300b377b2d6595000000000000000000000000000000",
-        "volume": 769.49,
-        "trades": 16,
+        "volume": 779.49,
+        "trades": 17,
         "sides": [
           {
             "name": "Toronto Maple Leafs",
-            "cash": 215.52,
-            "orders": 8,
-            "cash_pct": 28.0,
-            "orders_pct": 50.0,
-            "delta": -22.0,
-            "avg": 26.94,
-            "top_wallet_pct": 46,
+            "cash": 225.52,
+            "orders": 9,
+            "cash_pct": 28.9,
+            "orders_pct": 52.9,
+            "delta": -24.0,
+            "avg": 25.06,
+            "top_wallet_pct": 43,
             "odds": 160
           },
           {
             "name": "Los Angeles Kings",
             "cash": 553.97,
             "orders": 8,
-            "cash_pct": 72.0,
-            "orders_pct": 50.0,
-            "delta": 22.0,
+            "cash_pct": 71.1,
+            "orders_pct": 47.1,
+            "delta": 24.0,
             "avg": 69.25,
             "top_wallet_pct": 67,
             "odds": -160
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Los Angeles Kings (-1.5)",
+        "condition_id": "0x018c719553cfbdf33e83184260a5b90860000000000000000000000000000000",
+        "volume": 435.47,
+        "trades": 8,
+        "sides": [
+          {
+            "name": "Los Angeles Kings",
+            "cash": 423.76,
+            "orders": 4,
+            "cash_pct": 97.3,
+            "orders_pct": 50.0,
+            "delta": 47.3,
+            "avg": 105.94,
+            "top_wallet_pct": 100,
+            "odds": 141
+          },
+          {
+            "name": "Toronto Maple Leafs",
+            "cash": 11.71,
+            "orders": 4,
+            "cash_pct": 2.7,
+            "orders_pct": 50.0,
+            "delta": -47.3,
+            "avg": 2.93,
+            "top_wallet_pct": 46,
+            "odds": -141
           }
         ]
       },
@@ -717,7 +558,7 @@
             "delta": 46.0,
             "avg": 5.0,
             "top_wallet_pct": 100,
-            "odds": -3409
+            "odds": -3900
           },
           {
             "name": "Under",
@@ -728,7 +569,7 @@
             "delta": -46.0,
             "avg": 0.21,
             "top_wallet_pct": 100,
-            "odds": 3409
+            "odds": 3900
           }
         ]
       }
@@ -738,29 +579,29 @@
         "kind": "Moneyline",
         "question": "Washington Capitals vs. Columbus Blue Jackets",
         "condition_id": "0x01357883f1d810d0ac2aa13f2fa49bbf12000000000000000000000000000000",
-        "volume": 37.42,
-        "trades": 2,
+        "volume": 75.66,
+        "trades": 4,
         "sides": [
           {
             "name": "Washington Capitals",
-            "cash": 17.82,
-            "orders": 1,
-            "cash_pct": 47.6,
+            "cash": 44.83,
+            "orders": 2,
+            "cash_pct": 59.3,
             "orders_pct": 50.0,
-            "delta": -2.4,
-            "avg": 17.82,
-            "top_wallet_pct": 100,
+            "delta": 9.3,
+            "avg": 22.41,
+            "top_wallet_pct": 60,
             "odds": -115
           },
           {
             "name": "Columbus Blue Jackets",
-            "cash": 19.6,
-            "orders": 1,
-            "cash_pct": 52.4,
+            "cash": 30.83,
+            "orders": 2,
+            "cash_pct": 40.7,
             "orders_pct": 50.0,
-            "delta": 2.4,
-            "avg": 19.6,
-            "top_wallet_pct": 100,
+            "delta": -9.3,
+            "avg": 15.42,
+            "top_wallet_pct": 64,
             "odds": 115
           }
         ]
@@ -816,7 +657,7 @@
             "delta": -20.2,
             "avg": 1.23,
             "top_wallet_pct": 100,
-            "odds": 167
+            "odds": 170
           },
           {
             "name": "Ottawa Senators",
@@ -827,7 +668,7 @@
             "delta": 20.2,
             "avg": 8.05,
             "top_wallet_pct": 58,
-            "odds": -167
+            "odds": -170
           }
         ]
       }
@@ -915,7 +756,7 @@
             "delta": -18.9,
             "avg": 7.12,
             "top_wallet_pct": 30,
-            "odds": -125
+            "odds": -120
           },
           {
             "name": "Utah",
@@ -926,7 +767,7 @@
             "delta": 18.9,
             "avg": 41.92,
             "top_wallet_pct": 24,
-            "odds": 125
+            "odds": 120
           }
         ]
       }
@@ -999,14 +840,6 @@
     ]
   },
   "meta": {
-    "New Jersey Devils vs. Utah": {
-      "start": "2026-12-30T02:00:00+00:00",
-      "slug": "nhl-nj-utah-2026-12-29"
-    },
-    "St. Louis Blues vs. Colorado Avalanche": {
-      "start": "2026-12-30T02:00:00+00:00",
-      "slug": "nhl-stl-col-2026-12-29"
-    },
     "Philadelphia Flyers vs. Seattle Kraken": {
       "start": "2026-12-30T02:40:00+00:00",
       "slug": "nhl-phi-sea-2026-12-29"
