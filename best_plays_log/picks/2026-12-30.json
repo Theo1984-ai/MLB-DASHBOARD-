@@ -20,14 +20,14 @@
       "n_books": 5
     },
     "last_seen": {
-      "t": "2026-12-30T01:00:35.482078-05:00",
+      "t": "2026-12-30T01:30:32.424600-05:00",
       "line": 33.5,
       "price": -113,
       "book": "fanduel",
       "pin_line": 28.5,
-      "pin_over": -170,
-      "pin_under": 144,
-      "edge": 0.0519,
+      "pin_over": -175,
+      "pin_under": 147,
+      "edge": 0.0463,
       "stale": 5,
       "n_books": 5
     },
@@ -58,6 +58,15 @@
         "book_line": 33.5,
         "book_over": -113,
         "book_under": -113
+      },
+      {
+        "t": "2026-12-30T01:30:32.424600-05:00",
+        "pin_line": 28.5,
+        "pin_over": -175,
+        "pin_under": 147,
+        "book_line": 33.5,
+        "book_over": -113,
+        "book_under": -113
       }
     ],
     "result": null,
@@ -81,6 +90,70 @@
       "big gap to Pinnacle (often news)",
       "every book is off Pinnacle",
       "Pinnacle's price leans against this side"
+    ]
+  },
+  "2026-12-30|NBA|prop|New Orleans Pelicans @ Detroit Pistons|Jalen Green|points|OVER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "New Orleans Pelicans @ Detroit Pistons",
+    "who": "Jalen Green",
+    "market": "points",
+    "bet": "OVER",
+    "commence_time": "2026-12-31T00:10:00Z",
+    "first_seen": {
+      "t": "2026-12-30T01:30:32.424600-05:00",
+      "line": 13.5,
+      "price": -121,
+      "book": "draftkings",
+      "pin_line": 15.5,
+      "pin_over": 104,
+      "pin_under": -138,
+      "edge": 0.0349,
+      "stale": 4,
+      "n_books": 5
+    },
+    "last_seen": {
+      "t": "2026-12-30T01:30:32.424600-05:00",
+      "line": 13.5,
+      "price": -121,
+      "book": "draftkings",
+      "pin_line": 15.5,
+      "pin_over": 104,
+      "pin_under": -138,
+      "edge": 0.0349,
+      "stale": 4,
+      "n_books": 5
+    },
+    "checks": [
+      {
+        "t": "2026-12-30T01:30:32.424600-05:00",
+        "pin_line": 15.5,
+        "pin_over": 104,
+        "pin_under": -138,
+        "book_line": 13.5,
+        "book_over": -121,
+        "book_under": -105
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "New Orleans Pelicans",
+      "opp": "Detroit Pistons",
+      "scope": "team",
+      "shift": -0.03,
+      "tag": "neutral",
+      "win_prob": 0.242,
+      "fav": "Detroit Pistons",
+      "fav_win_prob": 0.758,
+      "fav_spread": -9.5,
+      "blowout": false,
+      "total": 220.5,
+      "total_over": -102,
+      "total_under": -112
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)"
     ]
   }
 }
