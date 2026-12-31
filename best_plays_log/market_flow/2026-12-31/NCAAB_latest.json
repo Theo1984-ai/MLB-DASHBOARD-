@@ -1,40 +1,7 @@
 {
-  "captured_at": "2026-12-31T01:32:41.398425-05:00",
+  "captured_at": "2026-12-31T02:02:04.238276-05:00",
   "sport": "NCAAB",
   "games": {
-    "Western Oregon Wolves vs. Oregon State Beavers": [
-      {
-        "kind": "Moneyline",
-        "question": "Western Oregon Wolves vs. Oregon State Beavers",
-        "condition_id": "0x0163fa56e5b14f848c7974c500dd4afc92000000000000000000000000000000",
-        "volume": 604.11,
-        "trades": 31,
-        "sides": [
-          {
-            "name": "Western Oregon Wolves",
-            "cash": 219.61,
-            "orders": 15,
-            "cash_pct": 36.4,
-            "orders_pct": 48.4,
-            "delta": -12.0,
-            "avg": 14.64,
-            "top_wallet_pct": 75,
-            "odds": 199900
-          },
-          {
-            "name": "Oregon State Beavers",
-            "cash": 384.5,
-            "orders": 16,
-            "cash_pct": 63.6,
-            "orders_pct": 51.6,
-            "delta": 12.0,
-            "avg": 24.03,
-            "top_wallet_pct": 90,
-            "odds": -199900
-          }
-        ]
-      }
-    ],
     "Southern Miss Golden Eagles vs. Georgia State Panthers": [
       {
         "kind": "Moneyline",
@@ -83,7 +50,7 @@
             "delta": -17.4,
             "avg": 9.79,
             "top_wallet_pct": 62,
-            "odds": 1718
+            "odds": 1567
           },
           {
             "name": "Southern Miss Golden Eagles",
@@ -94,19 +61,30 @@
             "delta": 17.4,
             "avg": 34.76,
             "top_wallet_pct": 91,
-            "odds": -1718
+            "odds": -1567
           }
         ]
       },
       {
         "kind": "Total",
-        "question": "Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5",
-        "condition_id": "0x01e27f7b35ed9c8a60113d64166285095b000000000000000000000000000000",
-        "volume": 54.8,
-        "trades": 2,
+        "question": "Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 149.5",
+        "condition_id": "0x015da35c19666d6cedc7b0e4a84bff087a000000000000000000000000000000",
+        "volume": 579.42,
+        "trades": 5,
         "sides": [
           {
             "name": "Over",
+            "cash": 579.42,
+            "orders": 5,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 115.88,
+            "top_wallet_pct": 97,
+            "odds": 104
+          },
+          {
+            "name": "Under",
             "cash": 0.0,
             "orders": 0,
             "cash_pct": 0.0,
@@ -114,32 +92,32 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -355
-          },
-          {
-            "name": "Under",
-            "cash": 54.8,
-            "orders": 2,
-            "cash_pct": 100.0,
-            "orders_pct": 100.0,
-            "delta": 0.0,
-            "avg": 27.4,
-            "top_wallet_pct": 98,
-            "odds": 355
+            "odds": -104
           }
         ]
       }
     ],
     "Troy Trojans vs. Appalachian State Mountaineers": [
       {
-        "kind": "Total",
-        "question": "Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5",
-        "condition_id": "0x0150249ec26bef74272a724cd9ffd819b3000000000000000000000000000000",
-        "volume": 43.44,
+        "kind": "Spread",
+        "question": "Spread: Appalachian State Mountaineers (-17.5)",
+        "condition_id": "0x01c382428b2230559f7474c84c2c73f3be000000000000000000000000000000",
+        "volume": 12.54,
         "trades": 1,
         "sides": [
           {
-            "name": "Over",
+            "name": "Appalachian State Mountaineers",
+            "cash": 12.54,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": -0.0,
+            "avg": 12.54,
+            "top_wallet_pct": 100,
+            "odds": 388
+          },
+          {
+            "name": "Troy Trojans",
             "cash": 0.0,
             "orders": 0,
             "cash_pct": 0.0,
@@ -147,18 +125,38 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -120
-          },
+            "odds": -388
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Troy Trojans vs. Appalachian State Mountaineers: O/U 136.5",
+        "condition_id": "0x01e8531fd349948142c595ceff78df38b2000000000000000000000000000000",
+        "volume": 107.8,
+        "trades": 2,
+        "sides": [
           {
-            "name": "Under",
-            "cash": 43.44,
-            "orders": 1,
+            "name": "Over",
+            "cash": 107.8,
+            "orders": 2,
             "cash_pct": 100.0,
             "orders_pct": 100.0,
             "delta": 0.0,
-            "avg": 43.44,
-            "top_wallet_pct": 100,
-            "odds": 120
+            "avg": 53.9,
+            "top_wallet_pct": 95,
+            "odds": 106
+          },
+          {
+            "name": "Under",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": -106
           }
         ]
       }
@@ -180,7 +178,7 @@
             "delta": -30.3,
             "avg": 20.57,
             "top_wallet_pct": 97,
-            "odds": 292
+            "odds": 308
           },
           {
             "name": "Stony Brook Seawolves",
@@ -191,7 +189,7 @@
             "delta": 30.3,
             "avg": 83.98,
             "top_wallet_pct": 99,
-            "odds": -292
+            "odds": -308
           }
         ]
       },
@@ -263,18 +261,18 @@
         "kind": "Moneyline",
         "question": "Sarah Lawrence Gryphons vs. Columbia Lions",
         "condition_id": "0x01985e96d7ba6ed815869775b685c54bc8000000000000000000000000000000",
-        "volume": 6.25,
-        "trades": 1,
+        "volume": 8.15,
+        "trades": 2,
         "sides": [
           {
             "name": "Sarah Lawrence Gryphons",
-            "cash": 6.25,
-            "orders": 1,
+            "cash": 8.15,
+            "orders": 2,
             "cash_pct": 100.0,
             "orders_pct": 100.0,
             "delta": 0.0,
-            "avg": 6.25,
-            "top_wallet_pct": 100,
+            "avg": 4.08,
+            "top_wallet_pct": 77,
             "odds": 9900
           },
           {
@@ -308,7 +306,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 6567
+            "odds": 5782
           },
           {
             "name": "Howard Bison",
@@ -319,7 +317,7 @@
             "delta": 0.0,
             "avg": 321.75,
             "top_wallet_pct": 100,
-            "odds": -6567
+            "odds": -5782
           }
         ]
       }
@@ -362,30 +360,30 @@
         "kind": "Moneyline",
         "question": "Louisiana-Monroe Warhawks vs. Old Dominion Monarchs",
         "condition_id": "0x01aaa1869b42f0dd7ebf0332b9c5713f07000000000000000000000000000000",
-        "volume": 88.11,
-        "trades": 4,
+        "volume": 107.06,
+        "trades": 5,
         "sides": [
           {
             "name": "Louisiana-Monroe Warhawks",
-            "cash": 7.1,
-            "orders": 1,
-            "cash_pct": 8.1,
-            "orders_pct": 25.0,
-            "delta": -16.9,
-            "avg": 7.1,
-            "top_wallet_pct": 100,
-            "odds": 1011
+            "cash": 26.05,
+            "orders": 2,
+            "cash_pct": 24.3,
+            "orders_pct": 40.0,
+            "delta": -15.7,
+            "avg": 13.03,
+            "top_wallet_pct": 73,
+            "odds": 953
           },
           {
             "name": "Old Dominion Monarchs",
             "cash": 81.01,
             "orders": 3,
-            "cash_pct": 91.9,
-            "orders_pct": 75.0,
-            "delta": 16.9,
+            "cash_pct": 75.7,
+            "orders_pct": 60.0,
+            "delta": 15.7,
             "avg": 27.0,
             "top_wallet_pct": 52,
-            "odds": -1011
+            "odds": -953
           }
         ]
       },
@@ -405,7 +403,7 @@
             "delta": 19.1,
             "avg": 161.26,
             "top_wallet_pct": 100,
-            "odds": 113
+            "odds": 122
           },
           {
             "name": "Louisiana-Monroe Warhawks",
@@ -416,7 +414,7 @@
             "delta": -19.1,
             "avg": 58.05,
             "top_wallet_pct": 46,
-            "odds": -113
+            "odds": -122
           }
         ]
       },
@@ -659,7 +657,7 @@
             "delta": 0.0,
             "avg": 13.74,
             "top_wallet_pct": 92,
-            "odds": 167
+            "odds": 160
           },
           {
             "name": "North Carolina A&T Aggies",
@@ -670,7 +668,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -167
+            "odds": -160
           }
         ]
       },
@@ -851,7 +849,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": 203
+            "odds": 199
           },
           {
             "name": "Bellarmine Knights",
@@ -862,7 +860,7 @@
             "delta": 0.0,
             "avg": 16.0,
             "top_wallet_pct": 100,
-            "odds": -203
+            "odds": -199
           }
         ]
       },
@@ -1043,7 +1041,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -104
+            "odds": 106
           },
           {
             "name": "Under",
@@ -1054,7 +1052,7 @@
             "delta": 0.0,
             "avg": 6.2,
             "top_wallet_pct": 87,
-            "odds": 104
+            "odds": -106
           }
         ]
       }
@@ -1316,13 +1314,104 @@
           }
         ]
       }
+    ],
+    "Northern Arizona Lumberjacks vs. Weber State Wildcats": [
+      {
+        "kind": "Moneyline",
+        "question": "Northern Arizona Lumberjacks vs. Weber State Wildcats",
+        "condition_id": "0x015c2882b829b0a2fe9f11dbc0fc781eb7000000000000000000000000000000",
+        "volume": 64.05,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Northern Arizona Lumberjacks",
+            "cash": 64.05,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 64.05,
+            "top_wallet_pct": 100,
+            "odds": -160
+          },
+          {
+            "name": "Weber State Wildcats",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 160
+          }
+        ]
+      },
+      {
+        "kind": "Spread",
+        "question": "Spread: Northern Arizona Lumberjacks (-3.5)",
+        "condition_id": "0x01f02df1072e40d050c3897e45a210a98e000000000000000000000000000000",
+        "volume": 2.55,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Northern Arizona Lumberjacks",
+            "cash": 2.55,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 2.55,
+            "top_wallet_pct": 100,
+            "odds": -106
+          },
+          {
+            "name": "Weber State Wildcats",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 106
+          }
+        ]
+      },
+      {
+        "kind": "Total",
+        "question": "Northern Arizona Lumberjacks vs. Weber State Wildcats: O/U 154.5",
+        "condition_id": "0x017e524d60de8b6fb1c5a76ef2c16d42a6000000000000000000000000000000",
+        "volume": 577.31,
+        "trades": 14,
+        "sides": [
+          {
+            "name": "Over",
+            "cash": 11.39,
+            "orders": 9,
+            "cash_pct": 2.0,
+            "orders_pct": 64.3,
+            "delta": -62.3,
+            "avg": 1.27,
+            "top_wallet_pct": 26,
+            "odds": 120
+          },
+          {
+            "name": "Under",
+            "cash": 565.92,
+            "orders": 5,
+            "cash_pct": 98.0,
+            "orders_pct": 35.7,
+            "delta": 62.3,
+            "avg": 113.18,
+            "top_wallet_pct": 48,
+            "odds": -120
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "Western Oregon Wolves vs. Oregon State Beavers": {
-      "start": "2026-12-31T03:00:00+00:00",
-      "slug": "cbb-wou-oregst-2026-12-30"
-    },
     "Southern Miss Golden Eagles vs. Georgia State Panthers": {
       "start": "2026-12-31T18:00:00+00:00",
       "slug": "cbb-soumis-gast-2026-12-31"
@@ -1406,6 +1495,10 @@
     "Bakersfield Roadrunners vs. Utah Valley Wolverines": {
       "start": "2026-12-31T21:00:00+00:00",
       "slug": "cbb-csu-utahv-2026-12-31"
+    },
+    "Northern Arizona Lumberjacks vs. Weber State Wildcats": {
+      "start": "2026-12-31T21:00:00+00:00",
+      "slug": "cbb-narz-webst-2026-12-31"
     }
   }
 }
