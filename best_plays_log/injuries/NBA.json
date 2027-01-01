@@ -2,6 +2,13 @@
   "teams": {
     "Atlanta Hawks": [
       {
+        "name": "Jock Landale",
+        "status": "Out",
+        "pos": "C",
+        "note": "Landale (knee) is listed as out ahead of Saturday's game against Dallas.",
+        "return": "2027-01-04"
+      },
+      {
         "name": "Mouhamed Gueye",
         "status": "Out",
         "pos": "F",
@@ -35,13 +42,6 @@
         "pos": "C",
         "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
         "return": "2027-07-01"
-      },
-      {
-        "name": "Jock Landale",
-        "status": "Day-To-Day",
-        "pos": "C",
-        "note": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
-        "return": "2027-01-02"
       }
     ],
     "Boston Celtics": [
@@ -491,18 +491,25 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "name": "Jaylen Clark",
+        "name": "Terrence Shannon Jr.",
         "status": "Out",
         "pos": "G",
-        "note": "Clark (hamstring) is out for Thursday's game against Denver.",
-        "return": "2027-01-05"
+        "note": "Shannon (wrist) is listed as questionable for Saturday's game versus the Pacers.",
+        "return": "2027-01-02"
       },
       {
         "name": "Bones Hyland",
         "status": "Out",
         "pos": "G",
-        "note": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets.",
-        "return": "2027-01-02"
+        "note": "Hyland (ankle) is out for Saturday's game against the Pacers.",
+        "return": "2027-01-05"
+      },
+      {
+        "name": "Jaylen Clark",
+        "status": "Out",
+        "pos": "G",
+        "note": "Clark (hamstring) is out for Thursday's game against Denver.",
+        "return": "2027-01-05"
       },
       {
         "name": "Jonathan Kuminga",
@@ -516,13 +523,6 @@
         "status": "Out",
         "pos": "F",
         "note": "Beringer (knee) has been ruled out for Monday's game at Denver.",
-        "return": "2027-01-05"
-      },
-      {
-        "name": "Terrence Shannon Jr.",
-        "status": "Out",
-        "pos": "G",
-        "note": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
         "return": "2027-01-05"
       },
       {
@@ -982,8 +982,23 @@
     {
       "id": "401910235",
       "start": "2027-01-01T22:00Z",
-      "status": "Scheduled",
-      "starters": {},
+      "status": "In Progress",
+      "starters": {
+        "San Antonio Spurs": [
+          "Carter Bryant",
+          "Victor Wembanyama",
+          "Devin Vassell",
+          "Dylan Harper",
+          "Ja'Kobi Gillespie"
+        ],
+        "Washington Wizards": [
+          "AJ Dybantsa",
+          "Alex Sarr",
+          "Trae Young",
+          "Bub Carrington",
+          "Bilal Coulibaly"
+        ]
+      },
       "probables": {},
       "home": "Washington Wizards",
       "away": "San Antonio Spurs"
@@ -1035,5 +1050,5 @@
     }
   ],
   "date": "2027-01-01",
-  "fetched": "2027-01-01T17:00:38.386982-05:00"
+  "fetched": "2027-01-01T17:30:50.934047-05:00"
 }
