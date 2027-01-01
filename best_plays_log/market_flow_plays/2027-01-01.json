@@ -105,7 +105,11 @@
     "start": "2027-01-01T20:00:00+00:00",
     "condition_id": "0x01f398b6b90d9561b76d2f045c063bb980000000000000000000000000000000",
     "slug": "nhl-bos-chi-2027-01-01",
-    "result": null
+    "result": {
+      "outcome": "win",
+      "profit": 1.11,
+      "graded_at": "2027-01-01T23:02:11.174396+00:00"
+    }
   },
   "NBA|Mavericks vs. Rockets|Spread|Mavericks": {
     "sport": "NBA",
@@ -123,6 +127,24 @@
     "start": "2027-01-02T01:30:00+00:00",
     "condition_id": "0x01985b5170d6b8726b0592016e545e4eab000000000000000000000000000000",
     "slug": "nba-dal-hou-2027-01-01",
+    "result": null
+  },
+  "CFB|Texas vs. Wake Forest|Spread|Texas": {
+    "sport": "CFB",
+    "game": "Texas vs. Wake Forest",
+    "kind": "Spread",
+    "side": "Texas",
+    "odds": 115,
+    "delta": 15.5,
+    "cash": 32737.37,
+    "orders": 44,
+    "avg": 744.03,
+    "top_wallet_pct": 34,
+    "agree": false,
+    "first_seen": "2027-01-01T18:01:47.875392-05:00",
+    "start": "2027-01-02T21:00:00+00:00",
+    "condition_id": "0x019e2f805c18bf62e8715d3d830b687137000000000000000000000000000000",
+    "slug": "cfb-tx-wake-2027-01-01",
     "result": null
   }
 }
