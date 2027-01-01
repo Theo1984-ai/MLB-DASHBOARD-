@@ -3,7 +3,7 @@
   "sport": "icehockey_nhl",
   "book": "fanduel",
   "market": "team_totals",
-  "n_snapshots": 2,
+  "n_snapshots": 3,
   "snapshots": [
     {
       "captured_at": "2027-01-01T13:41:48.342734-05:00",
@@ -266,6 +266,140 @@
                 "line": 2.5,
                 "over_price": -180,
                 "under_price": -168
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Philadelphia Flyers @ San Jose Sharks",
+          "away_team": "Philadelphia Flyers",
+          "home_team": "San Jose Sharks",
+          "first_pitch": "2027-01-01T21:10:00Z",
+          "away": {
+            "line": 2.5,
+            "over_price": -174,
+            "under_price": -182
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -196,
+            "under_price": -160
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 2.5,
+                "over_price": -174,
+                "under_price": -182
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -196,
+                "under_price": -160
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "Minnesota Wild @ Pittsburgh Penguins",
+          "away_team": "Minnesota Wild",
+          "home_team": "Pittsburgh Penguins",
+          "first_pitch": "2027-01-01T23:10:00Z",
+          "away": {
+            "line": 3.5,
+            "over_price": -134,
+            "under_price": null
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -112,
+            "under_price": null
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 3.5,
+                "over_price": -134,
+                "under_price": null
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -112,
+                "under_price": null
+              }
+            }
+          },
+          "n_books": 1
+        }
+      ]
+    },
+    {
+      "captured_at": "2027-01-01T14:17:51.841939-05:00",
+      "n_games": 4,
+      "games": [
+        {
+          "game": "Boston Bruins @ Chicago Blackhawks",
+          "away_team": "Boston Bruins",
+          "home_team": "Chicago Blackhawks",
+          "first_pitch": "2027-01-01T20:10:00Z",
+          "away": {
+            "line": 3.5,
+            "over_price": null,
+            "under_price": -140
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -158,
+            "under_price": -205
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 3.5,
+                "over_price": null,
+                "under_price": -140
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -158,
+                "under_price": -205
+              }
+            }
+          },
+          "n_books": 1
+        },
+        {
+          "game": "New Jersey Devils @ Anaheim Ducks",
+          "away_team": "New Jersey Devils",
+          "home_team": "Anaheim Ducks",
+          "first_pitch": "2027-01-01T21:10:00Z",
+          "away": {
+            "line": 3.5,
+            "over_price": -116,
+            "under_price": null
+          },
+          "home": {
+            "line": 2.5,
+            "over_price": -180,
+            "under_price": -180
+          },
+          "anchor_book": "fanduel",
+          "books": {
+            "fanduel": {
+              "away": {
+                "line": 3.5,
+                "over_price": -116,
+                "under_price": null
+              },
+              "home": {
+                "line": 2.5,
+                "over_price": -180,
+                "under_price": -180
               }
             }
           },
