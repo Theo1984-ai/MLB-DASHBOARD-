@@ -4255,6 +4255,15 @@
         "book_line": 22.5,
         "book_over": -117,
         "book_under": -109
+      },
+      {
+        "t": "2027-01-01T21:30:41.335672-05:00",
+        "pin_line": 22.5,
+        "pin_over": -105,
+        "pin_under": -126,
+        "book_line": 22.5,
+        "book_over": -112,
+        "book_under": -114
       }
     ],
     "result": null,
@@ -4536,6 +4545,15 @@
       },
       {
         "t": "2027-01-01T21:00:45.605886-05:00",
+        "pin_line": 5.5,
+        "pin_over": -138,
+        "pin_under": 104,
+        "book_line": 5.5,
+        "book_over": -138,
+        "book_under": 108
+      },
+      {
+        "t": "2027-01-01T21:30:41.335672-05:00",
         "pin_line": 5.5,
         "pin_over": -138,
         "pin_under": 104,
@@ -7907,15 +7925,15 @@
       "n_books": 6
     },
     "last_seen": {
-      "t": "2027-01-01T15:30:29.224747-05:00",
+      "t": "2027-01-01T21:30:41.335672-05:00",
       "line": 19.5,
-      "price": -116,
+      "price": -110,
       "book": "draftkings",
       "pin_line": 18.5,
-      "pin_over": -116,
-      "pin_under": -114,
-      "edge": 0.0162,
-      "stale": 5,
+      "pin_over": -115,
+      "pin_under": -115,
+      "edge": 0.0315,
+      "stale": 6,
       "n_books": 6
     },
     "checks": [
@@ -8035,6 +8053,15 @@
         "book_line": 18.5,
         "book_over": -120,
         "book_under": -106
+      },
+      {
+        "t": "2027-01-01T21:30:41.335672-05:00",
+        "pin_line": 18.5,
+        "pin_over": -115,
+        "pin_under": -115,
+        "book_line": 19.5,
+        "book_over": -116,
+        "book_under": -110
       }
     ],
     "result": null,
@@ -9080,6 +9107,15 @@
         "book_line": 12.5,
         "book_over": -102,
         "book_under": -125
+      },
+      {
+        "t": "2027-01-01T21:30:41.335672-05:00",
+        "pin_line": 12.5,
+        "pin_over": 118,
+        "pin_under": -157,
+        "book_line": 11.5,
+        "book_over": -106,
+        "book_under": -120
       }
     ],
     "result": null,
@@ -9100,5 +9136,71 @@
     },
     "tier": "A",
     "tier_why": []
+  },
+  "2027-01-01|NBA|prop|Boston Celtics @ Utah Jazz|Keyonte George|points|UNDER": {
+    "sport": "NBA",
+    "kind": "prop",
+    "game": "Boston Celtics @ Utah Jazz",
+    "who": "Keyonte George",
+    "market": "points",
+    "bet": "UNDER",
+    "commence_time": "2027-01-02T02:40:00Z",
+    "first_seen": {
+      "t": "2027-01-01T21:30:41.335672-05:00",
+      "line": 19.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 17.5,
+      "pin_over": -145,
+      "pin_under": 109,
+      "edge": 0.0335,
+      "stale": 6,
+      "n_books": 6
+    },
+    "last_seen": {
+      "t": "2027-01-01T21:30:41.335672-05:00",
+      "line": 19.5,
+      "price": -112,
+      "book": "draftkings",
+      "pin_line": 17.5,
+      "pin_over": -145,
+      "pin_under": 109,
+      "edge": 0.0335,
+      "stale": 6,
+      "n_books": 6
+    },
+    "checks": [
+      {
+        "t": "2027-01-01T21:30:41.335672-05:00",
+        "pin_line": 17.5,
+        "pin_over": -145,
+        "pin_under": 109,
+        "book_line": 19.5,
+        "book_over": -114,
+        "book_under": -112
+      }
+    ],
+    "result": null,
+    "context": {
+      "team": "Utah Jazz",
+      "opp": "Boston Celtics",
+      "scope": "team",
+      "shift": -0.74,
+      "tag": "backed",
+      "win_prob": 0.259,
+      "fav": "Boston Celtics",
+      "fav_win_prob": 0.741,
+      "fav_spread": -8.5,
+      "blowout": false,
+      "total": 224.0,
+      "total_over": -115,
+      "total_under": 102
+    },
+    "tier": "B",
+    "tier_why": [
+      "big gap to Pinnacle (often news)",
+      "every book is off Pinnacle",
+      "Pinnacle's price leans against this side"
+    ]
   }
 }
