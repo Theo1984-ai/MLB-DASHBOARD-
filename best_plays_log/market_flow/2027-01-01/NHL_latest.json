@@ -1,257 +1,67 @@
 {
-  "captured_at": "2027-01-01T18:31:46.223313-05:00",
+  "captured_at": "2027-01-01T19:01:34.707731-05:00",
   "sport": "NHL",
   "games": {
-    "New Jersey Devils vs. Anaheim Ducks": [
-      {
-        "kind": "Moneyline",
-        "question": "New Jersey Devils vs. Anaheim Ducks",
-        "condition_id": "0x015fa2c078ae202b7b89e5231eea5fb55a000000000000000000000000000000",
-        "volume": 101061.54,
-        "trades": 413,
-        "sides": [
-          {
-            "name": "New Jersey Devils",
-            "cash": 49993.16,
-            "orders": 203,
-            "cash_pct": 49.5,
-            "orders_pct": 49.2,
-            "delta": 0.3,
-            "avg": 246.27,
-            "top_wallet_pct": 34,
-            "odds": 545
-          },
-          {
-            "name": "Anaheim Ducks",
-            "cash": 51068.38,
-            "orders": 210,
-            "cash_pct": 50.5,
-            "orders_pct": 50.8,
-            "delta": -0.3,
-            "avg": 243.18,
-            "top_wallet_pct": 67,
-            "odds": -545
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: New Jersey Devils (-1.5)",
-        "condition_id": "0x0140b90e1150501a54726ae6c7321d4169000000000000000000000000000000",
-        "volume": 2585.48,
-        "trades": 62,
-        "sides": [
-          {
-            "name": "New Jersey Devils",
-            "cash": 584.7,
-            "orders": 26,
-            "cash_pct": 22.6,
-            "orders_pct": 41.9,
-            "delta": -19.3,
-            "avg": 22.49,
-            "top_wallet_pct": 33,
-            "odds": 22122
-          },
-          {
-            "name": "Anaheim Ducks",
-            "cash": 2000.78,
-            "orders": 36,
-            "cash_pct": 77.4,
-            "orders_pct": 58.1,
-            "delta": 19.3,
-            "avg": 55.58,
-            "top_wallet_pct": 30,
-            "odds": -22122
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "New Jersey Devils vs. Anaheim Ducks: O/U 6.5",
-        "condition_id": "0x017ae1c14c1ce4869df8a126d47b42a2d8000000000000000000000000000000",
-        "volume": 29870.82,
-        "trades": 97,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 5406.94,
-            "orders": 53,
-            "cash_pct": 18.1,
-            "orders_pct": 54.6,
-            "delta": -36.5,
-            "avg": 102.02,
-            "top_wallet_pct": 46,
-            "odds": 6797
-          },
-          {
-            "name": "Under",
-            "cash": 24463.88,
-            "orders": 44,
-            "cash_pct": 81.9,
-            "orders_pct": 45.4,
-            "delta": 36.5,
-            "avg": 556.0,
-            "top_wallet_pct": 65,
-            "odds": -6797
-          }
-        ]
-      }
-    ],
-    "Philadelphia Flyers vs. San Jose Sharks": [
-      {
-        "kind": "Moneyline",
-        "question": "Philadelphia Flyers vs. San Jose Sharks",
-        "condition_id": "0x01104400c0ae220093fb6f27622e47517f000000000000000000000000000000",
-        "volume": 51849.88,
-        "trades": 260,
-        "sides": [
-          {
-            "name": "Philadelphia Flyers",
-            "cash": 34017.98,
-            "orders": 122,
-            "cash_pct": 65.6,
-            "orders_pct": 46.9,
-            "delta": 18.7,
-            "avg": 278.84,
-            "top_wallet_pct": 72,
-            "odds": -1718
-          },
-          {
-            "name": "San Jose Sharks",
-            "cash": 17831.9,
-            "orders": 138,
-            "cash_pct": 34.4,
-            "orders_pct": 53.1,
-            "delta": -18.7,
-            "avg": 129.22,
-            "top_wallet_pct": 36,
-            "odds": 1718
-          }
-        ]
-      },
-      {
-        "kind": "Spread",
-        "question": "Spread: San Jose Sharks (-1.5)",
-        "condition_id": "0x011b88dd09deedd45666e17919781caea0000000000000000000000000000000",
-        "volume": 4168.11,
-        "trades": 33,
-        "sides": [
-          {
-            "name": "San Jose Sharks",
-            "cash": 3122.15,
-            "orders": 8,
-            "cash_pct": 74.9,
-            "orders_pct": 24.2,
-            "delta": 50.7,
-            "avg": 390.27,
-            "top_wallet_pct": 64,
-            "odds": 199900
-          },
-          {
-            "name": "Philadelphia Flyers",
-            "cash": 1045.96,
-            "orders": 25,
-            "cash_pct": 25.1,
-            "orders_pct": 75.8,
-            "delta": -50.7,
-            "avg": 41.84,
-            "top_wallet_pct": 59,
-            "odds": -199900
-          }
-        ]
-      },
-      {
-        "kind": "Total",
-        "question": "Philadelphia Flyers vs. San Jose Sharks: O/U 5.5",
-        "condition_id": "0x0157f6104a2b0b5531f760ff3087248bd2000000000000000000000000000000",
-        "volume": 13949.83,
-        "trades": 45,
-        "sides": [
-          {
-            "name": "Over",
-            "cash": 2987.63,
-            "orders": 21,
-            "cash_pct": 21.4,
-            "orders_pct": 46.7,
-            "delta": -25.2,
-            "avg": 142.27,
-            "top_wallet_pct": 84,
-            "odds": 18082
-          },
-          {
-            "name": "Under",
-            "cash": 10962.2,
-            "orders": 24,
-            "cash_pct": 78.6,
-            "orders_pct": 53.3,
-            "delta": 25.2,
-            "avg": 456.76,
-            "top_wallet_pct": 28,
-            "odds": -18082
-          }
-        ]
-      }
-    ],
     "Minnesota Wild vs. Pittsburgh Penguins": [
       {
         "kind": "Moneyline",
         "question": "Minnesota Wild vs. Pittsburgh Penguins",
         "condition_id": "0x015f37dad5b1fc8f5f190a6595d74ad9e6000000000000000000000000000000",
-        "volume": 38939.7,
-        "trades": 298,
+        "volume": 421488.84,
+        "trades": 472,
         "sides": [
           {
             "name": "Minnesota Wild",
-            "cash": 30424.92,
-            "orders": 154,
-            "cash_pct": 78.1,
-            "orders_pct": 51.7,
-            "delta": 26.5,
-            "avg": 197.56,
-            "top_wallet_pct": 25,
-            "odds": -208
+            "cash": 384221.35,
+            "orders": 225,
+            "cash_pct": 91.2,
+            "orders_pct": 47.7,
+            "delta": 43.5,
+            "avg": 1707.65,
+            "top_wallet_pct": 91,
+            "odds": -111
           },
           {
             "name": "Pittsburgh Penguins",
-            "cash": 8514.78,
-            "orders": 144,
-            "cash_pct": 21.9,
-            "orders_pct": 48.3,
-            "delta": -26.5,
-            "avg": 59.13,
-            "top_wallet_pct": 40,
-            "odds": 208
+            "cash": 37267.49,
+            "orders": 247,
+            "cash_pct": 8.8,
+            "orders_pct": 52.3,
+            "delta": -43.5,
+            "avg": 150.88,
+            "top_wallet_pct": 46,
+            "odds": 111
           }
         ]
       },
       {
         "kind": "Spread",
-        "question": "Spread: Minnesota Wild (-2.5)",
-        "condition_id": "0x01434bc4f51a93f0bb7d0a5bce0828ea7b000000000000000000000000000000",
-        "volume": 1754.82,
-        "trades": 7,
+        "question": "Spread: Minnesota Wild (-1.5)",
+        "condition_id": "0x01b76a675d6024cef38b8404ce07effbf8000000000000000000000000000000",
+        "volume": 4896.63,
+        "trades": 48,
         "sides": [
           {
             "name": "Minnesota Wild",
-            "cash": 1511.81,
-            "orders": 4,
-            "cash_pct": 86.2,
-            "orders_pct": 57.1,
-            "delta": 29.0,
-            "avg": 377.95,
-            "top_wallet_pct": 88,
-            "odds": 239
+            "cash": 2262.55,
+            "orders": 31,
+            "cash_pct": 46.2,
+            "orders_pct": 64.6,
+            "delta": -18.4,
+            "avg": 72.99,
+            "top_wallet_pct": 36,
+            "odds": 277
           },
           {
             "name": "Pittsburgh Penguins",
-            "cash": 243.01,
-            "orders": 3,
-            "cash_pct": 13.8,
-            "orders_pct": 42.9,
-            "delta": -29.0,
-            "avg": 81.0,
-            "top_wallet_pct": 97,
-            "odds": -239
+            "cash": 2634.08,
+            "orders": 17,
+            "cash_pct": 53.8,
+            "orders_pct": 35.4,
+            "delta": 18.4,
+            "avg": 154.95,
+            "top_wallet_pct": 45,
+            "odds": -277
           }
         ]
       },
@@ -259,30 +69,30 @@
         "kind": "Total",
         "question": "Minnesota Wild vs. Pittsburgh Penguins: O/U 6.5",
         "condition_id": "0x0103d814b0b9714c3d442e901aeb0f3370000000000000000000000000000000",
-        "volume": 6486.57,
-        "trades": 48,
+        "volume": 6964.36,
+        "trades": 60,
         "sides": [
           {
             "name": "Over",
             "cash": 4107.94,
             "orders": 21,
-            "cash_pct": 63.3,
-            "orders_pct": 43.8,
-            "delta": 19.6,
+            "cash_pct": 59.0,
+            "orders_pct": 35.0,
+            "delta": 24.0,
             "avg": 195.62,
             "top_wallet_pct": 43,
-            "odds": -208
+            "odds": -292
           },
           {
             "name": "Under",
-            "cash": 2378.63,
-            "orders": 27,
-            "cash_pct": 36.7,
-            "orders_pct": 56.2,
-            "delta": -19.6,
-            "avg": 88.1,
-            "top_wallet_pct": 59,
-            "odds": 208
+            "cash": 2856.42,
+            "orders": 39,
+            "cash_pct": 41.0,
+            "orders_pct": 65.0,
+            "delta": -24.0,
+            "avg": 73.24,
+            "top_wallet_pct": 49,
+            "odds": 292
           }
         ]
       }
@@ -589,7 +399,7 @@
             "delta": 0.0,
             "avg": 26.0,
             "top_wallet_pct": 100,
-            "odds": 326
+            "odds": 335
           },
           {
             "name": "Columbus Blue Jackets",
@@ -600,7 +410,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -326
+            "odds": -335
           }
         ]
       },
@@ -703,28 +513,28 @@
         "kind": "Total",
         "question": "Calgary Flames vs. Winnipeg Jets: O/U 5.5",
         "condition_id": "0x011d82d8b8917d873c84941c53d768474a000000000000000000000000000000",
-        "volume": 673.23,
-        "trades": 5,
+        "volume": 676.52,
+        "trades": 8,
         "sides": [
           {
             "name": "Over",
             "cash": 11.02,
             "orders": 1,
             "cash_pct": 1.6,
-            "orders_pct": 20.0,
-            "delta": -18.4,
+            "orders_pct": 12.5,
+            "delta": -10.9,
             "avg": 11.02,
             "top_wallet_pct": 100,
             "odds": -141
           },
           {
             "name": "Under",
-            "cash": 662.21,
-            "orders": 4,
+            "cash": 665.5,
+            "orders": 7,
             "cash_pct": 98.4,
-            "orders_pct": 80.0,
-            "delta": 18.4,
-            "avg": 165.55,
+            "orders_pct": 87.5,
+            "delta": 10.9,
+            "avg": 95.07,
             "top_wallet_pct": 61,
             "odds": 141
           }
@@ -779,7 +589,7 @@
             "delta": 0.0,
             "avg": 44.14,
             "top_wallet_pct": 91,
-            "odds": 125
+            "odds": 127
           },
           {
             "name": "Under",
@@ -790,7 +600,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -125
+            "odds": -127
           }
         ]
       }
@@ -864,29 +674,29 @@
         "kind": "Moneyline",
         "question": "Toronto Maple Leafs vs. San Jose Sharks",
         "condition_id": "0x016eaff6d43ddde2dfc870108c88a000a5000000000000000000000000000000",
-        "volume": 2056.57,
-        "trades": 13,
+        "volume": 2165.34,
+        "trades": 17,
         "sides": [
           {
             "name": "Toronto Maple Leafs",
-            "cash": 1245.81,
-            "orders": 8,
-            "cash_pct": 60.6,
-            "orders_pct": 61.5,
-            "delta": -1.0,
-            "avg": 155.73,
-            "top_wallet_pct": 83,
+            "cash": 1335.36,
+            "orders": 11,
+            "cash_pct": 61.7,
+            "orders_pct": 64.7,
+            "delta": -3.0,
+            "avg": 121.4,
+            "top_wallet_pct": 84,
             "odds": -125
           },
           {
             "name": "San Jose Sharks",
-            "cash": 810.76,
-            "orders": 5,
-            "cash_pct": 39.4,
-            "orders_pct": 38.5,
-            "delta": 1.0,
-            "avg": 162.15,
-            "top_wallet_pct": 46,
+            "cash": 829.98,
+            "orders": 6,
+            "cash_pct": 38.3,
+            "orders_pct": 35.3,
+            "delta": 3.0,
+            "avg": 138.33,
+            "top_wallet_pct": 45,
             "odds": 125
           }
         ]
@@ -1023,29 +833,29 @@
         "kind": "Moneyline",
         "question": "Chicago Blackhawks vs. Dallas Stars",
         "condition_id": "0x01b45442c1f4bb0e736920e18acb7d35e8000000000000000000000000000000",
-        "volume": 126.34,
-        "trades": 3,
+        "volume": 127.34,
+        "trades": 4,
         "sides": [
           {
             "name": "Chicago Blackhawks",
             "cash": 102.96,
             "orders": 1,
-            "cash_pct": 81.5,
-            "orders_pct": 33.3,
-            "delta": 48.2,
+            "cash_pct": 80.9,
+            "orders_pct": 25.0,
+            "delta": 55.9,
             "avg": 102.96,
             "top_wallet_pct": 100,
             "odds": 264
           },
           {
             "name": "Dallas Stars",
-            "cash": 23.38,
-            "orders": 2,
-            "cash_pct": 18.5,
-            "orders_pct": 66.7,
-            "delta": -48.2,
-            "avg": 11.69,
-            "top_wallet_pct": 56,
+            "cash": 24.38,
+            "orders": 3,
+            "cash_pct": 19.1,
+            "orders_pct": 75.0,
+            "delta": -55.9,
+            "avg": 8.13,
+            "top_wallet_pct": 54,
             "odds": -264
           }
         ]
@@ -1066,7 +876,7 @@
             "delta": 0.0,
             "avg": 0.0,
             "top_wallet_pct": null,
-            "odds": -100
+            "odds": 102
           },
           {
             "name": "Chicago Blackhawks",
@@ -1077,7 +887,7 @@
             "delta": 0.0,
             "avg": 222.44,
             "top_wallet_pct": 100,
-            "odds": -100
+            "odds": -102
           }
         ]
       },
@@ -1118,29 +928,29 @@
         "kind": "Moneyline",
         "question": "New Jersey Devils vs. Los Angeles Kings",
         "condition_id": "0x017225d025448bd499dc9ce71035f80fb5000000000000000000000000000000",
-        "volume": 68.16,
-        "trades": 5,
+        "volume": 107.11,
+        "trades": 8,
         "sides": [
           {
             "name": "New Jersey Devils",
-            "cash": 62.6,
-            "orders": 3,
-            "cash_pct": 91.8,
-            "orders_pct": 60.0,
-            "delta": 31.8,
-            "avg": 20.87,
-            "top_wallet_pct": 56,
+            "cash": 91.3,
+            "orders": 4,
+            "cash_pct": 85.2,
+            "orders_pct": 50.0,
+            "delta": 35.2,
+            "avg": 22.82,
+            "top_wallet_pct": 38,
             "odds": 102
           },
           {
             "name": "Los Angeles Kings",
-            "cash": 5.56,
-            "orders": 2,
-            "cash_pct": 8.2,
-            "orders_pct": 40.0,
-            "delta": -31.8,
-            "avg": 2.78,
-            "top_wallet_pct": 82,
+            "cash": 15.81,
+            "orders": 4,
+            "cash_pct": 14.8,
+            "orders_pct": 50.0,
+            "delta": -35.2,
+            "avg": 3.95,
+            "top_wallet_pct": 49,
             "odds": -102
           }
         ]
@@ -1527,17 +1337,42 @@
           }
         ]
       }
+    ],
+    "Calgary Flames vs. St. Louis Blues": [
+      {
+        "kind": "Moneyline",
+        "question": "Calgary Flames vs. St. Louis Blues",
+        "condition_id": "0x0155d30a3b4956f126412e2d4a7fcc1292000000000000000000000000000000",
+        "volume": 21.12,
+        "trades": 1,
+        "sides": [
+          {
+            "name": "Calgary Flames",
+            "cash": 0.0,
+            "orders": 0,
+            "cash_pct": 0.0,
+            "orders_pct": 0.0,
+            "delta": 0.0,
+            "avg": 0.0,
+            "top_wallet_pct": null,
+            "odds": 167
+          },
+          {
+            "name": "St. Louis Blues",
+            "cash": 21.12,
+            "orders": 1,
+            "cash_pct": 100.0,
+            "orders_pct": 100.0,
+            "delta": 0.0,
+            "avg": 21.12,
+            "top_wallet_pct": 100,
+            "odds": -167
+          }
+        ]
+      }
     ]
   },
   "meta": {
-    "New Jersey Devils vs. Anaheim Ducks": {
-      "start": "2027-01-01T21:00:00+00:00",
-      "slug": "nhl-nj-ana-2027-01-01"
-    },
-    "Philadelphia Flyers vs. San Jose Sharks": {
-      "start": "2027-01-01T21:00:00+00:00",
-      "slug": "nhl-phi-sj-2027-01-01"
-    },
     "Minnesota Wild vs. Pittsburgh Penguins": {
       "start": "2027-01-01T23:00:00+00:00",
       "slug": "nhl-min-pit-2027-01-01"
@@ -1605,6 +1440,10 @@
     "Columbus Blue Jackets vs. New York Rangers": {
       "start": "2027-01-03T23:00:00+00:00",
       "slug": "nhl-cbj-nyr-2027-01-03"
+    },
+    "Calgary Flames vs. St. Louis Blues": {
+      "start": "2027-01-04T00:00:00+00:00",
+      "slug": "nhl-cal-stl-2027-01-03"
     }
   }
 }
